@@ -6069,7 +6069,7 @@ console.log('\n13b. 百本ノック五（OSF・識別子・名寄せ・用語・
     const 取 = (re) => { const m = re.exec(t); return m ? Number(m[1]) : null; };
     const 対 = o ? [
       ['ORCID の作品', 取(/\| ORCID \| 一つ。作品は \*\*(\d+)\*\* 件/), o.orcidWorks],
-      ['OpenAlex の著者の ID', 取(/著者が \*\*(\d+)\*\* 件に分かれています/), o.openalexAuthorIds],
+      ['OpenAlex の著者の ID', 取(/ORCID iD で引くと、著者は \*\*(\d+)\*\* 件です/), o.openalexAuthorIds],
       ['OpenAlex で引いた番号', 取(/番号 \*\*(\d+)\*\* 件を OpenAlex で引くと/), o.openalexAsked],
       ['OpenAlex で見つかった番号', 取(/\*\*(\d+)\*\* 件が見つかり/), o.openalexFound],
       ['OpenAlex の著者の無い記録', 取(/そのうち \*\*(\d+)\*\* 件に著者が付いていませんでした/), o.openalexNoAuthor],
@@ -6078,6 +6078,9 @@ console.log('\n13b. 百本ノック五（OSF・識別子・名寄せ・用語・
     const ずれ = 対.filter(([, a, b]) => a === null || a !== b).map(([n, a, b]) => n + ' 頁 ' + a + ' / 控え ' + b);
     check('名寄せの頁の数が、外の値の控えと合う', o !== null && ずれ.length === 0, ずれ.join(', ') || 対.length + ' 項目');
     check('外の値の控えの日付を、名寄せの頁が名乗っている', o !== null && t.indexOf('数は ' + o.asOf + ' に読んだものです。') >= 0);
+    /* 2026-11-30。読み直した数（rereadFields）は、読み直した日（rereadAsOf）を頁が名乗る。 */
+    check('読み直した数の日付を、名寄せの頁が名乗っている', o !== null && JSON.stringify(o.rereadFields) === JSON.stringify(['orcidWorks', 'openalexAuthorIds'])
+      && t.indexOf('ORCID の作品の数と、OpenAlex の著者の数は、' + o.rereadAsOf + '（日本時間）に読み直したものです。') >= 0);
     {
       /* 2026-11-16。Zenodo の閲覧とダウンロードの表は、控え（zenodoStats）と一行ずつ合う。 */
       const zs = o && o.zenodoStats ? o.zenodoStats.records : null;
