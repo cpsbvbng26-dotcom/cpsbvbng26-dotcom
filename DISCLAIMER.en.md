@@ -1,6 +1,6 @@
 # Disclaimer
 
-Last updated: 2026-11-24 (Japan time).
+Last updated: 2026-11-30 (Japan time).
 
 Japanese: [免責事項](DISCLAIMER.md). It governs where this translation differs.
 
@@ -56,11 +56,16 @@ Where a licence is a contract between the operator and a consumer, the operator 
 Linked sites are run by their own operators.
 The operator has not checked their content and does not guarantee it.
 
-## Posts on X
+## Social media
 
-The operator also posts on X.
-Posts on X are written relatively loosely, compared with this page and the records in the repositories.
-Where a post on X differs from the records in the repositories, the records govern.
+The operator also posts on X and other social media.
+Only social media is run loosely.
+The operator's social media posts are outside this site's policies and checks, and are not verified as strictly as this site.
+Where a social media post and this site differ, this site prevails.
+Social media posts form no part of this site's terms or commitments.
+The looseness concerns only how strictly posts are checked; the law is observed on social media too.
+In this section, "this site" means the repositories this page covers and the sites built from them.
+This section was added on 2026-11-30 at the user's request. It widens the former section "Posts on X".
 
 ## Statements about people
 
