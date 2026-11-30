@@ -2427,7 +2427,7 @@ console.log('\n12b. 予想の英語サイト（golden-window-conjecture.vercel.a
 
 /* ---------- 作者のサイトの意匠が、生成もとの数から描いたものと同じか（2026-11-14） ----------
  *
- * 帯・銘・飾り・年表の棒と意匠の CSS は、researcher-profile の design.js が描く。頁に写したあとで手で直すと、
+ * 帯・銘・窓（2026-12-01）・飾り・年表の棒と意匠の CSS は、researcher-profile の design.js が描く。頁に写したあとで手で直すと、
  * 次の生成で黙って戻る。design.js を呼んで、頁の SVG と CSS を一字一句で突き合わせる。
  * ロゴ（favicon.svg、手で置いたもの）は、design.js の寸法から描いたものと一字一句同じであること。飾りの比はそこから取る。
  * 年表の数（researcher-profile の register-timeline.json）は、self-correction の data/register.csv から数え直したものと同じであること。 */
@@ -2444,11 +2444,13 @@ console.log('\n12b2. 作者のサイトの意匠と、訂正の登録簿の年�
     const bad = [];
     if (!design || !tl) return ['researcher-profile の design.js か build_timeline.js を読めない'];
     if ((x.favicon || '').trim() !== design.logoSvg()) bad.push('favicon.svg が design.js のロゴの寸法と違う');
-    const want = { band: design.bandSvg(), seal: design.sealSvg(), long: design.ornamentSvg('long'), short: design.ornamentSvg('short') };
+    const want = { band: design.bandSvg(), seal: design.sealSvg(), golden: design.goldenSvg ? design.goldenSvg() : null, long: design.ornamentSvg('long'), short: design.ornamentSvg('short') };
     for (const [f, h] of Object.entries(x.pages)) {
-      const got = [...h.matchAll(/<svg class="(band|seal|orn orn-long|orn orn-short)"[\s\S]*?<\/svg>/g)];
+      const got = [...h.matchAll(/<svg class="(band|seal|golden|orn orn-long|orn orn-short)"[\s\S]*?<\/svg>/g)];
       if (!got.length) bad.push(f + ' に意匠が無い');
-      got.forEach((m) => { const k = { band: 'band', seal: 'seal', 'orn orn-long': 'long', 'orn orn-short': 'short' }[m[1]]; if (m[0] !== want[k]) bad.push(f + ' の ' + k + ' が生成もとと違う'); });
+      got.forEach((m) => { const k = { band: 'band', seal: 'seal', golden: 'golden', 'orn orn-long': 'long', 'orn orn-short': 'short' }[m[1]]; if (m[0] !== want[k]) bad.push(f + ' の ' + k + ' が生成もとと違う'); });
+      /* 2026-12-01。最初の画面の窓（黄金比の長方形の図）は、銘と同じく一頁に一つ。 */
+      if (got.filter((m) => m[1] === 'golden').length !== 1) bad.push(f + ' の窓が一つでない');
       if (h.indexOf(design.css()) < 0) bad.push(f + ' の意匠の CSS が生成もとと違う');
       const rows = [...h.matchAll(/<li><time datetime="(\d{4}-\d{2}-\d{2})">\1<\/time>(<svg class="tl-bar"[\s\S]*?<\/svg>)<span class="tl-count">(\d+)/g)];
       const max = Math.max(0, ...rows.map((m) => Number(m[3])));
@@ -2469,19 +2471,22 @@ console.log('\n12b2. 作者のサイトの意匠と、訂正の登録簿の年�
   const 実 = { favicon: read(R, 'favicon.svg'), pages: Object.fromEntries(pages.map((f) => [f, read(R, f) || ''])),
     csv: read('self-correction', path.join('data', 'register.csv')), toml: read('self-correction', 'register.toml'), json };
   const now = 判定(実);
-  check('生成した頁（' + pages.length + ' 頁）の帯・銘・飾り・年表の棒・意匠の CSS が design.js の描くものと一字一句同じで、favicon.svg がロゴの寸法どおりで、年表の数が self-correction の register.csv から数えたものと同じ',
+  check('生成した頁（' + pages.length + ' 頁）の帯・銘・窓・飾り・年表の棒・意匠の CSS が design.js の描くものと一字一句同じで、favicon.svg がロゴの寸法どおりで、年表の数が self-correction の register.csv から数えたものと同じ',
     pages.length > 20 && now.length === 0, now.slice(0, 5).join(' / '));
   const 替 = (f, a, b) => Object.assign({}, 実, { pages: Object.assign({}, 実.pages, { [f]: 実.pages[f].replace(a, b) }) });
   const 壊す = [
     ['favicon の枠の太さを変える', Object.assign({}, 実, { favicon: (実.favicon || '').replace('stroke-width="3"', 'stroke-width="2"') })],
-    ['帯の枠の間を変える', 替('cv.html', 'width="16" height="8" patternUnits', 'width="18" height="8" patternUnits')],
+    /* 2026-12-01 から、帯の型の一周りはフィボナッチ語の 34 拍の長さである。手で直す壊し方は前と同じく、一周りを延ばす。 */
+    ['帯の枠の間を変える', 替('cv.html', /(<pattern id="band-frames" width=")([\d.]+)/, (m, a, v) => a + String(Number(v) + 2))],
+    ['窓の正方形を手で動かす', 替('index.html', /(<rect x=")([\d.]+)(" y="[\d.]+" width="[\d.]+" height="[\d.]+" class="golden-sq golden-2"\/>)/, (m, a, v, c) => a + String(Number(v) + 1) + c)],
+    ['窓を一つ抜く', 替('notes/mission.html', /<svg class="golden"[\s\S]*?<\/svg>/, '')],
     ['節の飾りの棒を延ばす', 替('notes/mission.html', /(<svg class="orn orn-short"[\s\S]*?class="orn-frame"[^>]*\/><rect x="13" y="4.25" width=")27(")/, '$128$2')],
     ['意匠の CSS を手で直す', 替('index.en.html', '.band { display: block; }', '.band { display: block; opacity: .9; }')],
     ['年表の棒の幅を変える', 替('index.html', /(<rect width=")[\d.]+(" height="8" class="tl-fill"\/>)/, '$1' + '1' + '$2')],
     ['登録簿に一行足す', Object.assign({}, 実, { csv: (実.csv || '') + 'XX-999,open,t,,,,,,,,,,,,,,,2026-11-14,同時,紙面\n' })],
   ];
   const 落ちた = 壊す.filter(([, y]) => 判定(y).length > 0).map(([n]) => n);
-  check('壊して確かめる：ロゴの寸法・帯・節の飾り・意匠の CSS・年表の棒・登録簿の行のどれを崩しても落ちる（' + 落ちた.length + ' / ' + 壊す.length + '）',
+  check('壊して確かめる：ロゴの寸法・帯・窓・節の飾り・意匠の CSS・年表の棒・登録簿の行のどれを崩しても落ちる（' + 落ちた.length + ' / ' + 壊す.length + '）',
     落ちた.length === 壊す.length, 壊す.filter(([n]) => !落ちた.includes(n)).map(([n]) => n).join(' / '));
 }
 
