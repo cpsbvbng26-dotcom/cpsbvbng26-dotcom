@@ -96,7 +96,7 @@ Issues are public on GitHub.
 Whether or not the operator is a business handling personal information, the operator follows what the Act on the Protection of Personal Information requires of such a business.
 The record of corrections does not carry the name or contact details of the person who asked.
 Personal information received is not passed to a third party without the consent of the person concerned, except where the law allows it.
-The title and text of an issue reach a language model only with the consent of the person concerned, as the next section sets out.
+From 2026-11-30, the title and text of an issue are given to no language model, as the next section sets out.
 A request from the person concerned to disclose, correct, stop using or erase personal information received is accepted at the email address in the section "Statements about people".
 No fee is charged.
 The operator's address is given without delay to a person whose personal information the operator has received, on request.
@@ -105,30 +105,30 @@ A complaint about how personal information is handled is accepted at the same em
 
 ## Issues and the language model
 
-The operator works on these repositories with Claude Code.
-During that work, the title and text of an issue may be given to Claude, the language model of Anthropic.
+From 2026-11-30, nothing written by anyone other than the operator is given to any language model.
+What is not given is the title, text and comments of an issue, and the content of an email.
+Nothing is given even with consent.
+The operator reads and answers them in person.
+Only scripts that follow fixed rules (the checked intake and the checks) are used to handle them.
+The box of consent to giving an issue to a language model was removed from the error report form (error-report.yml).
+The change narrows the handling, so it took effect from 2026-11-30 without notice.
+The owner asked for this on 2026-11-30, and Claude decided it.
+The same box was removed from the error report form of deposit-check.
+The error report forms of golden-window-resolution, research-collaboration, legal-and-governance, verification-hub, omscs-preparation, reading-ledger, submission-templates, budo-first-person-notes, family-history-archive, social-data-experiments, site-legal-risk, boys-school-philosophy are word-for-word copies of the form above, and have no consent box.
+The consent box was also removed from the proposal, request and rights-holder forms of research-collaboration.
+How issues from these forms are handled is in the section "Giving issues to a language model" of research-collaboration's [Personal data](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.en.md) statement.
+The operator maintains these repositories with Claude Code.
+It is a tool of the operator's own work.
+That work handles only issues the operator opened and what the operator wrote.
+
+From 2026-11-13 to 2026-11-29, the title and text of an issue opened with the consent box ticked could be given to Claude, the language model of Anthropic.
 Anthropic is a company in the United States.
-The operator treats the title and text of an issue opened by anyone other than the operator, when given to Claude, as a provision of personal data to a third party in a foreign country under Article 28 of Japan's Act on the Protection of Personal Information.
+The operator treated the title and text of an issue opened by anyone other than the operator, when given to Claude, as a provision of personal data to a third party in a foreign country under Article 28 of Japan's Act on the Protection of Personal Information.
 Paragraph 1 of that Article requires the prior consent of the person concerned to such a provision.
 Paragraph 2 requires that, when seeking that consent, the person is given information on the system for the protection of personal information in that country, on the measures the third party takes to protect personal information, and other information that would help the person.
-
-The error report form (error-report.yml) shows this section and asks, in a required box, for consent to giving the title and text to Claude.
-Only the title and text of an issue opened with that box ticked are given to Claude.
-An issue from another form, and an issue opened without a form, are given neither to Claude nor to any other language model.
-Comments and the content of emails are not given to a language model either.
-The operator reads and answers them without one.
-Issues the operator opens are not covered by this.
-The same applies to issues opened before 2026-11-13.
-The consent can be withdrawn at any time, in an issue or by email.
-After it is withdrawn, that issue is no longer given to a language model.
-What was done before the withdrawal stays lawful.
-The error report form of deposit-check has the same box, and an issue opened from it is handled as this section sets out.
-The error report forms of golden-window-resolution, research-collaboration, legal-and-governance, verification-hub, omscs-preparation, reading-ledger, submission-templates, budo-first-person-notes, family-history-archive, social-data-experiments, site-legal-risk, boys-school-philosophy are word-for-word copies of the form above, and an issue opened from them is handled as this section sets out.
-In research-collaboration, the proposal, request and rights-holder forms also have a consent box.
-That box is optional, and the title and text of an issue opened with it ticked may also be given to Claude.
-"An issue from another form" above does not include issues from these forms.
-How issues from these forms are handled is in the section "Giving issues to a language model" of research-collaboration's [Personal data](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.en.md) statement.
-The system of the United States and Anthropic's measures that these forms point to are those in this section.
+The facts of that period stay in the record.
+What was given then is not used from now on.
+The information shown when consent was sought in that period is as follows.
 
 For the system of the United States, the operator relies on the [information on the system of the United States](https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/) that Japan's Personal Information Protection Commission publishes.
 For the federal level, the Commission states 「包括的な法令は存在しない。」 (that there is no comprehensive law).
