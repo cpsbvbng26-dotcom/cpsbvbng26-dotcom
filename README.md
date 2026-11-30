@@ -313,7 +313,7 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 ```
 node verification/check_text.js      # 誤変換とバッジ記法
 node verification/check_contrast.js  # 配色の読みやすさ 1329 項目
-node verification/check_site.js      # サイトの構造 1017 項目
+node verification/check_site.js      # サイトの構造 1026 項目
 node verification/check_trinity.js   # 作用素の数値 90 項目
 ```
 

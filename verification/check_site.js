@@ -3421,13 +3421,122 @@ section('10.67 見た目（最初の画面・図・写真・絞り込み・共�
      カード.length === 0 && 余り.length === 0, カード.concat(余り).slice(0, 5).join(', '));
 
   /* 442. 頁の下の欄は一行。名前・連絡・免責・最終更新だけで、ほかのリンクを置かない。
-   * 2026-11-22。利用者が求めたデザインに関する法的な扱いの頁を、下の欄からつなぐ。足すのはその一つだけで、ほかのリンクは置かないまま。 */
-  const 下欄 = 生成.filter((f) => {
-    const ft = (/<footer>([\s\S]*?)<\/footer>/.exec(read(f)) || [])[1] || '';
+   * 2026-11-22。利用者が求めたデザインに関する法的な扱いの頁を、下の欄からつなぐ。足すのはその一つだけで、ほかのリンクは置かないまま。
+   * 2026-11-30。利用者が求めた「SNS だけは緩く運用しています」を、免責事項のすぐ後に、免責事項の「SNS での発信」の節への道として足す。
+   * 日本語の頁は日本語の節へ、ほかの言語の頁は英語の節へ向く。足すのはこの一つだけで、ほかのリンクは置かないまま。 */
+  const 下欄の問題 = (f, h) => {
+    const ft = (/<footer>([\s\S]*?)<\/footer>/.exec(h) || [])[1] || '';
     const a = [...ft.matchAll(/<a href="([^"]+)"/g)].map((m) => m[1]);
-    return a.length !== 3 || !/\/issues\/new\/choose$/.test(a[0]) || !/\/DISCLAIMER(\.en)?\.md$/.test(a[1]) || !/^\.\/(\.\.\/)?(notes\/)?design-legal(\.en)?\.html$/.test(a[2]) || /Built with/.test(ft);
-  });
-  ok('生成した頁の下の欄が、連絡と免責とデザインに関する法的な扱いの頁の三つのリンクと名前と日付だけである', 下欄.length === 0, 下欄.join(', '));
+    const sns = /<html lang="ja"/.test(h) ? /\/DISCLAIMER\.md#sns-での発信$/ : /\/DISCLAIMER\.en\.md#social-media$/;
+    return a.length !== 4 || !/\/issues\/new\/choose$/.test(a[0]) || !/\/DISCLAIMER(\.en)?\.md$/.test(a[1]) || !sns.test(a[2])
+      || !/^\.\/(\.\.\/)?(notes\/)?design-legal(\.en)?\.html$/.test(a[3]) || /Built with/.test(ft);
+  };
+  const 下欄 = 生成.filter((f) => 下欄の問題(f, read(f)));
+  ok('生成した頁の下の欄が、連絡と免責と SNS の扱いとデザインに関する法的な扱いの頁の四つのリンクと名前と日付だけである', 下欄.length === 0, 下欄.join(', '));
+  {
+    const top = read('index.html'), en = read('index.en.html');
+    const 壊 = [
+      top.replace(/ · <a href="[^"]*#sns-での発信"[^>]*>[^<]*<\/a>/, ''),
+      top.replace('#sns-での発信', '#social-media'),
+      en.replace('#social-media', '#sns-での発信'),
+      top.replace(' · <span class="updated">', ' · <a href="https://example.com/">x</a> · <span class="updated">'),
+    ];
+    ok('壊して確かめる：SNS の道を外す・日本語の頁を英語の節へ向ける・英語の頁を日本語の節へ向ける・リンクを一つ足すのどれでも落ちる',
+       壊.every((h, i) => 下欄の問題(i === 2 ? 'index.en.html' : 'index.html', h)));
+  }
+}
+
+/* ------------------------------------------------- 10.72 SNS だけは緩く運用していること（2026-11-30）
+ *
+ * 利用者が求めた。免責事項の「SNS での発信」の節が、決まった五つの文を日英で持つ。
+ * 下の欄の道（上の 442）が指す見出しが、節の見出しとして実際にある。
+ * 緩いのは確かめの厳密さだけで、法令は守ると書く文を落とさない。
+ */
+{
+  const SNS_JA = ['SNS だけは、緩く運用しています。',
+    '運営者の SNS の投稿は、このサイトの規程と検査の対象の外にあり、このサイトほど厳密には確かめていません。',
+    'SNS の投稿とこのサイトの記載が食い違うときは、このサイトの記載が正です。',
+    'SNS の投稿は、このサイトの規程や約束の一部ではありません。',
+    '緩いのは確かめの厳密さのことで、法令は SNS でも守ります。'];
+  const SNS_EN = ['Only social media is run loosely.',
+    "The operator's social media posts are outside this site's policies and checks, and are not verified as strictly as this site.",
+    'Where a social media post and this site differ, this site prevails.',
+    "Social media posts form no part of this site's terms or commitments.",
+    'The looseness concerns only how strictly posts are checked; the law is observed on social media too.'];
+  const 節 = (t, h) => { const i = t.indexOf('\n' + h + '\n'); if (i < 0) return ''; const j = t.indexOf('\n## ', i + 1); return t.slice(i, j < 0 ? t.length : j); };
+  const 問題 = (ja, en) => {
+    const bad = [];
+    const sj = 節(ja, '## SNS での発信'), se = 節(en, '## Social media');
+    if (!sj) bad.push('日本語の節が無い');
+    if (!se) bad.push('英語の節が無い');
+    SNS_JA.forEach((x) => { if (sj.indexOf('\n' + x + '\n') < 0) bad.push('日本語の文：' + x.slice(0, 12)); });
+    SNS_EN.forEach((x) => { if (se.indexOf('\n' + x + '\n') < 0) bad.push('英語の文：' + x.slice(0, 16)); });
+    if (/## X での発信|## Posts on X/.test(ja + en)) bad.push('古い節の見出しが残る');
+    if (/https?:\/\/(x|twitter)\.com\//.test(sj + se)) bad.push('SNS のアカウントへの道を置いている');
+    return bad;
+  };
+  const ja = read('DISCLAIMER.md'), en = read('DISCLAIMER.en.md');
+  const b = 問題(ja, en);
+  ok('免責事項の「SNS での発信」（日）と「Social media」（英）の節が、SNS だけは緩く運用していることを決まった五つの文ずつで書き、アカウントへの道を置かない', b.length === 0, b.join(', '));
+  const 壊 = [
+    [ja.replace('SNS だけは、緩く運用しています。', 'SNS も、厳密に運用しています。'), en],
+    [ja.replace('法令は SNS でも守ります。', '法令は SNS では守りません。'), en],
+    [ja, en.replace('this site prevails.', 'the post prevails.')],
+    [ja.replace('## SNS での発信', '## X での発信'), en],
+    [ja.replace('この節の「このサイト」', 'https://x.com/example この節の「このサイト」'), en],
+  ];
+  ok('壊して確かめる：緩さを打ち消す・法令を守る文を崩す・正を投稿に替える・見出しを戻す・アカウントへの道を足すのどれでも落ちる（' + 壊.length + ' 通り）',
+     壊.every(([j, e]) => 問題(j, e).length > 0));
+}
+
+/* ------------------------------------------------- 10.73 学位の表示・広告・肖像（2026-11-30 の法令の点検）
+ *
+ * 軽犯罪法第1条第15号は、学位その他法令により定められた称号を詐称することを罰する。
+ * 頁は学位を目標として書き、取ったとは書かない。構造化データの資格は、発行元の証明の頁を持つ修了証だけにする。
+ * 景品表示法第5条：頁に広告も成果報酬の道も置かない（決めごと 14 の勧誘に応じないことと同じ側）。
+ * 肖像：頁は人の写真を載せない。配る画像は、手で置いたロゴと共有カードの PNG と SVG だけで、写真の形式のファイルを置かない。
+ */
+{
+  const 学位の問題 = (pages, cv) => {
+    const bad = [];
+    pages.forEach(([f, h]) => {
+      const t = h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '');
+      if (/(学士|修士|博士)(号|の学位)?(を|が)(取得しました|取得している|持っています|授与されました)|(holds?|earned|was awarded) an? (bachelor|master|doctor|PhD)/i.test(t)) bad.push(f + ' が学位を持つと書く');
+    });
+    const g = (((cv || {}).jsonld || {})['@graph'] || []).find((x) => x['@type'] === 'Person') || {};
+    (g.hasCredential || []).forEach((c) => {
+      if (c.credentialCategory !== 'certificate' || !/^https:\/\//.test(c.url || '') || /degree|学位/i.test(JSON.stringify(c))) bad.push('構造化データの資格：' + (c.name || '?'));
+    });
+    if (g.honorificSuffix || g.honorificPrefix || g.alumniOf) bad.push('構造化データに敬称か出身校');
+    return bad;
+  };
+  /* 構造化データは、生成した cv.html が持つものを読む（CI はこのリポジトリだけを持つ）。 */
+  const ld = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/.exec(read('cv.html'));
+  let cv = null;
+  try { cv = ld ? { jsonld: JSON.parse(ld[1]) } : null; } catch (e) { cv = null; }
+  const pages = PAGES.filter((f) => /\.html$/.test(f)).map((f) => [f, read(f)]);
+  const b = 学位の問題(pages, cv);
+  ok('頁は学位を目標としてだけ書き、取ったとは書かず、構造化データの資格は証明の頁を持つ修了証だけである（軽犯罪法第1条第15号、' + pages.length + ' 頁）',
+     cv !== null && b.length === 0, cv === null ? 'cv.html の構造化データが読めない' : b.join(', '));
+  if (cv) {
+    const c2 = JSON.parse(JSON.stringify(cv));
+    const p2 = c2.jsonld['@graph'].find((x) => x['@type'] === 'Person');
+    const c3 = JSON.parse(JSON.stringify(cv));
+    c3.jsonld['@graph'].find((x) => x['@type'] === 'Person').honorificSuffix = 'PhD';
+    p2.hasCredential = (p2.hasCredential || []).concat([{ '@type': 'EducationalOccupationalCredential', name: 'Master of Science', credentialCategory: 'degree' }]);
+    const 壊 = [学位の問題([['x.html', '<p>修士号を取得しました。</p>']], cv), 学位の問題([['x.html', '<p>He holds a PhD.</p>']], cv), 学位の問題([], c2), 学位の問題([], c3)];
+    ok('壊して確かめる：日本語で学位を取ったと書く・英語で書く・資格に学位を足す・名に敬称を足すのどれでも落ちる', 壊.every((x) => x.length > 0));
+  }
+  const 広告の問題 = (pages) => pages.filter(([, h]) => /rel="[^"]*sponsored|amzn\.to\/|[?&]tag=[a-z0-9-]+-22|a8\.net\/|moshimo\.com\/|valuecommerce\.com\/|afl\.rakuten\.co\.jp\/|googlesyndication|doubleclick/i.test(h)).map(([f]) => f);
+  const 広 = 広告の問題(pages);
+  ok('頁に広告と成果報酬の道が無い（景品表示法第5条、' + pages.length + ' 頁）', 広.length === 0, 広.join(', '));
+  ok('壊して確かめる：sponsored の札・成果報酬の短い道・広告の配信元のどれを足しても落ちる',
+     ['<a rel="sponsored" href="https://example.com/">', '<a href="https://amzn.to/abc">', '<script src="https://pagead2.googlesyndication.com/x.js">'].every((x) => 広告の問題([['x.html', x]]).length === 1));
+  const 写真の問題 = (files) => files.filter((f) => /\.(jpe?g|webp|gif|heic|heif|avif|bmp|tiff?)$/i.test(f));
+  const files = require('child_process').execFileSync('git', ['ls-files'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter(Boolean);
+  const 写 = 写真の問題(files);
+  ok('リポジトリに写真の形式の画像が無い（肖像を載せない。' + files.length + ' ファイル）', 写.length === 0, 写.join(', '));
+  ok('壊して確かめる：JPEG・WebP・HEIC のどれを足しても落ちる', ['a.jpg', 'b.webp', 'c.HEIC'].every((x) => 写真の問題([x]).length === 1));
 }
 
 /* ------------------------------------------------- 10.60 CI の仕事の名前が名乗っている数
