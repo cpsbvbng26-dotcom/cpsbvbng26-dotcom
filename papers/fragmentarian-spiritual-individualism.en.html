@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5XWy/rMagschx9Dd8TlCI5xwSQNev7bvKHfP2cWYGp8=' 'sha256-tHd4qJ0R/vQfI0CbRTiL3XGSi+Tun7VhOcDbx08aLKA=' 'sha256-xEIumBm9hib706cHxKRcWJ5xUwqNwJIdRC/4mVeA9hE='; style-src 'sha256-tr+Xo5P+1sueyrMbIJjymtpn9vtUaPcsXQwv0+oOcw0='; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5XWy/rMagschx9Dd8TlCI5xwSQNev7bvKHfP2cWYGp8=' 'sha256-tHd4qJ0R/vQfI0CbRTiL3XGSi+Tun7VhOcDbx08aLKA=' 'sha256-xEIumBm9hib706cHxKRcWJ5xUwqNwJIdRC/4mVeA9hE='; style-src 'sha256-fpm8KWkMIbpaz5Q4HskmH+7Xb80/LNCVEprraa5EiYE='; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <title>Fragmentarian Spiritual Individualism | Takuya Nemoto</title>
 <meta name="description" content="Treats life, faith, society, thought and finitude as discrete fragments rather than one continuous story, and builds a discipline for inhabiting fragmentation rather than repairing it.">
 <meta name="robots" content="index, follow">
@@ -823,6 +823,7 @@ header { border-bottom: 1px solid var(--line); }
 .band { display: block; }
 .band-ink { fill: var(--seal-ink); }
 .band-gold-stroke { stroke: var(--seal-gold); }
+.band-gold-fill { fill: var(--seal-gold); }
 .hero .orn-long { display: block; margin: 0 0 var(--sp-5); }
 .hero { position: relative; }
 .seal { display: none; }
@@ -865,6 +866,57 @@ header { border-bottom: 1px solid var(--line); }
 .timeline .tl-fill { fill: var(--accent); }
 .timeline .tl-count { text-align: right; color: var(--text); }
 .timeline-total { margin: var(--sp-3) 0 0; padding-left: var(--sp-4); font-size: var(--fs-sm); color: var(--text); border-left: 2px solid var(--accent); }
+:lang(ja) p, :lang(ja) li, :lang(ja) dd, :lang(ja) figcaption { line-break: strict; }
+:lang(ja) h1, :lang(ja) h2, :lang(ja) h3, :lang(ja) .hero-what, :lang(ja) .entries span { word-break: auto-phrase; }
+p, li, dd { hanging-punctuation: allow-end; }
+.hero h1 { font-feature-settings: "palt" 1; }
+.hero:not(:has(> .eyebrow)) h1 { letter-spacing: .1em; }
+@media (min-width: 62rem) { .hero:not(:has(> .eyebrow)) { --fs-name: 3rem; } }
+.sec-head h2, .profile-section .profile-label { font-family: var(--font-serif); font-feature-settings: "palt" 1; letter-spacing: .06em; }
+.hero-what { font-family: var(--font-serif); font-feature-settings: "palt" 1; letter-spacing: .02em; }
+main { container: page / inline-size; }
+.golden { display: none; }
+.golden-edge { fill: none; stroke: var(--line); stroke-width: .6; }
+.golden-sq { fill: var(--accent); fill-opacity: 0; stroke: var(--accent); stroke-width: .45; stroke-opacity: .7; }
+.golden-0 { fill-opacity: 0.035; }
+.golden-1 { fill-opacity: 0.05; }
+.golden-2 { fill-opacity: 0.072; }
+.golden-3 { fill-opacity: 0.103; }
+.golden-4 { fill-opacity: 0.148; }
+.golden-5 { fill-opacity: 0.213; }
+.golden-6 { fill-opacity: 0.305; }
+.golden-7 { fill-opacity: 0.438; }
+.golden-8 { fill-opacity: 0.6; }
+.golden-9 { fill-opacity: 0.6; }
+.golden-pole { fill: var(--accent); }
+@container page (min-width: 80rem) {
+  .hero { --gw: 16rem; --gh: 9.8885rem; }
+  .hero .golden { display: block; position: absolute; z-index: -1; top: 3rem; right: -8.5rem; width: var(--gw); height: var(--gh); }
+  .hero::after { content: none; }
+  .hero .seal { top: calc(3rem + (var(--gh) - 7rem) / 2); right: calc(-8.5rem + var(--gw) - var(--gh) + (var(--gh) - 7rem) / 2); filter: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .golden-sq, .golden-pole { animation: golden-in .9s ease-out both; }
+  .golden-0 { animation-delay: 0ms; }
+  .golden-1 { animation-delay: 120ms; }
+  .golden-2 { animation-delay: 240ms; }
+  .golden-3 { animation-delay: 360ms; }
+  .golden-4 { animation-delay: 480ms; }
+  .golden-5 { animation-delay: 600ms; }
+  .golden-6 { animation-delay: 720ms; }
+  .golden-7 { animation-delay: 840ms; }
+  .golden-8 { animation-delay: 960ms; }
+  .golden-9 { animation-delay: 1080ms; }
+  .golden-pole { animation-delay: 1300ms; }
+  @keyframes golden-in { from { opacity: 0; } to { opacity: 1; } }
+}
+.rule { height: 5px; background: linear-gradient(90deg, var(--line) 0 calc(61.8034% - 1.25rem), transparent calc(61.8034% - 1.25rem) calc(61.8034% - .5rem), var(--accent) calc(61.8034% - .5rem) calc(61.8034% + .5rem), transparent calc(61.8034% + .5rem) calc(61.8034% + 1.25rem), var(--line) calc(61.8034% + 1.25rem)) 0 50% / 100% 1px no-repeat, linear-gradient(var(--accent), var(--accent)) calc(61.8034% - 2.5px) 50% / 5px 5px no-repeat; }
+@media (max-width: 30rem) {
+  .head-row { flex-wrap: nowrap; align-items: center; gap: var(--sp-3); }
+  .nav { width: auto; flex: 1 1 0; flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: var(--sp-1) 0 var(--sp-1) var(--sp-3); -webkit-mask-image: linear-gradient(90deg, transparent, var(--text) var(--sp-3), var(--text) calc(100% - 3.5rem), transparent calc(100% - 2.25rem), var(--text) calc(100% - 2rem)); mask-image: linear-gradient(90deg, transparent, var(--text) var(--sp-3), var(--text) calc(100% - 3.5rem), transparent calc(100% - 2.25rem), var(--text) calc(100% - 2rem)); }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav .theme-toggle { position: sticky; right: 0; background: var(--bg); }
+}
 footer { border-top: 2px solid var(--seal-gold); }
 @media (max-width: 40rem) {
   .works-table tr { padding: var(--sp-3) var(--sp-4); }
@@ -875,7 +927,7 @@ footer { border-top: 2px solid var(--seal-gold); }
 }
 @media print {
   :root, :root[data-theme="dark"] { --seal-ink: #000; --seal-gold: #000; }
-  .band { display: none; }
+  .band, .golden { display: none; }
   .works-table tr, .timeline li { break-inside: avoid; }
   .works-table tr { background: none; }
   footer { border-top-width: 1px; }
@@ -887,7 +939,7 @@ footer { border-top: 2px solid var(--seal-gold); }
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header>
-  <svg class="band" width="100%" height="8" aria-hidden="true" focusable="false"><defs><pattern id="band-frames" width="16" height="8" patternUnits="userSpaceOnUse"><rect x="6" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/></pattern></defs><rect width="100%" height="8" class="band-ink"/><rect width="100%" height="8" fill="url(#band-frames)"/></svg>
+  <svg class="band" width="100%" height="8" aria-hidden="true" focusable="false"><defs><pattern id="band-frames" width="563.74" height="8" patternUnits="userSpaceOnUse"><rect x="7.71" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="24.02,4 25.42,2.6 26.82,4 25.42,5.4" class="band-gold-fill"/><rect x="39.12" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><rect x="58.54" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="74.85,4 76.25,2.6 77.65,4 76.25,5.4" class="band-gold-fill"/><rect x="89.96" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="106.27,4 107.67,2.6 109.07,4 107.67,5.4" class="band-gold-fill"/><rect x="121.37" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><rect x="140.79" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="157.1,4 158.5,2.6 159.9,4 158.5,5.4" class="band-gold-fill"/><rect x="172.21" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><rect x="191.62" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="207.93,4 209.33,2.6 210.73,4 209.33,5.4" class="band-gold-fill"/><rect x="223.04" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="239.35,4 240.75,2.6 242.15,4 240.75,5.4" class="band-gold-fill"/><rect x="254.46" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><rect x="273.87" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="290.18,4 291.58,2.6 292.98,4 291.58,5.4" class="band-gold-fill"/><rect x="305.29" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="321.6,4 323,2.6 324.4,4 323,5.4" class="band-gold-fill"/><rect x="336.71" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><rect x="356.12" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="372.43,4 373.83,2.6 375.23,4 373.83,5.4" class="band-gold-fill"/><rect x="387.54" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><rect x="406.95" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="423.26,4 424.66,2.6 426.06,4 424.66,5.4" class="band-gold-fill"/><rect x="438.37" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="454.68,4 456.08,2.6 457.48,4 456.08,5.4" class="band-gold-fill"/><rect x="469.79" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><rect x="489.2" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="505.51,4 506.91,2.6 508.31,4 506.91,5.4" class="band-gold-fill"/><rect x="520.62" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><rect x="540.04" y="2" width="4" height="4" fill="none" stroke-width="1" class="band-gold-stroke"/><polygon points="556.34,4 557.74,2.6 559.14,4 557.74,5.4" class="band-gold-fill"/></pattern></defs><rect width="100%" height="8" class="band-ink"/><rect width="100%" height="8" fill="url(#band-frames)"/></svg>
   <div class="wrap head-row">
     <a class="mark" href="#main"><img src="./../favicon.svg" alt="Fragmentarian Spiritual Individualism" width="32" height="32"></a>
     <nav class="nav">
@@ -907,6 +959,7 @@ footer { border-top: 2px solid var(--seal-gold); }
 <main id="main" tabindex="-1">
 
   <section class="wrap hero">
+    <svg class="golden" viewBox="-1 -1 163.8 102" aria-hidden="true" focusable="false"><rect x="0" y="0" width="161.8" height="100" class="golden-edge"/><rect x="0" y="0" width="100" height="100" class="golden-sq golden-0"/><rect x="100" y="0" width="61.8" height="61.8" class="golden-sq golden-1"/><rect x="123.61" y="61.8" width="38.2" height="38.2" class="golden-sq golden-2"/><rect x="100" y="76.39" width="23.61" height="23.61" class="golden-sq golden-3"/><rect x="100" y="61.8" width="14.59" height="14.59" class="golden-sq golden-4"/><rect x="114.59" y="61.8" width="9.02" height="9.02" class="golden-sq golden-5"/><rect x="118.03" y="70.82" width="5.57" height="5.57" class="golden-sq golden-6"/><rect x="114.59" y="72.95" width="3.44" height="3.44" class="golden-sq golden-7"/><rect x="114.59" y="70.82" width="2.13" height="2.13" class="golden-sq golden-8"/><rect x="116.72" y="70.82" width="1.32" height="1.32" class="golden-sq golden-9"/><polygon points="115.48,72.36 117.08,70.76 118.68,72.36 117.08,73.96" class="golden-pole"/></svg>
     <svg class="seal" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><rect x="7" y="7" width="34" height="34" rx="2" class="seal-frame" stroke-width="3"/><rect x="12.5" y="14" width="10" height="3.6" class="seal-fill"/><rect x="15.7" y="14" width="3.6" height="20" class="seal-fill"/><rect x="24.5" y="14" width="3.4" height="20" class="seal-fill"/><rect x="32.1" y="14" width="3.4" height="20" class="seal-fill"/><polygon points="24.5,14 27.9,14 35.5,34 32.1,34" class="seal-fill"/></svg>
     <p class="eyebrow reveal">Paper</p>
     <h1 class="serif reveal">Fragmentarian Spiritual Individualism</h1>
