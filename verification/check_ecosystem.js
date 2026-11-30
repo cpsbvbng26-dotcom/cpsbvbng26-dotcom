@@ -4561,34 +4561,40 @@ console.log('\n12v. 十六度目の見落とし：issue の様式は、他人の
     missed.length === 0 && passOk, missed.concat(passOk ? [] : ['ほかの様式']).join(' / '));
 }
 
-console.log('\n12w. 十七度目の見落とし：issue の題と本文が Claude（Anthropic、米国）に渡ることを、同意の欄と免責事項で扱う（2026-11-13）');
+console.log('\n12w. 他人の書いたものを言語モデルに渡さない（2026-11-30）。2026-11-13 から 2026-11-29 までの同意の欄の扱いは記録に残す');
 {
-  /* 「点検の表」の「第三者への提供」の行は、運営者が個人データを第三者へ渡す仕組みは無いとしていた。作業は Claude Code で行い、
-   * issue の題と本文を読む。読んだものは Anthropic（米国）の言語モデルに渡る。Sophaxis はこれを個人情報保護法第28条の提供として扱い、
-   * 様式の必須の欄で同意を得ている。2026-11-13 に Claude が決めた：同じ形を 10 のリポジトリに当てる。免責事項（両言語）に節を足し、
-   * 誤りの知らせの様式（10 のリポジトリと deposit-check の 11 本）に必須の同意の欄を足し、同意の無い中身は言語モデルに渡さない。
-   * 読み方は CLAUDE.md の共通の決めごと 17（deposit-check は 12）。米国の制度と Anthropic の措置の句は、Sophaxis が取り寄せた
-   * 頁の句（sources-raw.json の pages の spans）にあるものだけ。第28条の句は statutes.json の文にあるものだけ。 */
+  /* 2026-11-13 に Claude が決めた形（十七度目の見落とし）：誤りの知らせの様式の必須の欄で同意を得て、同意のある題と本文だけを Claude に渡す。
+   * 2026-11-30 に利用者が求め、Claude が決めた：運営者のほかの人が書いたものは、同意があっても、どの言語モデルにも渡さない。
+   * 様式から同意の欄を外し、渡さないと日英で書く。免責事項（両言語）の節は、渡さないことと、前の期間の事実と、そのとき示した情報を書く。
+   * 前の期間の事実は消さない。示した情報の句（委員会と Anthropic の頁、第28条）は、取り寄せた句と条文の中にあるものだけ。
+   * CLAUDE.md の決めごと 17（deposit-check は 12）は、他人の書いたものを読まず渡さないと書く。点検の記録は、11-13 の節を残し、11-30 の節を足す。 */
   const REPOS = C.repos.concat(['deposit-check']);
   const ERR = path.join('.github', 'ISSUE_TEMPLATE', 'error-report.yml');
   const PHRASE = 'I consent to the operator giving the title and text of this issue to Claude';
-  const BOX = '        - label: この issue の題と本文を、運営者が Claude（Anthropic、米国）に渡すことに同意します。 / ' + PHRASE + ' (Anthropic, United States).\n          required: true\n';
-  const JA = ['issue の題と本文が言語モデルに渡るのは、次の節のとおり、本人の同意があるときだけです。', '\n## issue の中身と言語モデル\n',
-    '運営者のほかの人が開いた issue の題と本文が Claude に渡ることを、運営者は、個人情報保護法第 28 条の「外国にある第三者への提供」として扱います。',
-    '誤りの知らせの様式（error-report.yml）は、この節を示したうえで、題と本文が Claude に渡ることへの同意を、必須の欄で求めます。',
-    'Claude に渡すのは、この欄に印を付けて開かれた issue の題と本文だけです。', 'ほかの様式の issue と、様式を通らずに開かれた issue は、Claude にもほかの言語モデルにも渡しません。',
-    'コメントとメールの中身も、言語モデルに渡しません。', '同意は、issue かメールで、いつでも撤回できます。',
-    'deposit-check の誤りの知らせの様式も同じ欄を持ち、そこから開かれた issue も、この節のとおりに扱います。', 'その設定は、この頁では確かめていません。'];
-  const EN = ['The title and text of an issue reach a language model only with the consent of the person concerned, as the next section sets out.', '\n## Issues and the language model\n',
-    "under Article 28 of Japan's Act on the Protection of Personal Information.", 'The error report form (error-report.yml) shows this section and asks, in a required box, for consent to giving the title and text to Claude.',
-    'Only the title and text of an issue opened with that box ticked are given to Claude.', 'An issue from another form, and an issue opened without a form, are given neither to Claude nor to any other language model.',
-    'Comments and the content of emails are not given to a language model either.', 'The consent can be withdrawn at any time, in an issue or by email.',
-    'The error report form of deposit-check has the same box, and an issue opened from it is handled as this section sets out.', 'Those settings have not been checked for this page.'];
+  const NOGIVE = ['        この issue の題・本文・コメントは、どの言語モデルにも渡しません。メールの中身も渡しません。運営者が自分で読み、決まった規則の台本だけで扱います。2026-11-30 に、言語モデルに渡すことへの同意の欄を外しました。\n',
+    '        The title, text and comments of this issue are given to no language model, and neither is the content of an email. The operator reads them in person and handles them only with scripts that follow fixed rules. The box of consent to giving an issue to a language model was removed on 2026-11-30.\n'];
+  const JA = ['2026-11-30 から、issue の題と本文は、次の節のとおり、どの言語モデルにも渡しません。', '\n## issue の中身と言語モデル\n',
+    '2026-11-30 から、運営者のほかの人が書いたものは、どの言語モデルにも渡しません。', '渡さないものは、issue の題・本文・コメントと、メールの中身です。', '同意があっても渡しません。',
+    '誤りの知らせの様式（error-report.yml）から、言語モデルに渡すことへの同意の欄を外しました。', '扱いを狭める変更なので、予告をせずに、2026-11-30 から効かせました。',
+    'deposit-check の誤りの知らせの様式も、同じ欄を外しました。', 'research-collaboration の申し出・求め・権利者の知らせの様式からも、同意の欄を外しました。',
+    'これは運営者自身の作業の道具です。', 'その作業で扱うのは、運営者が自分で開いた issue と、運営者が自分で書いたものだけです。',
+    '2026-11-13 から 2026-11-29 までは、同意の欄に印を付けて開かれた issue の題と本文が、Anthropic の言語モデル Claude に渡ることがありました。',
+    '運営者は、運営者のほかの人が開いた issue の題と本文が Claude に渡ることを、個人情報保護法第 28 条の「外国にある第三者への提供」として扱っていました。',
+    'この期間の事実は、記録から消しません。', 'そのときに渡したものを、これから使うことはありません。', 'その設定は、この頁では確かめていません。'];
+  const EN = ['From 2026-11-30, the title and text of an issue are given to no language model, as the next section sets out.', '\n## Issues and the language model\n',
+    'From 2026-11-30, nothing written by anyone other than the operator is given to any language model.', 'What is not given is the title, text and comments of an issue, and the content of an email.', 'Nothing is given even with consent.',
+    'The box of consent to giving an issue to a language model was removed from the error report form (error-report.yml).', 'The change narrows the handling, so it took effect from 2026-11-30 without notice.',
+    'The same box was removed from the error report form of deposit-check.', 'The consent box was also removed from the proposal, request and rights-holder forms of research-collaboration.',
+    "It is a tool of the operator's own work.", 'That work handles only issues the operator opened and what the operator wrote.',
+    'From 2026-11-13 to 2026-11-29, the title and text of an issue opened with the consent box ticked could be given to Claude, the language model of Anthropic.',
+    'The facts of that period stay in the record.', 'What was given then is not used from now on.', 'Those settings have not been checked for this page.'];
+  /* 前の文（同意があれば渡す）が戻れば落とす。 */
+  const OLD = ['issue の題と本文が言語モデルに渡るのは、次の節のとおり、本人の同意があるときだけです。', 'Claude に渡すのは、この欄に印を付けて開かれた issue の題と本文だけです。', 'Only the title and text of an issue opened with that box ticked are given to Claude.'];
   /* 確かめられない設定に拠る約束を書かない。 */
   const PROMISE = /学習に使われ(ません|ない)|学習には使|削除されます|保存されません|not used (for|to) train|never (stored|kept|used for training)|deleted after/i;
-  const RULE = ['17. **issue の中身を言語モデルに渡すのは、本人の同意がある題と本文だけにする。**', '（"' + PHRASE + '"）を引用符で囲んで渡し', '`list_issues` で一覧を取らない（本文も返る）。コメントは読まない。メールの中身は扱わない。'];
-  const RULE_DC = ['12. **issue の中身を言語モデルに渡すのは、本人の同意がある題と本文だけにする。**', '`list_issues` で一覧を取らない。コメントは読まない。'];
-  const AUD = path.join('cpsbvbng26-dotcom', 'docs', 'legal-audit-2026-11-12.md'), HEAD = '\n## 2026-11-13：十七度目の見落とし\n';
+  const RULE = ['. **他人の書いたものを言語モデルに渡さない。**', 'Claude にもほかの言語モデルにも渡さない。同意があっても渡さない。', 'どの様式にも、言語モデルに渡すことへの同意の欄を置かない。',
+    'Claude は、運営者のほかの人が開いた issue・コメント・投稿・メールを読まない。', '利用者（運営者）が開いた issue だけを読む。', '2026-11-30 に利用者が求め、Claude が決めた。'];
+  const HEAD = '\n## 2026-11-13：十七度目の見落とし\n', HEAD2 = '\n## 2026-11-30：言語モデルに渡さないこと\n';
   const KINDS = ['誤り', '根拠不足', '漏れ', '表現', '問題なし'];
   const ST = JSON.parse(read('cpsbvbng26-dotcom', path.join('verification', 'statutes.json')))['条文'];
   const rawText = read('sophaxis', path.join('verification', 'sources-raw.json'));
@@ -4596,14 +4602,16 @@ console.log('\n12w. 十七度目の見落とし：issue の題と本文が Claud
   const spansOf = (k) => ((PAGES || {})[k] || {}).spans ? PAGES[k].spans.map((x) => x.text) : [];
   const x = { disc: read('cpsbvbng26-dotcom', 'DISCLAIMER.md') || '', discEn: read('cpsbvbng26-dotcom', 'DISCLAIMER.en.md') || '', aud: read('cpsbvbng26-dotcom', path.join('docs', 'legal-audit-2026-11-12.md')) || '',
     forms: Object.fromEntries(REPOS.map((r) => [r, read(r, ERR)])), claude: Object.fromEntries(REPOS.map((r) => [r, read(r, 'CLAUDE.md') || ''])) };
-  const others = { bug: 0, used: 0 };
-  for (const r of REPOS) { const d = path.join(ROOT, r, '.github', 'ISSUE_TEMPLATE'); if (fs.existsSync(d)) fs.readdirSync(d).forEach((n) => { if (n === 'bug_report.yml') others.bug++; if (n === 'used-this-data.yml') others.used++; }); }
+  const sectionOf = (a, h) => { const i = a.indexOf(h), j = i < 0 ? -1 : a.indexOf('\n## ', i + h.length); return i < 0 || j < 0 ? '' : a.slice(i, j); };
+  const tableOf = (s) => { const t0 = s.indexOf('\n| 箇所 | 法令と条 | 要件 | 事実 | 判定 | 対応 |\n| --- | --- | --- | --- | --- | --- |\n'); return t0 < 0 ? [] : s.slice(t0 + 1).split('\n\n')[0].split('\n').slice(2).map((l) => l.replace(/^\| | \|$/g, '').split(' | ')); };
+  const countsOk = (s, rows) => { const m = /この表の判定は、([^。]+)です。/.exec(s); if (!m) return false; const said = Object.fromEntries(m[1].split('、').map((z) => { const [k, n] = z.trim().split(' '); return [k, Number(n)]; })); return KINDS.every((k) => (said[k] || 0) === rows.filter((y) => y[4] === k).length); };
   function problems(c) {
     const bad = [];
     for (const s of JA) if (!c.disc.includes(s)) bad.push('免責事項に「' + s.trim().slice(0, 24) + '」が無い');
     for (const s of EN) if (!c.discEn.includes(s)) bad.push('英語の免責事項に「' + s.trim().slice(0, 30) + '」が無い');
+    for (const s of OLD) if (c.disc.includes(s) || c.discEn.includes(s)) bad.push('免責事項に前の文「' + s.slice(0, 20) + '」が残る');
     if (PROMISE.test(c.disc) || PROMISE.test(c.discEn)) bad.push('免責事項が、確かめられない保ち方や使い方を約束する');
-    /* 免責事項の 「…」 と "…" の句のうち、委員会と Anthropic の頁のものは、取り寄せた句そのもの。第28条の句は条文の中。 */
+    /* 前の期間に示した情報の句は、取り寄せた句そのもの。第28条の句は条文の中。 */
     if (PAGES === null) bad.push('sophaxis の sources-raw.json が並んでいない');
     else {
       const ppc = spansOf('ppc-report-us'), ant = spansOf('anthropic-privacy');
@@ -4615,62 +4623,71 @@ console.log('\n12w. 十七度目の見落とし：issue の題と本文が Claud
     const sec = (() => { const i = c.disc.indexOf('\n## issue の中身と言語モデル\n'); const j = c.disc.indexOf('\n## ', i + 5); return i < 0 ? '' : c.disc.slice(i, j < 0 ? undefined : j); })();
     const q28 = [...sec.matchAll(/「([^」]+)」/g)].map((m) => m[1]).filter((q) => /外国|当該/.test(q) && q !== '外国にある第三者への提供');
     if (q28.length < 2 || !q28.every((q) => a28.includes(q))) bad.push('免責事項の第28条の句が条文に無い');
-    /* 11 本の様式。一字一句同じで、必須の同意の欄を持つ。 */
+    /* 様式。正本は同意の欄を持たず、渡さないと日英で書き、写しは一字一句同じ。 */
+    const f0 = c.forms['cpsbvbng26-dotcom'];
+    if (f0 === null) bad.push('正本の様式が無い');
+    else {
+      if (/\n    id: consent\n/.test(f0) || f0.includes(PHRASE)) bad.push('正本の様式に同意の欄が残る');
+      for (const s of NOGIVE) if (!f0.includes(s)) bad.push('正本の様式に渡さない文が無い：' + s.trim().slice(0, 20));
+    }
     for (const r of REPOS) {
       const t = c.forms[r];
       if (t === null) { bad.push(r + ' に誤りの知らせの様式が無い'); continue; }
-      const field = (t.split('\n  - type: ').find((f) => /^checkboxes\n    id: consent\n/.test(f)) || '') + '\n';
-      if (!field.includes(BOX.trimEnd()) || !field.includes('個人情報保護法第 28 条') || !field.includes('メールの中身は、言語モデルに渡しません。') || !field.includes('The content of an email is not given to a language model.')) bad.push(r + ' の様式に必須の同意の欄が無い');
-      if (t !== c.forms['cpsbvbng26-dotcom']) bad.push(r + ' の様式が cpsbvbng26-dotcom と違う');
+      if (t !== f0) bad.push(r + ' の様式が cpsbvbng26-dotcom と違う');
     }
-    for (const r of C.repos) if (!RULE.every((s) => c.claude[r].includes(s))) bad.push(r + ' の CLAUDE.md に決めごと 17 が無い');
-    if (!RULE_DC.every((s) => c.claude['deposit-check'].includes(s))) bad.push('deposit-check の CLAUDE.md に決めごと 12 が無い');
-    /* 記録の節。 */
-    const a = c.aud, i = a.indexOf(HEAD), j = i < 0 ? -1 : a.indexOf('\n## ', i + HEAD.length);
-    const s17 = i < 0 || j < 0 ? '' : a.slice(i, j).split('\n### 下げられずに残る危険\n').join('\n');
-    if (!s17 || a.indexOf('\n## 調べた法令\n') < i) return bad.concat(['記録の節が無いか、調べた法令の後にある']);
-    const t0 = s17.indexOf('\n| 箇所 | 法令と条 | 要件 | 事実 | 判定 | 対応 |\n| --- | --- | --- | --- | --- | --- |\n');
-    const rows = t0 < 0 ? [] : s17.slice(t0 + 1).split('\n\n')[0].split('\n').slice(2).map((l) => l.replace(/^\| | \|$/g, '').split(' | '));
-    if (rows.length < 8 || !rows.every((y) => y.length === 6 && KINDS.includes(y[4]))) bad.push('記録の表の形');
-    const m = /この表の判定は、([^。]+)です。/.exec(s17);
-    const said = m ? Object.fromEntries(m[1].split('、').map((z) => { const [k, n] = z.trim().split(' '); return [k, Number(n)]; })) : {};
-    if (!m || !KINDS.every((k) => (said[k] || 0) === rows.filter((y) => y[4] === k).length)) bad.push('記録の判定の数');
-    for (const y of rows.filter((z) => z[4] !== '問題なし')) if (!/2026-11-13 に Claude が決めました。[^|]*ためです$/.test(y[5])) bad.push('決めた者か理由の無い行：' + y[0].slice(0, 20));
-    if (!s17.includes('「点検の表」の「第三者への提供」の行は、問題なしとしていました。この判定は誤りでした。')) bad.push('前の行を誤りとした文');
-    if (!s17.includes('誤りの知らせの様式（`error-report.yml`、10 のリポジトリと deposit-check の ' + REPOS.filter((r) => c.forms[r] !== null).length + ' 本）')
-      || !s17.includes('ほかの様式（不具合の報告 ' + others.bug + ' 本、使われた記録 ' + others.used + ' 本）')) bad.push('記録が名乗る様式の数');
-    const r28 = [...s17.matchAll(/「([^」]+)」/g)].map((z) => z[1]).filter((q) => /^あらかじめ外国|^当該外国/.test(q));
-    if (r28.length < 2 || !r28.every((q) => a28.includes(q))) bad.push('記録の第28条の句が条文に無い');
-    if (!s17.includes('この節も、弁護士は見ていません。') || /弁護士(が|の)(確かめ|確認し)(た|まし)/.test(s17)) bad.push('弁護士の一文');
+    for (const r of C.repos) {
+      if (!RULE.every((s) => c.claude[r].includes(s))) bad.push(r + ' の CLAUDE.md に新しい決めごと 17 が無い');
+      if (c.claude[r].includes(PHRASE)) bad.push(r + ' の CLAUDE.md に同意の文で読む前の決めごとが残る');
+    }
+    if (!RULE.every((s) => c.claude['deposit-check'].includes(s)) || !c.claude['deposit-check'].includes('\n12. **他人の書いたものを言語モデルに渡さない。**')) bad.push('deposit-check の CLAUDE.md に新しい決めごと 12 が無い');
+    /* 記録。11-13 の節は残り、11-30 の節が調べた法令の前にある。 */
+    const a = c.aud, s17 = sectionOf(a, HEAD).split('\n### 下げられずに残る危険\n').join('\n'), s30 = sectionOf(a, HEAD2);
+    if (!s17 || a.indexOf('\n## 調べた法令\n') < a.indexOf(HEAD)) bad.push('11-13 の記録の節が無いか、調べた法令の後にある');
+    else {
+      const rows = tableOf(s17);
+      if (rows.length < 8 || !rows.every((y) => y.length === 6 && KINDS.includes(y[4])) || !countsOk(s17, rows)) bad.push('11-13 の記録の表か判定の数');
+      if (!s17.includes('「点検の表」の「第三者への提供」の行は、問題なしとしていました。この判定は誤りでした。')) bad.push('11-13 の記録の、前の行を誤りとした文');
+    }
+    if (!s30 || a.indexOf('\n## 調べた法令\n') < a.indexOf(HEAD2)) return bad.concat(['11-30 の記録の節が無いか、調べた法令の後にある']);
+    const rows = tableOf(s30);
+    if (rows.length < 3 || !rows.every((y) => y.length === 6 && KINDS.includes(y[4])) || !countsOk(s30, rows)) bad.push('11-30 の記録の表か判定の数');
+    for (const y of rows) if (!/2026-11-30 に(?:利用者が求め、| )Claude が決めました。[^|]*ためです$/.test(y[5])) bad.push('11-30 の記録の、決めた者か理由の無い行：' + y[0].slice(0, 20));
+    const r28 = [...s30.matchAll(/「([^」]+)」/g)].map((z) => z[1]).filter((q) => /^あらかじめ外国/.test(q));
+    if (r28.length < 1 || !r28.every((q) => a28.includes(q))) bad.push('11-30 の記録の第28条の句が条文に無い');
+    for (const w of ['誤りの知らせの様式（正本と、そのすべての写し）と、research-collaboration と legal-and-governance のほかの様式から、言語モデルに渡すことへの同意の欄を外しました。', 'CLAUDE.md の決めごと 17 を、「他人の書いたものを言語モデルに渡さない」に書き換えました。', '読む側の言語モデルのための `llms.txt` のような置き物は、依存ではないので残しました。']) if (!s30.includes(w)) bad.push('11-30 の記録：' + w.slice(0, 20));
+    if (!s30.includes('この節も、弁護士は見ていません。') || /弁護士(が|の)(確かめ|確認し)(た|まし)/.test(s30)) bad.push('11-30 の記録の弁護士の一文');
     return bad;
   }
   const now = problems(x);
-  check('免責事項（両言語）が、issue の題と本文が Claude（Anthropic、米国）に渡ることを第28条の提供として扱い、同意の無い中身を渡さないと書き、取り寄せた句だけを引く。誤りの知らせの様式（' + REPOS.length + ' 本）が一字一句同じで必須の同意の欄を持ち、CLAUDE.md に読み方があり、点検の記録に節がそろう',
+  check('免責事項（両言語）が、他人の書いたものを同意があってもどの言語モデルにも渡さないと書き、前の期間（2026-11-13〜11-29）の事実と示した情報を取り寄せた句と条文の句で残す。誤りの知らせの様式（' + REPOS.length + ' 本）が一字一句同じで同意の欄を持たずに渡さないと書き、CLAUDE.md に新しい決めごとがあり、点検の記録に二つの節がそろう',
     now.length === 0, now.slice(0, 6).join(' / '));
   const wf = (r, a, b) => Object.assign({}, x, { forms: Object.assign({}, x.forms, { [r]: (x.forms[r] || '').replace(a, b) }) });
   const w = (k, a, b) => Object.assign({}, x, { [k]: x[k].replace(a, b) });
   const wcl = (r, a, b) => Object.assign({}, x, { claude: Object.assign({}, x.claude, { [r]: x.claude[r].replace(a, b) }) });
+  const back = (r) => Object.assign({}, x, { forms: Object.fromEntries(Object.entries(x.forms).map(([k, v]) => [k, (v || '') + '  - type: checkboxes\n    id: consent\n    attributes:\n      label: x\n      options:\n        - label: ' + PHRASE + ' (Anthropic, United States).\n          required: true\n'])) });
   const breaks = [
-    ['様式から同意の欄を外す', wf('solitary-school', /\n  - type: checkboxes\n    id: consent\n[\s\S]*$/, '\n')],
-    ['同意を必須から外す', wf('deposit-check', '          required: true\n', '          required: false\n')],
-    ['様式の説明からメールの扱いを外す', wf('errata-check', 'メールの中身は、言語モデルに渡しません。', '')],
-    ['免責事項からコメントとメールの扱いを外す', w('disc', 'コメントとメールの中身も、言語モデルに渡しません。', '')],
-    ['英語の免責事項から様式の欄を外す', w('discEn', 'The error report form (error-report.yml) shows this section and asks, in a required box, for consent to giving the title and text to Claude.', '')],
+    ['どの様式にも同意の欄を戻す', back()],
+    ['写しの一本だけに同意の欄を戻す', wf('solitary-school', /\n$/, '\n  - type: checkboxes\n    id: consent\n')],
+    ['正本の渡さない文を外す', (() => { const y = Object.assign({}, x, { forms: Object.assign({}, x.forms) }); for (const r of REPOS) y.forms[r] = (y.forms[r] || '').replace(NOGIVE[0], ''); return y; })()],
+    ['英語の渡さない文を写しの一本で変える', wf('errata-check', 'given to no language model', 'given to Claude')],
+    ['免責事項から「同意があっても渡しません」を外す', w('disc', '同意があっても渡しません。', '')],
+    ['英語の免責事項から前の期間の文を外す', w('discEn', 'The facts of that period stay in the record.', '')],
+    ['免責事項に前の文を戻す', w('disc', '2026-11-30 から、issue の題と本文は、次の節のとおり、どの言語モデルにも渡しません。', '2026-11-30 から、issue の題と本文は、次の節のとおり、どの言語モデルにも渡しません。issue の題と本文が言語モデルに渡るのは、次の節のとおり、本人の同意があるときだけです。')],
     ['免責事項に確かめられない約束を足す', w('disc', 'その設定は、この頁では確かめていません。', 'その設定は、この頁では確かめていません。題と本文は学習に使われません。')],
     ['委員会の句を変える', w('disc', '「包括的な法令は存在しない。」', '「包括的な法令は無い。」')],
     ['Anthropic の句を変える', w('discEn', 'from loss, misuse, and unauthorized access', 'from loss and unauthorized access')],
     ['第28条の句を変える', w('disc', '「あらかじめ外国にある第三者への提供を認める旨の本人の同意を得なければならない。」', '「あらかじめ本人の同意を得なければならない。」')],
-    ['CLAUDE.md から読み方を外す', wcl('researcher-profile', '`list_issues` で一覧を取らない（本文も返る）。コメントは読まない。メールの中身は扱わない。', '')],
-    ['deposit-check の CLAUDE.md から決めごとを外す', wcl('deposit-check', '12. **issue の中身を言語モデルに渡すのは、本人の同意がある題と本文だけにする。**', '')],
-    ['記録の節を外す', w('aud', HEAD, '\n## 言語モデル\n')],
-    ['記録の判定の数を変える', w('aud', 'この表の判定は、誤り 1、漏れ 4、根拠不足 1、問題なし 2 です。', 'この表の判定は、誤り 1、漏れ 3、根拠不足 1、問題なし 2 です。')],
-    ['前の行を誤りとした文を外す', w('aud', '「点検の表」の「第三者への提供」の行は、問題なしとしていました。この判定は誤りでした。', '')],
-    ['記録が名乗る様式の数をずらす', w('aud', 'ほかの様式（不具合の報告 ' + others.bug + ' 本', 'ほかの様式（不具合の報告 ' + (others.bug + 1) + ' 本')],
-    ['決めた理由を外す', w('aud', '同意を得る前に中身が渡らないよう、issue を開くときに求めるためです |', '同意を求めます |')],
-    ['弁護士の一文を外す', w('aud', '\n\nこの節も、弁護士は見ていません。\n\n## 2026-11-13：運営理念・声明', '\n\n## 2026-11-13：運営理念・声明')],
+    ['CLAUDE.md の決めごとを前の文に戻す', wcl('researcher-profile', 'Claude にもほかの言語モデルにも渡さない。同意があっても渡さない。', 'Claude に渡す。')],
+    ['deposit-check の CLAUDE.md から決めごとを外す', wcl('deposit-check', '12. **他人の書いたものを言語モデルに渡さない。**', '')],
+    ['11-13 の記録の節を外す', w('aud', HEAD, '\n## 言語モデル\n')],
+    ['11-30 の記録の節を外す', w('aud', HEAD2, '\n## 言語モデルの扱い\n')],
+    ['11-30 の記録の判定の数を変える', w('aud', 'この表の判定は、問題なし 3 です。', 'この表の判定は、問題なし 2 です。')],
+    ['11-30 の記録から理由を外す', w('aud', '過去の扱いを消すと、記録が事実と食い違うためです |', '過去の扱いは残します |')],
+    ['11-30 の記録から llms.txt の扱いを外す', w('aud', '読む側の言語モデルのための `llms.txt` のような置き物は、依存ではないので残しました。', '')],
+    ['11-30 の記録の弁護士の一文を外す', w('aud', '\n\nこの節も、弁護士は見ていません。\n\n## 調べた法令', '\n\n## 調べた法令')],
   ];
   const missed = breaks.filter(([, b]) => problems(b).length === 0).map(([k]) => k);
-  check('壊して確かめる：様式の欄・必須・メールの扱い、免責事項の両言語の文・約束・委員会と Anthropic と第28条の句、CLAUDE.md の二つの決めごと、記録の節・判定の数・誤りの文・様式の数・理由・弁護士のどれを崩しても落ちる（' + (breaks.length - missed.length) + ' / ' + breaks.length + '）',
+  check('壊して確かめる：様式の同意の欄（どれにも・一本だけ）・渡さない文（日英）、免責事項の新しい文・前の期間・前の文・約束・委員会と Anthropic と第28条の句、CLAUDE.md の二つの決めごと、記録の二つの節・判定の数・理由・llms.txt・弁護士のどれを崩しても落ちる（' + (breaks.length - missed.length) + ' / ' + breaks.length + '）',
     missed.length === 0, missed.join(' / '));
 }
 
@@ -5157,7 +5174,7 @@ console.log('\n12za. 自動化を固める：13 のリポジトリのワーク�
   const HEAD = '\n## 2026-11-15：自動化を固める\n';
   /* 2026-11-19：cpsbvbng26-dotcom の記録は、この節の後に「2026-11-19：誤りの知らせの様式が YAML として読めなかった」（13h が中身を見る）と、
    * 「2026-11-19：読むだけの法令の点検を受けて」（A1・A2・B4・C1 などの直し）を、この順に一つずつ持つ。 */
-  const LATER_SECTIONS = { sophaxis: ['2026-11-18：名称と商標', '2026-11-30：法の詰めと SNS の断り', '2026-11-30：言語モデルに渡さない'], nusquama: ['2026-11-18：名称と商標', '2026-11-19：参加のハードル', '2026-11-23：日本の外に出たことがないこと', '2026-11-24：参加の条件を七つ厳しくする', '2026-11-26：イタリアの法令で、授けることがどこまで罪になるか', '2026-11-26：日本の国籍の書類による確かめ', '2026-11-30：会って話をする確かめと、会った場での叙任', '2026-11-30：リアルで合法的な接点と、issue での願い出を閉じること', '2026-11-30：法の詰めと、SNS の断り'], 'cpsbvbng26-dotcom': ['2026-11-19：誤りの知らせの様式が YAML として読めなかった', '2026-11-19：読むだけの法令の点検を受けて', '2026-11-22：デザインに関する法的な扱いの頁', '2026-11-30：SNS の扱いと、学位・広告・肖像'], 'naval-gazette-notes': ['2026-11-25：JACAR の利用の条件と目録の頁'] };
+  const LATER_SECTIONS = { sophaxis: ['2026-11-18：名称と商標', '2026-11-30：法の詰めと SNS の断り', '2026-11-30：言語モデルに渡さない'], nusquama: ['2026-11-18：名称と商標', '2026-11-19：参加のハードル', '2026-11-23：日本の外に出たことがないこと', '2026-11-24：参加の条件を七つ厳しくする', '2026-11-26：イタリアの法令で、授けることがどこまで罪になるか', '2026-11-26：日本の国籍の書類による確かめ', '2026-11-30：会って話をする確かめと、会った場での叙任', '2026-11-30：リアルで合法的な接点と、issue での願い出を閉じること', '2026-11-30：法の詰めと、SNS の断り'], 'cpsbvbng26-dotcom': ['2026-11-19：誤りの知らせの様式が YAML として読めなかった', '2026-11-19：読むだけの法令の点検を受けて', '2026-11-22：デザインに関する法的な扱いの頁', '2026-11-30：SNS の扱いと、学位・広告・肖像', '2026-11-30：言語モデルに渡さないこと'], 'naval-gazette-notes': ['2026-11-25：JACAR の利用の条件と目録の頁'] };
   const KINDS = ['誤り', '根拠不足', '漏れ', '表現', '問題なし'];
   const EN = { Error: '誤り', 'Insufficient basis': '根拠不足', Omission: '漏れ', Wording: '表現', 'No problem': '問題なし' };
   const DECIDED = '2026-11-15 に利用者が決め、Claude が書きました';
@@ -6919,7 +6936,7 @@ console.log('\n13g. 2026-11-19：正本の誤りの知らせの様式を置く�
    *     正本と一字一句同じに持ち、設定が読め、効力の日が様式の約す日と同じで、誤りの知らせの欄が様式の欄の名と同じで、
    *     道具の configProblems が何も返さない。一覧を決めずに兄弟を走るので、新しいリポジトリに様式だけを写しても落ちる。
    * 二。免責事項（日英）の「情報の扱い」と「issue の中身と言語モデル」の節が、二つのリポジトリを挙げる。research-collaboration の
-   *     ほかの様式（任意の同意の欄）が、その節の「ほかの様式の issue」に入らないと書く。冒頭が二つに掛かる節を名指す。
+   *     ほかの様式からも同意の欄を外したと書く（2026-11-30 から。それまでは任意の同意の欄が「ほかの様式の issue」に入らないと書いていた）。冒頭が二つに掛かる節を名指す。
    * 三。免責事項（日英）に、本文の空の issue に答えるワークフローの節があり、することがラベルとコメントだけで、閉じず、
    *     鍵も掛けず、消さず、言語モデルを使わないと書く。
    * 四。受付と本文の空の issue の二つの節（日英）は、ワークフローが題も本文もコメントと実行の記録に書かないことと、
@@ -6961,8 +6978,8 @@ console.log('\n13g. 2026-11-19：正本の誤りの知らせの様式を置く�
     info: ['この節は、golden-window-resolution、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy のリポジトリにも掛かります。',
       'research-collaboration では、誤りの知らせの様式（error-report.yml）で開かれた issue と、「人についての記載」の節のメールアドレスに届いた求めに、この節が掛かります。',
       'legal-and-governance では、誤りの知らせの様式（error-report.yml）で開かれた issue に、この節が掛かります。'],
-    llm: ['golden-window-resolution、research-collaboration、legal-and-governance、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy の誤りの知らせの様式も、上の様式と一字一句同じ写しで、そこから開かれた issue も、この節のとおりに扱います。',
-      'research-collaboration では、申し出・求め・権利者の知らせの様式も、同意の欄を持ちます。', '上の「ほかの様式の issue」は、これらの様式の issue を含みません。'],
+    llm: ['golden-window-resolution、research-collaboration、legal-and-governance、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy の誤りの知らせの様式も、上の様式と一字一句同じ写しで、同意の欄を持ちません。',
+      'research-collaboration の申し出・求め・権利者の知らせの様式からも、同意の欄を外しました。'],
     empty: ['することは、ラベルとコメントを付けることと、そのラベルを外すことだけです。', 'ワークフローは、issue の題も本文も、コメントにも実行の記録にも書きません。',
       'ワークフローは、どの issue でも、開かれたときと直されたときに動きます。', 'GitHub は、そのときの issue の題を、実行の名として Actions の一覧に示します。',
       'あとで issue を直しても、前の実行の名は残ります。', 'どの issue も閉じず、鍵も掛けず、消しません。', 'このワークフローは、言語モデルを使いません。'],
@@ -6975,8 +6992,8 @@ console.log('\n13g. 2026-11-19：正本の誤りの知らせの様式を置く�
     info: ['This section also applies to the golden-window-resolution, verification-hub, omscs-preparation, reading-ledger, submission-templates, budo-first-person-notes, family-history-archive, social-data-experiments, site-legal-risk and boys-school-philosophy repositories.',
       'In research-collaboration, this section applies to issues opened with the error report form (error-report.yml) and to requests received at the email address in the section "Statements about people".',
       'In legal-and-governance, this section applies to issues opened with the error report form (error-report.yml).'],
-    llm: ['The error report forms of golden-window-resolution, research-collaboration, legal-and-governance, verification-hub, omscs-preparation, reading-ledger, submission-templates, budo-first-person-notes, family-history-archive, social-data-experiments, site-legal-risk, boys-school-philosophy are word-for-word copies of the form above, and an issue opened from them is handled as this section sets out.',
-      'In research-collaboration, the proposal, request and rights-holder forms also have a consent box.', '"An issue from another form" above does not include issues from these forms.'],
+    llm: ['The error report forms of golden-window-resolution, research-collaboration, legal-and-governance, verification-hub, omscs-preparation, reading-ledger, submission-templates, budo-first-person-notes, family-history-archive, social-data-experiments, site-legal-risk, boys-school-philosophy are word-for-word copies of the form above, and have no consent box.',
+      'The consent box was also removed from the proposal, request and rights-holder forms of research-collaboration.'],
     empty: ['Adding the label and the comment, and taking the label off, is all it does.', 'The workflow writes neither the title nor the text of the issue into the comment or into the log of the run.',
       'The workflow runs whenever any issue is opened or edited.', 'GitHub shows the title the issue has at that moment as the name of the run in the Actions list.',
       'When the issue is edited later, the earlier runs keep that name.', 'No issue is closed, locked or deleted.', 'The workflow involves no language model.'],
@@ -7051,7 +7068,7 @@ console.log('\n13g. 2026-11-19：正本の誤りの知らせの様式を置く�
     ['英語の冒頭から site-legal-risk を外す', 文('discEn', 'social-data-experiments, site-legal-risk, boys-school-philosophy, the sections', 'social-data-experiments, boys-school-philosophy, the sections')],
     ['英語の冒頭から boys-school-philosophy を外す', 文('discEn', 'site-legal-risk, boys-school-philosophy, the sections', 'site-legal-risk, the sections')],
     ['英語の「Issues and the language model」から boys-school-philosophy を外す', 文('discEn', 'site-legal-risk, boys-school-philosophy are word-for-word copies', 'site-legal-risk are word-for-word copies')],
-    ['英語の節から「ほかの様式」の断りを外す', 文('discEn', '"An issue from another form" above does not include issues from these forms.\n', '')],
+    ['英語の節から research-collaboration のほかの様式の文を外す', 文('discEn', 'The consent box was also removed from the proposal, request and rights-holder forms of research-collaboration.\n', '')],
     ['冒頭から二つのリポジトリを外す', 文('disc', 'golden-window-resolution、research-collaboration、legal-and-governance、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy には、この頁のうち', 'ほかのリポジトリには、この頁のうち')],
     ['本文の空の issue の節を外す', 文('disc', '\n## 本文の空の issue\n', '\n## 空の issue\n')],
     ['英語の節に、閉じると書く', 文('discEn', 'No issue is closed, locked or deleted.', 'No issue is locked or deleted. An issue left empty for a week is closed.')],

@@ -66,7 +66,7 @@ Receiving criticism and corrections is what this place is chiefly for ([the top 
 
 1. At present, the pages set no cookie and carry no analytics.
 2. Personal information received is handled as the Disclaimer, “Information”, sets out.
-3. The title and text of an issue reach a language model only with the consent of the person concerned (Disclaimer, “Issues and the language model”).
+3. From 2026-11-30, the title and text of an issue are given to no language model (Disclaimer, “Issues and the language model”).
 
 ## Article 9 (Language models)
 

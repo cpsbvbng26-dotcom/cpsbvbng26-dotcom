@@ -96,7 +96,7 @@ issue は GitHub の上で公開されます。
 運営者は、個人情報取扱事業者に当たるかどうかを問わず、個人情報保護法がその事業者に求める扱いに沿います。
 訂正の記録には、求めた人の名と連絡先を載せません。
 届いた個人の情報を、本人の同意なく第三者に渡しません。法令が認める場合を除きます。
-issue の題と本文が言語モデルに渡るのは、次の節のとおり、本人の同意があるときだけです。
+2026-11-30 から、issue の題と本文は、次の節のとおり、どの言語モデルにも渡しません。
 届いた個人の情報について、本人からの開示・訂正・利用の停止・消去の求めは、「人についての記載」の節のメールアドレスで受け付けます。
 手数料は取りません。
 運営者の住所は、届いた個人の情報の本人から求めがあれば、遅滞なく答えます。
@@ -105,30 +105,30 @@ issue の題と本文が言語モデルに渡るのは、次の節のとおり�
 
 ## issue の中身と言語モデル
 
-運営者は、これらのリポジトリの作業を Claude Code で行います。
-その作業のあいだ、issue の題と本文は、Anthropic の言語モデル Claude に渡ることがあります。
+2026-11-30 から、運営者のほかの人が書いたものは、どの言語モデルにも渡しません。
+渡さないものは、issue の題・本文・コメントと、メールの中身です。
+同意があっても渡しません。
+運営者が自分で読み、自分で答えます。
+処理に使うのは、決まった規則の台本（突き合わせの受付と検査）だけです。
+誤りの知らせの様式（error-report.yml）から、言語モデルに渡すことへの同意の欄を外しました。
+扱いを狭める変更なので、予告をせずに、2026-11-30 から効かせました。
+2026-11-30 に利用者が求め、Claude が決めました。
+deposit-check の誤りの知らせの様式も、同じ欄を外しました。
+golden-window-resolution、research-collaboration、legal-and-governance、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy の誤りの知らせの様式も、上の様式と一字一句同じ写しで、同意の欄を持ちません。
+research-collaboration の申し出・求め・権利者の知らせの様式からも、同意の欄を外しました。
+これらの様式の issue の扱いは、research-collaboration の[個人情報の取り扱い](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.md)の「言語モデルに渡すこと」にあります。
+運営者は、これらのリポジトリの手入れに Claude Code を使います。
+これは運営者自身の作業の道具です。
+その作業で扱うのは、運営者が自分で開いた issue と、運営者が自分で書いたものだけです。
+
+2026-11-13 から 2026-11-29 までは、同意の欄に印を付けて開かれた issue の題と本文が、Anthropic の言語モデル Claude に渡ることがありました。
 Anthropic は、米国の会社です。
-運営者のほかの人が開いた issue の題と本文が Claude に渡ることを、運営者は、個人情報保護法第 28 条の「外国にある第三者への提供」として扱います。
+運営者は、運営者のほかの人が開いた issue の題と本文が Claude に渡ることを、個人情報保護法第 28 条の「外国にある第三者への提供」として扱っていました。
 同条第 1 項は、その提供について「あらかじめ外国にある第三者への提供を認める旨の本人の同意を得なければならない。」と定めます。
 同条第 2 項は、同意を得ようとするときに、「当該外国における個人情報の保護に関する制度、当該第三者が講ずる個人情報の保護のための措置その他当該本人に参考となるべき情報」を本人に示すよう求めます。
-
-誤りの知らせの様式（error-report.yml）は、この節を示したうえで、題と本文が Claude に渡ることへの同意を、必須の欄で求めます。
-Claude に渡すのは、この欄に印を付けて開かれた issue の題と本文だけです。
-ほかの様式の issue と、様式を通らずに開かれた issue は、Claude にもほかの言語モデルにも渡しません。
-コメントとメールの中身も、言語モデルに渡しません。
-運営者が自分で読み、自分で答えます。
-運営者が自分で開いた issue は、この限りではありません。
-2026-11-13 より前に開かれた issue も、同じ扱いです。
-同意は、issue かメールで、いつでも撤回できます。
-撤回のあとは、その issue を言語モデルに渡しません。
-撤回の前に行ったことは、適法なままです。
-deposit-check の誤りの知らせの様式も同じ欄を持ち、そこから開かれた issue も、この節のとおりに扱います。
-golden-window-resolution、research-collaboration、legal-and-governance、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy の誤りの知らせの様式も、上の様式と一字一句同じ写しで、そこから開かれた issue も、この節のとおりに扱います。
-research-collaboration では、申し出・求め・権利者の知らせの様式も、同意の欄を持ちます。
-その欄は任意で、印を付けて開かれた issue の題と本文も、Claude に渡ることがあります。
-上の「ほかの様式の issue」は、これらの様式の issue を含みません。
-これらの様式の issue の扱いは、research-collaboration の[個人情報の取り扱い](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.md)の「言語モデルに渡すこと」にあります。
-これらの様式が示す米国の制度と Anthropic の措置は、この節のものです。
+この期間の事実は、記録から消しません。
+そのときに渡したものを、これから使うことはありません。
+その期間に同意を求めるときに示した情報は、次のとおりです。
 
 米国の制度について、運営者は、個人情報保護委員会の[米国の制度についての情報](https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/)に拠ります。
 委員会は、連邦について「包括的な法令は存在しない。」としています。
