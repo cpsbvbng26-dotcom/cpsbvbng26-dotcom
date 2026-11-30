@@ -3569,6 +3569,16 @@
         },
         {
           "repo": "cpsbvbng26-dotcom",
+          "file": "index.html",
+          "regex": "このサイトのリポジトリは、push のたびに (\\d+) 項目の検査を通します"
+        },
+        {
+          "repo": "cpsbvbng26-dotcom",
+          "file": "index.en.html",
+          "regex": "This site(?:&#39;|')s repository runs (\\d+) checks on every push"
+        },
+        {
+          "repo": "cpsbvbng26-dotcom",
           "file": "index.de.html",
           "regex": "Bei jedem Push laufen <b>(\\d+) Prüfungen</b>"
         },
