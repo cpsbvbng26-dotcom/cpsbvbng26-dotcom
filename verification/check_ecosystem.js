@@ -7740,6 +7740,44 @@ console.log('\n13l. 2026-11-26：削除した HAL の ID のうち、OpenAlex �
     + (壊す.length - 通った.length) + ' / ' + 壊す.length + '）', 通った.length === 0, 通った.join(', '));
 }
 
+/* 2026-11-30。利用者が求めた「SNS だけは緩く運用しています」。配っている五つのサイトのリポジトリ
+ * （作者のサイト・予想のサイト・Sophaxis・Nusquama・ステルス・ウィザード）が、決まった五つの文を日英でそろえて持つ。
+ * 文は git の追っているファイル（md と html）から探す。html の文字参照は戻してから比べる。
+ * 研究の系列と創作の系列は互いにつながないので、ここで見るのは文があることだけで、道は見ない。 */
+{
+  const SNS_JA = ['SNS だけは、緩く運用しています。',
+    '運営者の SNS の投稿は、このサイトの規程と検査の対象の外にあり、このサイトほど厳密には確かめていません。',
+    'SNS の投稿とこのサイトの記載が食い違うときは、このサイトの記載が正です。',
+    'SNS の投稿は、このサイトの規程や約束の一部ではありません。',
+    '緩いのは確かめの厳密さのことで、法令は SNS でも守ります。'];
+  const SNS_EN = ['Only social media is run loosely.',
+    "The operator's social media posts are outside this site's policies and checks, and are not verified as strictly as this site.",
+    'Where a social media post and this site differ, this site prevails.',
+    "Social media posts form no part of this site's terms or commitments.",
+    'The looseness concerns only how strictly posts are checked; the law is observed on social media too.'];
+  const 五 = ['cpsbvbng26-dotcom', 'trinity-operator', 'sophaxis', 'nusquama', 'quiet-wizard'];
+  const 戻す = (t) => t.replace(/&#39;|&#x27;|&apos;|’/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ');
+  const 文 = {};
+  for (const r of 五) {
+    let files = [];
+    try { files = require('child_process').execFileSync('git', ['ls-files', '*.md', '*.html'], { cwd: path.join(ROOT, r), encoding: 'utf8' }).split('\n').filter(Boolean); } catch (e) { files = []; }
+    文[r] = 戻す(files.map((f) => read(r, f) || '').join('\n'));
+  }
+  const 問題 = (x) => 五.flatMap((r) => {
+    const t = x[r] || '';
+    if (!t) return [r + ' が読めない'];
+    return SNS_JA.filter((s) => t.indexOf(s) < 0).map((s) => r + '（日）' + s.slice(0, 10))
+      .concat(SNS_EN.filter((s) => t.indexOf(s) < 0).map((s) => r + '（英）' + s.slice(0, 14)));
+  });
+  const b = 問題(文);
+  check('配っている五つのサイトのリポジトリが、SNS だけは緩く運用していることを、決まった五つの文ずつ日英で持つ', b.length === 0, b.slice(0, 6).join(' / '));
+  const 替 = (r, a, z) => Object.assign({}, 文, { [r]: 文[r].split(a).join(z) });
+  const 壊 = [替('sophaxis', SNS_JA[0], 'SNS も、厳密に運用しています。'), 替('nusquama', SNS_EN[4], 'The law is not observed.'),
+    替('quiet-wizard', SNS_JA[2], ''), Object.assign({}, 文, { 'trinity-operator': '' })];
+  check('壊して確かめる：日本語の文を打ち消す・英語の文を崩す・文を一つ外す・リポジトリが読めないのどれでも落ちる（' + 壊.length + ' 通り）',
+    壊.every((x) => 問題(x).length > 0));
+}
+
 console.log('\n14. この検査が名乗る件数');
 
 {
