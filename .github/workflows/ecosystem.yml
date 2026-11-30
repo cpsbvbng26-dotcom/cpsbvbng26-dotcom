@@ -60,6 +60,9 @@ jobs:
       # 2026-11-19：13h が、誤りの知らせの様式の直す前の行が main に入った日を git の履歴から数え直すので、この稿と research-collaboration も履歴ごと読む。
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: { repository: cpsbvbng26-dotcom/golden-window-resolution, path: repos/golden-window-resolution, fetch-depth: 0, persist-credentials: false }
+      # ステルス・ウィザード（創作の系列、十の外）。配っている五つのサイトが SNS の断りの文をそろえて持つかを読む（2026-11-30）。読むだけで、つなぎはしない。
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { repository: cpsbvbng26-dotcom/quiet-wizard, path: repos/quiet-wizard, fetch-depth: 0, persist-credentials: false }
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
