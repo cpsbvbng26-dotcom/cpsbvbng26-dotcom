@@ -6552,9 +6552,9 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
   const now = 問題(ja, false).concat(問題(en, true).map((x) => 'en ' + x));
   check('README（日英）の修了証の節が名乗る群ごとの件数と合計が、並ぶバッジの数と合う', now.length === 0, now.join(' / '));
   const 壊し = [
-    問題(ja.replace('**edX**（4 件）', '**edX**（5 件）'), false),
-    問題(ja.replace('修了証・オープンバッジ 計 10 件', '修了証・オープンバッジ 計 11 件'), false),
-    問題(en.replace('**edX** (4)', '**edX** (3)'), true),
+    問題(ja.replace('**edX**（5 件）', '**edX**（6 件）'), false),
+    問題(ja.replace('修了証・オープンバッジ 計 11 件', '修了証・オープンバッジ 計 12 件'), false),
+    問題(en.replace('**edX** (5)', '**edX** (4)'), true),
     問題(ja.replace(/\n\[!\[ER22\.1x[^\n]*\n/, '\n'), false),
   ];
   check('壊して確かめる：群の件数・合計・英語の群・バッジの行を動かすと落ちる（' + 壊し.filter((b) => b.length).length + ' / ' + 壊し.length + '）', 壊し.every((b) => b.length > 0), '');
