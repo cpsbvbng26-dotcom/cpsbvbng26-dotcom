@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-2GSyu8/ukBNt1fKuCmiSjMSo6tSG3LMHHJfVWA5uSmY=' 'sha256-tHd4qJ0R/vQfI0CbRTiL3XGSi+Tun7VhOcDbx08aLKA=' 'sha256-xEs4OpHnoNqD1HR648s8IlDG4ggMIHpo4Cl8wCoiyR8='; style-src 'sha256-FlNcWJ845L+5GW9jHX8IzAx8OFYE8RcQrOAaswpEsrY=' 'sha256-xkIgyIC8BbjfJ5Ltm/rdYyyOKB3MHT9yue2UZyxjv4k='; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-2GSyu8/ukBNt1fKuCmiSjMSo6tSG3LMHHJfVWA5uSmY=' 'sha256-tHd4qJ0R/vQfI0CbRTiL3XGSi+Tun7VhOcDbx08aLKA=' 'sha256-xEs4OpHnoNqD1HR648s8IlDG4ggMIHpo4Cl8wCoiyR8='; style-src 'sha256-CvcGPz2DYHE5oafubkih4NzqCV+yw3Q04SWtrI0Y0b4=' 'sha256-xkIgyIC8BbjfJ5Ltm/rdYyyOKB3MHT9yue2UZyxjv4k='; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <title>作用素を回す | 根本卓哉</title>
 <meta name="description" content="Trinity-Infinity の三篇が扱う作用素 x ← DQx + (I−D)p を、その場で回すページ。収束を決めているのはスペクトル半径であって、論文が置いた作用素ノルムの条件ではないことを、数値で見せます。外部リクエストは一切ありません。">
 <meta name="robots" content="index, follow">
@@ -323,6 +323,7 @@ footer::before {
   gap: 1rem; padding: 2.5rem 0;
   font-size: .74rem; color: var(--faint);
 }
+.same-name { flex-basis: 100%; order: 1; }
 .built-with {
   display: inline-flex; align-items: center; gap: .45rem;
   padding: .35rem .85rem;
@@ -713,6 +714,7 @@ table.steps td.ecol { color: var(--accent); }
   <div class="wrap foot">
     <span>© 2026 根本卓哉</span>
     <span class="foot-links"><a href="https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/issues/new/choose" target="_blank" rel="noopener">連絡（GitHub の issue）</a> · <a href="https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.md" target="_blank" rel="noopener">免責事項</a></span>
+    <span class="same-name">このサイトの根本卓哉は、<a href="https://orcid.org/0009-0000-1406-0547" target="_blank" rel="noopener">ORCID 0009-0000-1406-0547</a> の根本卓哉です。同姓同名の別の方とは関係がありません。</span>
     <a class="built-with" href="https://claude.com/claude-code" target="_blank" rel="noopener">
       <span class="dot" aria-hidden="true"></span>Built with Claude Code
     </a>

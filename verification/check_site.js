@@ -3428,11 +3428,12 @@ section('10.67 見た目（最初の画面・図・写真・絞り込み・共�
     const ft = (/<footer>([\s\S]*?)<\/footer>/.exec(h) || [])[1] || '';
     const a = [...ft.matchAll(/<a href="([^"]+)"/g)].map((m) => m[1]);
     const sns = /<html lang="ja"/.test(h) ? /\/DISCLAIMER\.md#sns-での発信$/ : /\/DISCLAIMER\.en\.md#social-media$/;
-    return a.length !== 4 || !/\/issues\/new\/choose$/.test(a[0]) || !/\/DISCLAIMER(\.en)?\.md$/.test(a[1]) || !sns.test(a[2])
-      || !/^\.\/(\.\.\/)?(notes\/)?design-legal(\.en)?\.html$/.test(a[3]) || /Built with/.test(ft);
+    /* 2026-12-01。同姓同名の別の方と見分ける一文の、ORCID の記録への道を五つ目に足す（下の 443）。 */
+    return a.length !== 5 || !/\/issues\/new\/choose$/.test(a[0]) || !/\/DISCLAIMER(\.en)?\.md$/.test(a[1]) || !sns.test(a[2])
+      || !/^\.\/(\.\.\/)?(notes\/)?design-legal(\.en)?\.html$/.test(a[3]) || a[4] !== 'https://orcid.org/0009-0000-1406-0547' || /Built with/.test(ft);
   };
   const 下欄 = 生成.filter((f) => 下欄の問題(f, read(f)));
-  ok('生成した頁の下の欄が、連絡と免責と SNS の扱いとデザインに関する法的な扱いの頁の四つのリンクと名前と日付だけである', 下欄.length === 0, 下欄.join(', '));
+  ok('生成した頁の下の欄が、連絡と免責と SNS の扱いとデザインに関する法的な扱いの頁の四つのリンクと、同姓同名を見分ける一文の ORCID の道と、名前と日付だけである', 下欄.length === 0, 下欄.join(', '));
   {
     const top = read('index.html'), en = read('index.en.html');
     const 壊 = [
@@ -3444,6 +3445,44 @@ section('10.67 見た目（最初の画面・図・写真・絞り込み・共�
     ok('壊して確かめる：SNS の道を外す・日本語の頁を英語の節へ向ける・英語の頁を日本語の節へ向ける・リンクを一つ足すのどれでも落ちる',
        壊.every((h, i) => 下欄の問題(i === 2 ? 'index.en.html' : 'index.html', h)));
   }
+}
+
+/* ------------------------------------------------- 10.73 同姓同名の別の方と見分ける一文（2026-12-01）
+ *
+ * 利用者が求めた。根本卓哉という同姓同名の方は多い。どの頁の下の欄にも、この頁の根本卓哉が
+ * ORCID 0009-0000-1406-0547 の人だと言う一文を、その頁の言葉で一つだけ置く。日本語と英語の文は、
+ * 運営者のどのサイトでも一字一句同じ（check_ecosystem.js の 13n が五つのサイトで見る）。
+ * 生成した頁は researcher-profile の footer.json から、手で置いた三つの頁（404・独我流・作用素）は手で置く。
+ */
+{
+  const SAME_NAME = {
+    ja: 'このサイトの根本卓哉は、ORCID 0009-0000-1406-0547 の根本卓哉です。同姓同名の別の方とは関係がありません。',
+    en: 'The Takuya Nemoto of this site is the holder of ORCID 0009-0000-1406-0547, and is unrelated to anyone else of the same name.',
+    de: 'Der Takuya Nemoto dieser Website ist der Inhaber von ORCID 0009-0000-1406-0547 und steht in keiner Verbindung zu anderen Personen gleichen Namens.',
+    fr: "Le Takuya Nemoto de ce site est le titulaire de ORCID 0009-0000-1406-0547 et n'a aucun lien avec d'autres personnes du même nom.",
+    it: 'Il Takuya Nemoto di questo sito è il titolare di ORCID 0009-0000-1406-0547 e non ha alcun legame con altre persone con lo stesso nome.',
+  };
+  const ORCID_A = '<a href="https://orcid.org/0009-0000-1406-0547" target="_blank" rel="noopener">ORCID 0009-0000-1406-0547</a>';
+  const 一文の問題 = (h) => {
+    const lang = (/<html lang="([a-z]+)"/.exec(h) || [])[1] || '';
+    const want = SAME_NAME[lang];
+    const spans = [...h.matchAll(/<(span|p) class="(?:wrap )?same-name">([\s\S]*?)<\/\1>/g)];
+    if (!want || spans.length !== 1) return true;
+    const inner = spans[0][2];
+    return inner.indexOf(ORCID_A) < 0 || inner.replace(/<[^>]+>/g, '') !== want;
+  };
+  const 対象 = PAGES.filter((f) => !/^deploy\//.test(f));
+  const 無い = 対象.filter((f) => 一文の問題(read(f)));
+  ok('どの頁（' + 対象.length + ' 頁）も、同姓同名の別の方と見分ける一文を、その頁の言葉で一つだけ、ORCID の記録への道つきで持つ', 無い.length === 0, 無い.join(', '));
+  const top = read('index.html');
+  const 壊 = [
+    top.replace(/\n    <span class="same-name">[\s\S]*?<\/span>/, ''),
+    top.replace('同姓同名の別の方とは関係がありません。', '同姓同名の方とは関係がありません。'),
+    top.replace(ORCID_A, 'ORCID 0009-0000-1406-0547'),
+    top.replace('<html lang="ja"', '<html lang="en"'),
+    top.replace('</footer>', '<span class="same-name">' + SAME_NAME.ja + '</span></footer>'),
+  ];
+  ok('壊して確かめる：一文を外す・一字変える・ORCID の道を外す・言葉を取り違える・二つ置くのどれでも落ちる（' + 壊.length + ' 通り）', 壊.every(一文の問題));
 }
 
 /* ------------------------------------------------- 10.72 SNS だけは緩く運用していること（2026-11-30）
