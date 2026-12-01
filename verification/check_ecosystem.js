@@ -7857,6 +7857,65 @@ console.log('\n13m. 2026-12-01：名乗り「天機剣理流理主」は、天�
     壊.every(Boolean));
 }
 
+console.log('\n13n. 2026-12-01：根本卓哉を名乗るサイトのどの頁も、同姓同名の別の方と見分ける一文を、決めた文のとおりに一つ持つ');
+
+/* 利用者が求めた（2026-12-01）。根本卓哉という同姓同名の方は多い。運営者の名を出すサイトのどの頁にも、
+ * 「このサイトの根本卓哉は、ORCID 0009-0000-1406-0547 の根本卓哉です。同姓同名の別の方とは関係がありません。」
+ * （英語の頁は英語の決めた文）を、下の欄に一つだけ置く。日本語と英語の文は、どのサイトでも一字一句同じ。
+ * - プロフィールのサイト（cpsbvbng26-dotcom）：その頁の言葉で。独仏伊の頁は訳で、ORCID の番号を持つことだけを見る。
+ * - 予想のサイト（trinity-operator の site/）と天機剣理流のサイト（tenki-kenri-ryu の site/）：その頁の言葉で。
+ * - Sophaxis（sophaxis の site/）：下の欄はどの頁も英語なので（Sophaxis の検査 87）、英語の文で。
+ * Nusquama と quiet-wizard は、運営者の名も ORCID も出さない決め（それぞれの決めごと 4。研究の系列へつながない）なので、
+ * 一文を置いていない。名を出した頁が現れたら一文を求める（下の二つ目の検査）。 */
+{
+  const 文 = {
+    ja: 'このサイトの根本卓哉は、ORCID 0009-0000-1406-0547 の根本卓哉です。同姓同名の別の方とは関係がありません。',
+    en: 'The Takuya Nemoto of this site is the holder of ORCID 0009-0000-1406-0547, and is unrelated to anyone else of the same name.',
+  };
+  const 字に = (h) => h.replace(/<[^>]+>/g, '').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ');
+  const 頁 = (repo, dir) => {
+    const base = path.join(ROOT, repo, dir);
+    if (!fs.existsSync(base)) return null;
+    const walk = (d) => fs.readdirSync(path.join(base, d), { withFileTypes: true })
+      .flatMap((e) => e.isDirectory() ? (e.name === 'node_modules' || e.name === '.git' || e.name === 'deploy' ? [] : walk(path.join(d, e.name))) : [path.join(d, e.name)]);
+    return walk('').filter((f) => f.endsWith('.html') && !/^google[0-9a-f]+\.html$/.test(path.basename(f)))
+      .map((f) => [repo + '/' + path.join(dir, f), fs.readFileSync(path.join(base, f), 'utf8')]);
+  };
+  const 欄 = (h) => { const m = /<footer[\s\S]*?<\/footer>/.exec(h); return m ? m[0] : h; };
+  const 問題 = (name, h, 決め) => {
+    const lang = (/<html lang="([a-z]+)"/.exec(h) || [])[1] || '';
+    const want = 決め === 'en' ? 文.en : 文[lang];
+    const t = 字に(欄(h));
+    if (want) return t.split(want).length !== 2;
+    return !/ORCID 0009-0000-1406-0547/.test(t) || !/class="(?:wrap )?same-name"/.test(欄(h));
+  };
+  const サイト = [['cpsbvbng26-dotcom', '', null], ['trinity-operator', 'site', null], ['sophaxis', 'site', 'en'], ['tenki-kenri-ryu', 'site', null]];
+  const 無 = [], 欠 = [];
+  let 数 = 0;
+  for (const [repo, dir, 決め] of サイト) {
+    const ps = 頁(repo, dir);
+    if (ps === null) { 欠.push(repo); continue; }
+    for (const [n, h] of ps) { 数++; if (問題(n, h, 決め)) 無.push(n); }
+  }
+  check('四つのサイト（' + 数 + ' 頁）のどの頁も、同姓同名を見分ける一文を、決めた文のとおりに下の欄に一つ持つ', 無.length === 0 && 欠.length === 0 && 数 > 0,
+    無.slice(0, 6).concat(欠.map((r) => r + ' が無い')).join(' / '));
+  /* 名を出さないと決めた二つのサイトで、名を出した頁が現れたら、一文を求める。 */
+  const 名 = /根本卓哉|Takuya Nemoto/;
+  const 出た = [['nusquama', 'site'], ['quiet-wizard', 'site']].flatMap(([repo, dir]) => (頁(repo, dir) || []))
+    .filter(([, h]) => 名.test(字に(h)) && 問題('', h, null)).map(([n]) => n);
+  check('運営者の名を出さないと決めたサイト（Nusquama・quiet-wizard）にも、名を出して一文を欠く頁が無い', 出た.length === 0, 出た.slice(0, 5).join(' / '));
+  const 試 = (h, 決め) => 問題('x', h, 決め);
+  const 本 = read('cpsbvbng26-dotcom', 'index.html') || '';
+  const 壊 = [
+    試(本.replace('同姓同名の別の方とは関係がありません。', '同姓同名の方とは関係がありません。'), null),
+    試(本.replace(/<span class="same-name">[\s\S]*?<\/span>/, ''), null),
+    試(本.replace('</footer>', '<p>' + 文.ja + '</p></footer>'), null),
+    試('<html lang="ja"><footer><p>' + 文.en + '</p></footer>', 'en') === false && 試('<html lang="ja"><footer><p>' + 文.ja + '</p></footer>', 'en'),
+    名.test('<p>Takuya Nemoto</p>') && 試('<html lang="en"><body><p>Takuya Nemoto</p></body>', null),
+  ];
+  check('壊して確かめる：文を一字変える・外す・二つ置く・英語の欄に日本語の文を置く・名だけ出すのどれでも落ちる（' + 壊.length + ' 通り）', 壊.every(Boolean));
+}
+
 console.log('\n14. この検査が名乗る件数');
 
 {
