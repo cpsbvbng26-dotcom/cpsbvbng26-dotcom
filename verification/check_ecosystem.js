@@ -7811,12 +7811,12 @@ console.log('\n13m. 2026-12-01：名乗り「天機剣理流理主」は、天�
  * 名乗りと流派の名は、tenki-kenri-ryu のリポジトリの中だけで使う。経歴・論文・ほかの頁には書かない。
  * 例外の文は CLAUDE.md に、語は検査のコードに出てよい。solitary-school の CLAUDE.md は 2026-09-15 から
  * 「天機剣理流格闘術」と書いており、CLAUDE.md なのでこの検査の外にある。budo-first-person-notes の README（日英）は、
- * サイトへの一行の案内だけを持ってよい。独我流の頁（notes/solitary-school.html）は「これは流派ではない。」のまま。
+ * サイトへの一行の案内だけを持ってよく、その検査のコード（verification/check.py）は案内の文を持つ。独我流の頁（notes/solitary-school.html）は「これは流派ではない。」のまま。
  * 見るのは、ROOT に並んだディレクトリのうち、origin がこのアカウントの同じ名のリポジトリであるものだけ。 */
 {
   const 語 = ['天機剣理流', 'Tenki Kenri'];
   const 許す = (r, f) => path.basename(f) === 'CLAUDE.md' || r === 'tenki-kenri-ryu'
-    || (r === 'budo-first-person-notes' && (f === 'README.md' || f === 'README.en.md'))
+    || (r === 'budo-first-person-notes' && (f === 'README.md' || f === 'README.en.md' || f === 'verification/check.py'))
     || (r === 'cpsbvbng26-dotcom' && (f === 'verification/check_ecosystem.js' || f === '.github/workflows/ecosystem.yml'));
   const 並び = fs.readdirSync(ROOT).filter((d) => {
     try {
