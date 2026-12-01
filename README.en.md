@@ -308,7 +308,7 @@ Interactive figures drawn from the papers and repositories. The golden window is
 ```
 node verification/check_text.js      # miscoversions and badge markup
 node verification/check_contrast.js  # colour contrast, 1329 checks
-node verification/check_site.js      # site structure, 1026 checks
+node verification/check_site.js      # site structure, 1028 checks
 node verification/check_trinity.js   # operator numerics, 90 checks
 ```
 
