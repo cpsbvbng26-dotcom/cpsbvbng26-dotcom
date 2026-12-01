@@ -238,7 +238,7 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 ✴︎Credentials✴︎
 
 <details>
-<summary>修了証・オープンバッジ 計 7 件（各バッジは発行機関の検証ページに繋がる）</summary>
+<summary>修了証・オープンバッジ 計 10 件（各バッジは発行機関の検証ページに繋がる）</summary>
 
 **edX**（4 件）
 
@@ -257,6 +257,16 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 [![Tohoku University MOOC: Disaster Science](https://img.shields.io/badge/Tohoku%20University%20MOOC-Disaster%20Science-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/NElCQ3c1Nng0L0JZYlNNSFZ2aVNPUT09)
 
 [![Tohoku University MOOC: Mystery of Aurora](https://img.shields.io/badge/Tohoku%20University%20MOOC-Mystery%20of%20Aurora-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/cDB4elE1ejd1UDBLZGx6d1NWV2Y5Zz09)
+
+**Claude Academy**（3 件）
+
+Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 年 12 月に得ました。最後のクイズに答えるときに、言語モデルの補助を使っています。
+
+[![Claude Academy: Claude 101](https://img.shields.io/badge/Claude%20Academy-Claude%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/249194a7e64202ce619e86d26a02ba77)
+
+[![Claude Academy: AI Fluency: Framework and foundations](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%3A%20Framework%20and%20foundations-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/b5a2db1fc432d3e922a73df35decefa2)
+
+[![Claude Academy: AI capabilities and limitations](https://img.shields.io/badge/Claude%20Academy-AI%20capabilities%20and%20limitations-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/9fd2ff005939386d6ebf485ab55fae23)
 
 <!-- 新しい修了証を追加するときは、上のいずれかのグループに 1 行足すこと。
      [![講座名](https://img.shields.io/badge/発行元-講座名-色?style=for-the-badge)](検証ページのURL) -->
@@ -305,7 +315,7 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 
 ✴︎Verification✴︎
 
-このリポジトリは、push のたびに 2447 項目の検査を通します。依存パッケージはありません。
+このリポジトリは、push のたびに 2452 項目の検査を通します。依存パッケージはありません。
 
 <details>
 <summary>検査の内訳</summary>
@@ -313,7 +323,7 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 ```
 node verification/check_text.js      # 誤変換とバッジ記法
 node verification/check_contrast.js  # 配色の読みやすさ 1329 項目
-node verification/check_site.js      # サイトの構造 1028 項目
+node verification/check_site.js      # サイトの構造 1033 項目
 node verification/check_trinity.js   # 作用素の数値 90 項目
 ```
 
