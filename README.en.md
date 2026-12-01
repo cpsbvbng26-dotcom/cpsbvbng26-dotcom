@@ -300,7 +300,7 @@ Interactive figures drawn from the papers and repositories. The golden window is
 
 ✴︎Verification✴︎
 
-**Every push runs 2445 checks.** There are no dependencies to install.
+**Every push runs 2447 checks.** There are no dependencies to install.
 
 <details>
 <summary>What the checks cover</summary>
