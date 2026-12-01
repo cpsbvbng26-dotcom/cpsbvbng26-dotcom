@@ -67,6 +67,12 @@ The looseness concerns only how strictly posts are checked; the law is observed 
 In this section, "this site" means the repositories this page covers and the sites built from them.
 This section was added on 2026-11-30 at the user's request. It widens the former section "Posts on X".
 
+## People with the same name
+
+The Takuya Nemoto of this site is the holder of [ORCID 0009-0000-1406-0547](https://orcid.org/0009-0000-1406-0547), and is unrelated to anyone else of the same name.
+The same sentence is in the footer of every page.
+This section was added on 2026-12-01 at the user's request.
+
 ## Statements about people
 
 An error in a statement about a person, or an infringement of their rights, is received at the email address on the operator's [ORCID record](https://orcid.org/0009-0000-1406-0547), or in an issue of the repository.
