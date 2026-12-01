@@ -634,7 +634,7 @@ table.steps td.ecol { color: var(--accent); }
       <p class="iff">任意の初期値から一意の不動点へ収束する　⟺　ρ(A) &lt; 1</p>
       <p class="iff">誤差が初手から単調に減衰する　　　　　　⟸　‖A‖₂ &lt; 1</p>
       <p>ρ ≤ ‖A‖₂ なので、論文の条件は必要以上に強いことになります。等号が成り立つのは A が正規行列のときで、三篇の設定（Q が置換、a が一様）はちょうどその場合です。だから区別が表に出てきませんでした。</p>
-      <p>これは新しい数学ではありません。非正規行列の過渡的増幅も、収束条件が ρ(A) &lt; 1 であることも、数値線形代数の標準的な事実です。ここで言うのは一点だけ —— <strong>三篇が置いた仮定は、必要以上に強い。</strong></p>
+      <p>これは新しい数学ではありません。非正規行列の過渡的増幅も、収束条件が ρ(A) &lt; 1 であることも、数値線形代数の標準的な事実です。ここで言いたいのは一点だけです。<strong>三篇が置いた仮定は、必要以上に強い。</strong></p>
     </div>
 
     <div class="tool reveal">
@@ -701,8 +701,8 @@ table.steps td.ecol { color: var(--accent); }
       <p>不動点は <code>(I − A)x = b</code> を解いて求めています。反復を回して近づけたのではなく、直接解いた値です。</p>
       <p>固有値は、Householder 変換で上 Hessenberg 形にしてから、複素数のままシフト付き QR 法を回して取っています。実数のシフトだけだと複素固有値の対で止まるためです。特異値は AᵀA の固有値の平方根で、対称なので Jacobi 回転で取っています。連立一次方程式は部分ピボット付きの Gauss 消去です。外部のライブラリは使っていません。</p>
       <p>縮小になる距離のほうは、B = A/γ と置いて P − BᵀPB = I を解いています。行優先の vec では vec(BᵀPB) = (Bᵀ ⊗ Bᵀ) vec(P) になるので、クロネッカー積で n²×n² の連立一次方程式に落として、上と同じ Gauss 消去で解いています。P が正定値であることはコレスキー分解が通ることで確かめ、λmax・λmin は Jacobi 回転で取っています。‖A‖_P は、y = Lᵀx と置き直したときの作用素 Lᵀ A L⁻ᵀ の 2-ノルムです。</p>
-      <p>この実装は NumPy と突き合わせて検査してあります。大きさ 1 から 8 までの行列 728 個 —— 三角行列、強い非正規行列、複素固有値を持つもの、固有値が重なるもの、特異行列を含みます —— について、ρ と ‖A‖₂ の相対誤差は 6.7×10⁻¹⁵ と 1.7×10⁻¹⁵ を超えませんでした。記録した値は <a href="https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/verification/trinity_fixtures.json" target="_blank" rel="noopener">verification/trinity_fixtures.json</a> にあり、<code>node verification/check_trinity.js</code> で走ります。</p>
-      <p>縮小になる距離のほうも、同じやり方で突き合わせています。証書 23 件 —— 論文の設定、反例、三角行列、対称行列、直交行列、大きさ 1 から 8 まで —— について、κ の相対差は 3.9×10⁻¹⁶、係数と P そのものは 4.2×10⁻¹⁰ を超えませんでした。P のほうが桁を落とすのは、γ を ρ に寄せると解く連立一次方程式が悪条件になるからです。それでも κ の精度は保たれます。記録した値は <a href="https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/verification/certificate_fixtures.json" target="_blank" rel="noopener">verification/certificate_fixtures.json</a> にあります。</p>
+      <p>この実装は NumPy と突き合わせて検査してあります。大きさ 1 から 8 までの行列 728 個（三角行列、強い非正規行列、複素固有値を持つもの、固有値が重なるもの、特異行列を含みます）について、ρ と ‖A‖₂ の相対誤差は 6.7×10⁻¹⁵ と 1.7×10⁻¹⁵ を超えませんでした。記録した値は <a href="https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/verification/trinity_fixtures.json" target="_blank" rel="noopener">verification/trinity_fixtures.json</a> にあり、<code>node verification/check_trinity.js</code> で走ります。</p>
+      <p>縮小になる距離のほうも、同じやり方で突き合わせています。証書 23 件（論文の設定、反例、三角行列、対称行列、直交行列。大きさは 1 から 8 まで）について、κ の相対差は 3.9×10⁻¹⁶、係数と P そのものは 4.2×10⁻¹⁰ を超えませんでした。P のほうが桁を落とすのは、γ を ρ に寄せると解く連立一次方程式が悪条件になるからです。それでも κ の精度は保たれます。記録した値は <a href="https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/verification/certificate_fixtures.json" target="_blank" rel="noopener">verification/certificate_fixtures.json</a> にあります。</p>
       <p>数値計算である以上、限界はあります。固有値が高度に縮退した行列では、ρ の桁数は表示ほど信用できません。ρ が 1 のごく近くにあるとき、「収束する」の判定は浮動小数点の誤差の中に入ります。「境界 ρ = 1」の見本は、まさにその場所を見るためのものです。</p>
       <p>作用素そのものの実装と、論文の数値の再現は <a href="https://github.com/cpsbvbng26-dotcom/trinity-operator" target="_blank" rel="noopener">trinity-operator</a> にあります（Python、MIT）。三篇の PDF と、その検証は <a href="https://github.com/cpsbvbng26-dotcom/trinity-infinity" target="_blank" rel="noopener">trinity-infinity</a> にあります。</p>
     </div>
