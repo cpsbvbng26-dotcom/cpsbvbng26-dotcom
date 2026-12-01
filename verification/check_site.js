@@ -498,10 +498,35 @@ ENTRIES.forEach((page) => {
 /* 資格・バッジは /cv にある。入口にも notes にも無いこと。 */
 ok('cv.html に修了証 7 件がある',
    (read('cv.html').match(/openbadge-global|courses\.edx\.org\/certificates/g) || []).length >= 7);
+
+/* Claude Academy の修了バッジ（2026-12-01 に 3 件）。学部二年次に得たので、上の学部一年時の七件には入れない。
+ * 説明が名乗る合計と、注記が名乗る Claude Academy の件数を、並ぶカードから数え直す（決めごと 5）。
+ * 最後のクイズで言語モデルの補助を使ったことの断り（決めごと 8）が、cv.html と README の日英にあること。 */
+{
+  const cv = read('cv.html');
+  const カード = (cv.match(/class="cert reveal"/g) || []).length;
+  const academy = [...new Set(cv.match(/https:\/\/academy\.claude\.com\/verify\/[0-9a-f]{32}/g) || [])];
+  const 合計 = /修了証・オープンバッジ (\d+) 件と/.exec(cv);
+  const 名乗る = /Claude Academy の (\d+) 件は、学部二年次/.exec(cv);
+  ok('cv.html の説明が名乗る修了証の合計が、並ぶカードの数と合う',
+     !!合計 && Number(合計[1]) === カード, (合計 ? 合計[1] : '無し') + ' / ' + カード);
+  ok('cv.html の注記が名乗る Claude Academy の件数が、確認ページへのリンクの数と合う',
+     !!名乗る && Number(名乗る[1]) === academy.length, (名乗る ? 名乗る[1] : '無し') + ' / ' + academy.length);
+  const 断り = { 'cv.html': '最後のクイズに答えるときに、言語モデルの補助を使っています',
+    'README.md': '最後のクイズに答えるときに、言語モデルの補助を使っています',
+    'README.en.md': 'A language model helped with the answers to the final quizzes' };
+  const 無い = Object.keys(断り).filter((f) => read(f).indexOf(断り[f]) < 0);
+  ok('Claude Academy の修了バッジに、クイズで言語モデルの補助を使った断りがある', 無い.length === 0, 無い.join(', '));
+  ['README.md', 'README.en.md'].forEach((f) => {
+    const md = read(f);
+    const miss = academy.filter((u) => md.indexOf(u) < 0);
+    ok(f + ' に cv.html の Claude Academy のバッジが全部ある', academy.length > 0 && miss.length === 0, miss.join(', '));
+  });
+}
 ok('cv.html から核へ戻れる', /href="\.\/index\.html"/.test(read('cv.html')));
 ENTRIES.concat(['notes/index.html', 'notes/index.en.html']).forEach((f) => {
   ok(f + ' に修了証のバッジが無い',
-     !/openbadge-global|courses\.edx\.org\/certificates/.test(read(f)));
+     !/openbadge-global|courses\.edx\.org\/certificates|academy\.claude\.com\/verify/.test(read(f)));
 });
 
 /* 移したものが notes に全部あること。消していないことを、数で確かめる。 */
@@ -2524,7 +2549,7 @@ const entryOf = (md) => {
 
   /* 入口に置かないと決めたもの。資格の羅列と、複数ブランドの並列。 */
   ok(f + ' の入口に資格の羅列が無い',
-     !/openbadge-global|courses\.edx\.org\/certificates/.test(entry));
+     !/openbadge-global|courses\.edx\.org\/certificates|academy\.claude\.com\/verify/.test(entry));
   const brands = ['researchmap', 'philpeople', 'hal.science', 'acadmc', 'jglobal',
                   'linkedin', 'medium.com', 'scholar.google', 'ssrn'];
   const found = brands.filter((b) => entry.toLowerCase().indexOf(b) >= 0);
