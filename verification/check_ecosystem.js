@@ -7762,8 +7762,8 @@ console.log('\n13l. 2026-11-26：削除した HAL の ID のうち、OpenAlex �
     + (壊す.length - 通った.length) + ' / ' + 壊す.length + '）', 通った.length === 0, 通った.join(', '));
 }
 
-/* 2026-11-30。利用者が求めた「SNS だけは緩く運用しています」。配っている五つのサイトのリポジトリ
- * （作者のサイト・予想のサイト・Sophaxis・Nusquama・ステルス・ウィザード）が、決まった五つの文を日英でそろえて持つ。
+/* 2026-11-30。利用者が求めた「SNS だけは緩く運用しています」。配っているサイトのリポジトリ
+ * （作者のサイト・予想のサイト・Sophaxis・Nusquama・ステルス・ウィザード、2026-12-01 から天機剣理流も）が、決まった五つの文を日英でそろえて持つ。
  * 文は git の追っているファイル（md と html）から探す。html の文字参照は戻してから比べる。
  * 研究の系列と創作の系列は互いにつながないので、ここで見るのは文があることだけで、道は見ない。 */
 {
@@ -7777,7 +7777,7 @@ console.log('\n13l. 2026-11-26：削除した HAL の ID のうち、OpenAlex �
     'Where a social media post and this site differ, this site prevails.',
     "Social media posts form no part of this site's terms or commitments.",
     'The looseness concerns only how strictly posts are checked; the law is observed on social media too.'];
-  const 五 = ['cpsbvbng26-dotcom', 'trinity-operator', 'sophaxis', 'nusquama', 'quiet-wizard'];
+  const 五 = ['cpsbvbng26-dotcom', 'trinity-operator', 'sophaxis', 'nusquama', 'quiet-wizard', 'tenki-kenri-ryu'];
   const 戻す = (t) => t.replace(/&#39;|&#x27;|&apos;|’/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ');
   const 文 = {};
   for (const r of 五) {
@@ -7792,12 +7792,64 @@ console.log('\n13l. 2026-11-26：削除した HAL の ID のうち、OpenAlex �
       .concat(SNS_EN.filter((s) => t.indexOf(s) < 0).map((s) => r + '（英）' + s.slice(0, 14)));
   });
   const b = 問題(文);
-  check('配っている五つのサイトのリポジトリが、SNS だけは緩く運用していることを、決まった五つの文ずつ日英で持つ', b.length === 0, b.slice(0, 6).join(' / '));
+  check('配っている ' + 五.length + ' のサイトのリポジトリが、SNS だけは緩く運用していることを、決まった五つの文ずつ日英で持つ', b.length === 0, b.slice(0, 6).join(' / '));
   const 替 = (r, a, z) => Object.assign({}, 文, { [r]: 文[r].split(a).join(z) });
   const 壊 = [替('sophaxis', SNS_JA[0], 'SNS も、厳密に運用しています。'), 替('nusquama', SNS_EN[4], 'The law is not observed.'),
     替('quiet-wizard', SNS_JA[2], ''), Object.assign({}, 文, { 'trinity-operator': '' })];
   check('壊して確かめる：日本語の文を打ち消す・英語の文を崩す・文を一つ外す・リポジトリが読めないのどれでも落ちる（' + 壊.length + ' 通り）',
     壊.every((x) => 問題(x).length > 0));
+}
+
+console.log('\n13m. 2026-12-01：名乗り「天機剣理流理主」は、天機剣理流のサイト（tenki-kenri-ryu）の中だけにあり、独我流の頁は流派ではないと言い続ける');
+
+/* 利用者が「天機剣理流理主」を名乗ると決め、独自のサイトにすると決めた（決めごと 6 の狭い例外、2026-12-01）。
+ * 名乗りと流派の名は、tenki-kenri-ryu のリポジトリの中だけで使う。経歴・論文・ほかの頁には書かない。
+ * 例外の文は CLAUDE.md に、語は検査のコードに出てよい。solitary-school の CLAUDE.md は 2026-09-15 から
+ * 「天機剣理流格闘術」と書いており、CLAUDE.md なのでこの検査の外にある。budo-first-person-notes の README（日英）は、
+ * サイトへの一行の案内だけを持ってよい。独我流の頁（notes/solitary-school.html）は「これは流派ではない。」のまま。
+ * 見るのは、ROOT に並んだディレクトリのうち、origin がこのアカウントの同じ名のリポジトリであるものだけ。 */
+{
+  const 語 = ['天機剣理流', 'Tenki Kenri'];
+  const 許す = (r, f) => path.basename(f) === 'CLAUDE.md' || r === 'tenki-kenri-ryu'
+    || (r === 'budo-first-person-notes' && (f === 'README.md' || f === 'README.en.md'))
+    || (r === 'cpsbvbng26-dotcom' && (f === 'verification/check_ecosystem.js' || f === '.github/workflows/ecosystem.yml'));
+  const 並び = fs.readdirSync(ROOT).filter((d) => {
+    try {
+      const u = execFileSync('git', ['remote', 'get-url', 'origin'], { cwd: path.join(ROOT, d), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+      const m = /cpsbvbng26-dotcom\/([^/]+?)(?:\.git)?$/.exec(u);
+      return m && m[1] === d;
+    } catch (e) { return false; }
+  });
+  const 出 = {};
+  for (const r of 並び) {
+    let out = '';
+    try { out = execFileSync('git', ['grep', '-I', '-l', '-F', '-e', 語[0], '-e', 語[1]], { cwd: path.join(ROOT, r), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch (e) { out = ''; }
+    出[r] = out.split('\n').filter(Boolean);
+  }
+  const 外 = (x) => Object.entries(x).flatMap(([r, fs_]) => fs_.filter((f) => !許す(r, f)).map((f) => r + '/' + f));
+  const a = 外(出);
+  check('「天機剣理流」「Tenki Kenri」が、天機剣理流のサイト・CLAUDE.md・検査のコード・武道の案内の外に無い（' + 並び.length + ' のリポジトリ）',
+    a.length === 0 && 並び.includes('cpsbvbng26-dotcom'), a.slice(0, 5).join(' / '));
+  const 独 = read('cpsbvbng26-dotcom', path.join('notes', 'solitary-school.html'));
+  const 独我 = (t) => (t || '').indexOf('これは流派ではない。') >= 0;
+  check('独我流の頁が、天機剣理流に包まれても「これは流派ではない。」のまま', 独我(独));
+  const 自 = read('cpsbvbng26-dotcom', 'CLAUDE.md');
+  const 例外 = (t) => { const x = t || ''; const i = x.indexOf('名乗り「天機剣理流理主」は、tenki-kenri-ryu のサイトの中でだけ使う。'); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->'); };
+  const 天 = 並び.includes('tenki-kenri-ryu') ? read('tenki-kenri-ryu', 'src/index.md') : null;
+  const 暴力 = (t) => t === null || (t || '').indexOf('天機剣理流は、暴力を推奨するものではありません。') >= 0;
+  check('決めごと 6 の例外が CLAUDE.md の共通の区間の後にあり、天機剣理流のサイト（置いてあれば）のはじめの頁が暴力を推奨しない旨を持つ', 例外(自) && 暴力(天),
+    天 === null ? 'tenki-kenri-ryu は置いていないので、例外の文だけを見た' : '');
+  const 壊 = [
+    外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['README.md']) })).length > 0,
+    外(Object.assign({}, 出, { 'solitary-school': (出['solitary-school'] || []).concat(['notes/index.md']) })).length > 0,
+    外(Object.assign({}, 出, { 'budo-first-person-notes': ['ryuha/tenki-kenri-ryu.md'] })).length > 0,
+    !独我((独 || '').replace('これは流派ではない。', 'これは流派である。')),
+    !例外((自 || '').replace('名乗り「天機剣理流理主」は、tenki-kenri-ryu のサイトの中でだけ使う。', '名乗りは使う。')),
+    !例外((自 || '').replace('<!-- 共通ここまで -->', '')),
+    !暴力('天機剣理流は、暴力を推奨します。'),
+  ];
+  check('壊して確かめる：ほかのリポジトリの頁に名乗る・独我流の頁で流派を名乗る・例外の文を崩す・共通の区間を外す・暴力の断りを崩すのどれでも落ちる（' + 壊.length + ' 通り）',
+    壊.every(Boolean));
 }
 
 console.log('\n14. この検査が名乗る件数');
