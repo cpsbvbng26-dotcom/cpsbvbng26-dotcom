@@ -1,12 +1,12 @@
 # Disclaimer
 
-Last updated: 2026-11-30 (Japan time).
+Last updated: 2026-12-01 (Japan time).
 
 Japanese: [免責事項](DISCLAIMER.md). It governs where this translation differs.
 
 This page applies to the following 10 repositories that Takuya Nemoto publishes, and to the sites built from them:
 cpsbvbng26-dotcom, errata-check, self-correction, trinity-infinity, trinity-operator, autonomy-and-self-cultivation, naval-gazette-notes, researcher-profile, justice-and-algorithms and solitary-school.
-To golden-window-resolution, research-collaboration, legal-and-governance, verification-hub, omscs-preparation, reading-ledger, submission-templates, budo-first-person-notes, family-history-archive, social-data-experiments, site-legal-risk, boys-school-philosophy, the sections "Information", "Issues and the language model", "Checked intake" and "Issues with an empty body" of this page apply, each to the extent that it states.
+To golden-window-resolution, research-collaboration, legal-and-governance, verification-hub, omscs-preparation, reading-ledger, submission-templates, budo-first-person-notes, family-history-archive, social-data-experiments, site-legal-risk, boys-school-philosophy, trinity-ii-game, the sections "Information", "Issues and the language model", "Checked intake" and "Issues with an empty body" of this page apply, each to the extent that it states.
 
 ## Agreement
 
@@ -77,7 +77,7 @@ Of living family members, nothing is written beyond the word "parents".
 ## Information
 
 This section applies, besides the 10 repositories above, to the deposit-check repository.
-This section also applies to the golden-window-resolution, verification-hub, omscs-preparation, reading-ledger, submission-templates, budo-first-person-notes, family-history-archive, social-data-experiments, site-legal-risk and boys-school-philosophy repositories.
+This section also applies to the golden-window-resolution, verification-hub, omscs-preparation, reading-ledger, submission-templates, budo-first-person-notes, family-history-archive, social-data-experiments, site-legal-risk, boys-school-philosophy and trinity-ii-game repositories.
 In research-collaboration, this section applies to issues opened with the error report form (error-report.yml) and to requests received at the email address in the section "Statements about people".
 Everything else in research-collaboration is handled under its own [Personal data](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.en.md) statement.
 In legal-and-governance, this section applies to issues opened with the error report form (error-report.yml).
@@ -114,7 +114,7 @@ The box of consent to giving an issue to a language model was removed from the e
 The change narrows the handling, so it took effect from 2026-11-30 without notice.
 The owner asked for this on 2026-11-30, and Claude decided it.
 The same box was removed from the error report form of deposit-check.
-The error report forms of golden-window-resolution, research-collaboration, legal-and-governance, verification-hub, omscs-preparation, reading-ledger, submission-templates, budo-first-person-notes, family-history-archive, social-data-experiments, site-legal-risk, boys-school-philosophy are word-for-word copies of the form above, and have no consent box.
+The error report forms of golden-window-resolution, research-collaboration, legal-and-governance, verification-hub, omscs-preparation, reading-ledger, submission-templates, budo-first-person-notes, family-history-archive, social-data-experiments, site-legal-risk, boys-school-philosophy, trinity-ii-game are word-for-word copies of the form above, and have no consent box.
 The consent box was also removed from the proposal, request and rights-holder forms of research-collaboration.
 How issues from these forms are handled is in the section "Giving issues to a language model" of research-collaboration's [Personal data](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.en.md) statement.
 The operator maintains these repositories with Claude Code.

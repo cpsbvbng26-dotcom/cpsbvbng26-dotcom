@@ -1,12 +1,12 @@
 # 免責事項
 
-最終更新：2026-11-30（日本時間）。
+最終更新：2026-12-01（日本時間）。
 
 English: [Disclaimer](DISCLAIMER.en.md)。訳と食い違うときは、この日本語の文が正です。
 
 この頁は、根本卓哉が公開している次の 10 のリポジトリと、そこから作るサイトに掛かります。
 cpsbvbng26-dotcom、errata-check、self-correction、trinity-infinity、trinity-operator、autonomy-and-self-cultivation、naval-gazette-notes、researcher-profile、justice-and-algorithms、solitary-school です。
-golden-window-resolution、research-collaboration、legal-and-governance、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy には、この頁のうち「情報の扱い」「issue の中身と言語モデル」「突き合わせの受付」「本文の空の issue」の節が、それぞれの節に書いた範囲で掛かります。
+golden-window-resolution、research-collaboration、legal-and-governance、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy、trinity-ii-game には、この頁のうち「情報の扱い」「issue の中身と言語モデル」「突き合わせの受付」「本文の空の issue」の節が、それぞれの節に書いた範囲で掛かります。
 
 ## 同意について
 
@@ -77,7 +77,7 @@ SNS の投稿は、このサイトの規程や約束の一部ではありませ�
 ## 情報の扱い
 
 この節は、上の 10 のリポジトリに加えて、deposit-check のリポジトリにも掛かります。
-この節は、golden-window-resolution、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy のリポジトリにも掛かります。
+この節は、golden-window-resolution、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy、trinity-ii-game のリポジトリにも掛かります。
 research-collaboration では、誤りの知らせの様式（error-report.yml）で開かれた issue と、「人についての記載」の節のメールアドレスに届いた求めに、この節が掛かります。
 research-collaboration のそのほかの扱いは、そのリポジトリの[個人情報の取り扱い](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.md)によります。
 legal-and-governance では、誤りの知らせの様式（error-report.yml）で開かれた issue に、この節が掛かります。
@@ -114,7 +114,7 @@ issue は GitHub の上で公開されます。
 扱いを狭める変更なので、予告をせずに、2026-11-30 から効かせました。
 2026-11-30 に利用者が求め、Claude が決めました。
 deposit-check の誤りの知らせの様式も、同じ欄を外しました。
-golden-window-resolution、research-collaboration、legal-and-governance、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy の誤りの知らせの様式も、上の様式と一字一句同じ写しで、同意の欄を持ちません。
+golden-window-resolution、research-collaboration、legal-and-governance、verification-hub、omscs-preparation、reading-ledger、submission-templates、budo-first-person-notes、family-history-archive、social-data-experiments、site-legal-risk、boys-school-philosophy、trinity-ii-game の誤りの知らせの様式も、上の様式と一字一句同じ写しで、同意の欄を持ちません。
 research-collaboration の申し出・求め・権利者の知らせの様式からも、同意の欄を外しました。
 これらの様式の issue の扱いは、research-collaboration の[個人情報の取り扱い](https://github.com/cpsbvbng26-dotcom/research-collaboration/blob/main/policies/privacy.md)の「言語モデルに渡すこと」にあります。
 運営者は、これらのリポジトリの手入れに Claude Code を使います。
