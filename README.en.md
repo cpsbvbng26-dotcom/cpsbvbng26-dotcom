@@ -310,7 +310,7 @@ Completion badges from Anthropic's Claude Academy, earned in December 2026, in t
 
 ✴︎Verification✴︎
 
-**Every push runs 2447 checks.** There are no dependencies to install.
+**Every push runs 2452 checks.** There are no dependencies to install.
 
 <details>
 <summary>What the checks cover</summary>

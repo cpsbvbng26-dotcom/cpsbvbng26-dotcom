@@ -315,7 +315,7 @@ Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 
 
 ✴︎Verification✴︎
 
-このリポジトリは、push のたびに 2447 項目の検査を通します。依存パッケージはありません。
+このリポジトリは、push のたびに 2452 項目の検査を通します。依存パッケージはありません。
 
 <details>
 <summary>検査の内訳</summary>
