@@ -119,9 +119,11 @@ function heartbeatJobs(text) {
   return jobsOf(text).filter((j) => /^\s*(?:-\s+)?run:\s*node\s+tools\/heartbeat\.js\s*$/m.test(j.text)).map((j) => j.name);
 }
 
-/* The conclusion of the last push run on main. In a workflow that holds this heartbeat, the job of the heartbeat is not
- * counted: it judges the run before, so a failure of it would fail the next run, and that one the next, without end. The
- * other jobs decide; when the run did not succeed, the first of them that did not succeed gives the conclusion. */
+/* The conclusion of a run: the last push run on main, or a scheduled run. In a workflow that holds this heartbeat, the job of
+ * the heartbeat is not counted: it judges the run before, so a failure of it would fail the next run, and that one the next,
+ * without end. The other jobs decide; when the run did not succeed, the first of them that did not succeed gives the
+ * conclusion. The scheduled runs are judged the same way since 2026-12-01: the scheduled runs of 横断 failed on the
+ * heartbeat alone, after its other job had succeeded, and so stayed stale. */
 function pushConclusionOf(run, jobs, own) {
   if (!run) return null;
   if (!own.length || run.conclusion === 'success') return run.conclusion || null;
@@ -269,10 +271,19 @@ async function gather(get = api, now = Date.now()) {
             const issues = await allPages((m, p) => get(p), base + '/issues?state=all&since=' + new Date(day).toISOString());
             e.yearlyFound = issues.some((i) => !i.pull_request && i.title === title);
           }
-        } else {
+        } else if (!heartbeatJobs(text).length) {
           const runs = await get(base + '/actions/workflows/' + w.id + '/runs?event=schedule&status=success&per_page=1');
           if (!runs || !Array.isArray(runs.workflow_runs)) throw new Error(repo + '/' + file + ': the runs could not be read');
           e.lastSuccess = runs.workflow_runs.length ? runs.workflow_runs[0].created_at : null;
+        } else {
+          /* The workflow that holds this heartbeat: a scheduled run succeeded when its other jobs did. */
+          const own = heartbeatJobs(text);
+          const runs = await get(base + '/actions/workflows/' + w.id + '/runs?event=schedule&status=completed&per_page=10');
+          if (!runs || !Array.isArray(runs.workflow_runs)) throw new Error(repo + '/' + file + ': the runs could not be read');
+          for (const r of runs.workflow_runs.filter((x) => x.conclusion !== 'cancelled')) {
+            const jobs = r.conclusion === 'success' ? [] : ((await get(base + '/actions/runs/' + r.id + '/jobs?per_page=100')) || {}).jobs;
+            if (pushConclusionOf(r, jobs, own) === 'success') { e.lastSuccess = r.created_at; break; }
+          }
         }
       }
       if (watched.length) {
@@ -448,6 +459,30 @@ async function selfTest() {
   CONF.repos = keep;
   CONF.only = only;
   t('a schedule added a day ago that has not run yet does not fail (fixture answers)', young[0].created === iso(now - 1 * day) && judge(young, now).filter((f) => f.what === 'stale').length === 0);
+  {
+    /* The workflow that holds this heartbeat, on a schedule. Its last scheduled run failed on the heartbeat alone. */
+    const beat = "name: x\non:\n  schedule:\n    - cron: '17 21 * * *'\njobs:\n  check:\n    name: The check\n    runs-on: ubuntu-latest\n    steps:\n      - run: echo\n  beat:\n    name: The heartbeat\n    runs-on: ubuntu-latest\n    steps:\n      - run: node tools/heartbeat.js\n";
+    const b64 = Buffer.from(beat).toString('base64');
+    const B = (jobs) => async (p) => {
+      if (/\/actions\/workflows\?/.test(p)) return { workflows: [{ id: 7, path: '.github/workflows/beat.yml', state: 'active', created_at: iso(now - 100 * day) }] };
+      if (/\/contents\/\.github\/workflows\?ref=main$/.test(p)) return [{ name: 'beat.yml', type: 'file' }];
+      if (/\/contents\/\.github\/workflows\/beat\.yml\?ref=/.test(p)) return { content: b64 };
+      if (/\/commits\?sha=main&path=/.test(p)) return [{ sha: 'b1', commit: { committer: { date: iso(now - 100 * day) } } }];
+      if (/\/actions\/workflows\/7\/runs\?/.test(p)) return { workflow_runs: /status=success/.test(p) ? [{ id: 70, created_at: iso(now - 5 * day), conclusion: 'success' }]
+        : [{ id: 71, created_at: iso(now - 0.5 * day), conclusion: 'failure' }, { id: 70, created_at: iso(now - 5 * day), conclusion: 'success' }] };
+      if (/\/actions\/runs\/71\/jobs/.test(p)) return { jobs };
+      throw new Error('not answered: ' + p);
+    };
+    CONF.repos = ['r'];
+    CONF.only = undefined;
+    const fine = await gather(B([{ name: 'The check', conclusion: 'success' }, { name: 'The heartbeat', conclusion: 'failure' }]), now);
+    const bad = await gather(B([{ name: 'The check', conclusion: 'failure' }, { name: 'The heartbeat', conclusion: 'success' }]), now);
+    CONF.repos = keep;
+    CONF.only = only;
+    t('a scheduled run of the workflow that holds the heartbeat is judged without the job of the heartbeat: its own failure is a success, a failure of another job is not (fixture answers; break on purpose: the other job fails)',
+      fine[0].lastSuccess === iso(now - 0.5 * day) && judge(fine, now).length === 0
+      && bad[0].lastSuccess === iso(now - 5 * day) && judge(bad, now).map((f) => f.what).join() === 'stale');
+  }
   const body = issueBody(fs2, got.length, '2026-11-20 12:00 UTC', 'https://example.invalid/run');
   t('the issue holds fixed words and counts only, and names no workflow', body.startsWith(MARK) && !/daily\.yml|indexnow\.yml/.test(body) && /: 1$/m.test(body));
   let stopped = false;
