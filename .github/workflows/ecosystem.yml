@@ -63,6 +63,9 @@ jobs:
       # ステルス・ウィザード（創作の系列、十の外）。配っている五つのサイトが SNS の断りの文をそろえて持つかを読む（2026-11-30）。読むだけで、つなぎはしない。
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: { repository: cpsbvbng26-dotcom/quiet-wizard, path: repos/quiet-wizard, fetch-depth: 0, persist-credentials: false }
+      # 天機剣理流（名乗りのサイト、十の外、2026-12-01）。SNS の断りの文と、名乗りがそのサイトの外に出ていないかを読む。読むだけで、つなぎはしない。
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { repository: cpsbvbng26-dotcom/tenki-kenri-ryu, path: repos/tenki-kenri-ryu, fetch-depth: 0, persist-credentials: false }
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
