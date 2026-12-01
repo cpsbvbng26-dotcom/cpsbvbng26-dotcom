@@ -3559,7 +3559,7 @@ section('10.67 見た目（最初の画面・図・写真・絞り込み・共�
 section('10.68 意匠と免責（2026-11-14）');
 {
   const 生成 = PAGES.filter((f) => /<span class="updated">/.test(read(f)));
-  const 飾り = (h) => [...h.matchAll(/<svg class="(?:band|seal|orn orn-(?:long|short)|tl-bar)"[\s\S]*?<\/svg>/g)].map((m) => m[0]);
+  const 飾り = (h) => [...h.matchAll(/<svg class="(?:band|seal|golden|orn orn-(?:long|short)|tl-bar)"[\s\S]*?<\/svg>/g)].map((m) => m[0]);
   const 形 = (svg) => {
     const bad = [];
     [...svg.matchAll(/<\/?([a-zA-Z]+)/g)].map((m) => m[1]).filter((t) => ['svg', 'rect', 'polygon', 'defs', 'pattern'].indexOf(t) < 0).forEach((t) => bad.push(t));
@@ -3573,6 +3573,8 @@ section('10.68 意匠と免責（2026-11-14）');
     if ((h.match(/<svg class="band"/g) || []).length !== 1 || !/<header>\n  <svg class="band"/.test(h)) bad.push('帯');
     if ((h.match(/<svg class="orn orn-short"/g) || []).length !== 見出し) bad.push('節の飾り');
     if ((h.match(/<svg class="orn orn-long"/g) || []).length !== 1 || (h.match(/<svg class="seal"/g) || []).length !== 1) bad.push('名前の下の飾りか銘');
+    /* 2026-12-01。最初の画面の窓（黄金比の長方形の図）。一頁に一つで、銘のすぐ前に置く。 */
+    if ((h.match(/<svg class="golden"/g) || []).length !== 1 || !/<\/svg>\n    <svg class="seal"/.test(h.slice(h.indexOf('<svg class="golden"')))) bad.push('窓');
     if (h.indexOf('/* ---------- 意匠（design.js、2026-11-14） ---------- */') < 0) bad.push('意匠の CSS');
     飾り(h).forEach((x) => 形(x).forEach((y) => bad.push('SVG の' + y)));
     const css = [...h.matchAll(/<style>([\s\S]*?)<\/style>/g)].map((m) => m[1]).join('\n');
@@ -3580,13 +3582,14 @@ section('10.68 意匠と免責（2026-11-14）');
     return bad;
   };
   const 外れ = 生成.map((f) => [f, 頁の問題(read(f))]).filter(([, b]) => b.length);
-  ok('生成した頁（' + 生成.length + ' 頁）が、帯を一本・名前の下の飾りと銘を一つずつ・節の見出しごとに飾りを一つ持ち、飾りは長方形と多角形だけで読み上げず、外の書体を読まない',
+  ok('生成した頁（' + 生成.length + ' 頁）が、帯を一本・名前の下の飾りと銘と窓を一つずつ・節の見出しごとに飾りを一つ持ち、飾りは長方形と多角形だけで読み上げず、外の書体を読まない',
      生成.length > 20 && 外れ.length === 0, 外れ.slice(0, 4).map(([f, b]) => f + '：' + b.join('・')).join(' / '));
   const top = read('index.html');
   const 壊れ = [top.replace('<svg class="band"', '<svg class="bandx"'), top.replace(/<svg class="orn orn-short"[\s\S]*?<\/svg>/, ''),
     top.replace('<svg class="seal"', '<svg class="seal"><text>TN</text></svg><svg class="seal"'), top.replace('</style>', '@font-face { font-family: X; src: url(https://example.org/x.woff2); }\n</style>'),
-    top.replace(/(<svg class="orn orn-long"[^>]*?) aria-hidden="true"/, '$1')].map(頁の問題);
-  ok('壊して確かめる：帯・節の飾り・銘の字・外の書体・読み上げのどれを崩しても落ちる（' + 壊れ.filter((b) => b.length).length + ' / ' + 壊れ.length + '）', 壊れ.every((b) => b.length > 0));
+    top.replace(/(<svg class="orn orn-long"[^>]*?) aria-hidden="true"/, '$1'),
+    top.replace(/<svg class="golden"[\s\S]*?<\/svg>/, ''), top.replace('class="golden-pole"/>', 'class="golden-pole"/><text>φ</text>')].map(頁の問題);
+  ok('壊して確かめる：帯・節の飾り・銘の字・外の書体・読み上げ・窓を抜く・窓に字を入れる、のどれを崩しても落ちる（' + 壊れ.filter((b) => b.length).length + ' / ' + 壊れ.length + '）', 壊れ.every((b) => b.length > 0));
 
   const 字の物 = [];
   const walk = (d) => fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).forEach((e) => {
