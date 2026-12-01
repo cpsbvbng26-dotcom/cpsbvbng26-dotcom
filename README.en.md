@@ -236,7 +236,7 @@ Interactive figures drawn from the papers and repositories. The golden window is
 ✴︎Credentials✴︎
 
 <details>
-<summary>Seven certificates and open badges (each links to the issuer's verification page)</summary>
+<summary>Ten certificates and open badges (each links to the issuer's verification page)</summary>
 
 **edX** (4)
 
@@ -255,6 +255,16 @@ Interactive figures drawn from the papers and repositories. The golden window is
 [![Tohoku University MOOC: Disaster Science](https://img.shields.io/badge/Tohoku%20University%20MOOC-Disaster%20Science-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/NElCQ3c1Nng0L0JZYlNNSFZ2aVNPUT09)
 
 [![Tohoku University MOOC: Mystery of Aurora](https://img.shields.io/badge/Tohoku%20University%20MOOC-Mystery%20of%20Aurora-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/cDB4elE1ejd1UDBLZGx6d1NWV2Y5Zz09)
+
+**Claude Academy** (3)
+
+Completion badges from Anthropic's Claude Academy, earned in December 2026, in the second undergraduate year. A language model helped with the answers to the final quizzes.
+
+[![Claude Academy: Claude 101](https://img.shields.io/badge/Claude%20Academy-Claude%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/249194a7e64202ce619e86d26a02ba77)
+
+[![Claude Academy: AI Fluency: Framework and foundations](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%3A%20Framework%20and%20foundations-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/b5a2db1fc432d3e922a73df35decefa2)
+
+[![Claude Academy: AI capabilities and limitations](https://img.shields.io/badge/Claude%20Academy-AI%20capabilities%20and%20limitations-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/9fd2ff005939386d6ebf485ab55fae23)
 
 </details>
 
@@ -308,7 +318,7 @@ Interactive figures drawn from the papers and repositories. The golden window is
 ```
 node verification/check_text.js      # miscoversions and badge markup
 node verification/check_contrast.js  # colour contrast, 1329 checks
-node verification/check_site.js      # site structure, 1028 checks
+node verification/check_site.js      # site structure, 1033 checks
 node verification/check_trinity.js   # operator numerics, 90 checks
 ```
 
