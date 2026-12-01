@@ -496,10 +496,10 @@ ENTRIES.forEach((page) => {
 });
 
 /* 資格・バッジは /cv にある。入口にも notes にも無いこと。 */
-ok('cv.html に修了証 7 件がある',
-   (read('cv.html').match(/openbadge-global|courses\.edx\.org\/certificates/g) || []).length >= 7);
+ok('cv.html に修了証 8 件がある',
+   (read('cv.html').match(/openbadge-global|courses\.edx\.org\/certificates/g) || []).length >= 8);
 
-/* Claude Academy の修了バッジ（2026-12-01 に 3 件）。学部二年次に得たので、上の学部一年時の七件には入れない。
+/* Claude Academy の修了バッジ（2026-12-01 に 3 件）。学部二年次に得たので、上の学部一年時の八件には入れない。
  * 説明が名乗る合計と、注記が名乗る Claude Academy の件数を、並ぶカードから数え直す（決めごと 5）。
  * 最後のクイズで言語モデルの補助を使ったことの断り（決めごと 8）が、cv.html と README の日英にあること。 */
 {
@@ -1875,7 +1875,7 @@ section('10.59 自己紹介が名乗っていること');
 
   /* **「学部一年時の実績」は、時が経つほど大きく読める。**学年が上がっても
    * 同じ量のままなら、書いた側が黙って得をする。**だから量のほうを機械で数える。**
-   * 修了証も同じ段に入れている。**七件という数は、cv.html から数え直す。** */
+   * 修了証も同じ段に入れている。**八件という数は、cv.html から数え直す。**（2026-12-01 に EPFLx の線形代数を足して七件から八件にした） */
   {
     const 一年 = {
       'index.html': ['edX と東北大学 MOOC の修了証も、学部一年の前半で得ています',
@@ -1966,8 +1966,8 @@ section('10.59 自己紹介が名乗っていること');
     if (DOI !== 15) ずれ.push('Zenodo の DOI ' + DOI);
     if (!二年DOI.includes('10.5281/zenodo.23114131')) ずれ.push('「30歳魔法使い」を目録が学部二年次としていない');
     if (リポジトリ !== 10) ずれ.push('リポジトリ ' + リポジトリ);
-    if (修了証 !== 7) ずれ.push('修了証 ' + 修了証);
-    const 散文 = ja.indexOf('八篇のプレプリント、Zenodo の 15 件、十のリポジトリ、修了証とオープンバッジの七件') >= 0;
+    if (修了証 !== 8) ずれ.push('修了証 ' + 修了証);
+    const 散文 = ja.indexOf('八篇のプレプリント、Zenodo の 15 件、十のリポジトリ、修了証とオープンバッジの八件') >= 0;
     /* 五言語とも、同じ数と、二年次に置いた一篇の断りを書く。 */
     const 五言語 = {
       'index.html': ['八篇のプレプリント、Zenodo の 15 件', '「30歳魔法使い」都市伝説の構造分析（2026-10-03 公開）は、学部二年次のものです'],
@@ -1980,13 +1980,13 @@ section('10.59 自己紹介が名乗っていること');
       /* 現状評価は全部を含む 16 件を置く。一年時の 15 件がどちらの数かを、同じ欄で言い分ける。 */
       'docs/self-assessment.md': ['「Zenodo の 15 件」は、この一篇を除いた数'],
       /* 2026-11-18（決めごと 5）。開示の頁の内訳の表も、同じ数え直しの数を書く。 */
-      'docs/submission-disclosure.md': ['| Zenodo の DOI | 15 件 | `doi-index.md` の表 |', '| 修了証とオープンバッジ | 7 件 | `cv.html` の検証リンク |'],
+      'docs/submission-disclosure.md': ['| Zenodo の DOI | 15 件 | `doi-index.md` の表 |', '| 修了証とオープンバッジ | 8 件 | `cv.html` の検証リンク |'],
     };
     Object.entries(五言語).forEach(([f, xs]) => xs.forEach((x) => { if (read(f).indexOf(x) < 0) ずれ.push(f + ' に「' + x.slice(0, 20) + '」が無い'); }));
     /* 「次の四つ」は、すぐ後ろに並べた項目の数である。**語で書いた数も数える。**（決めごと 5） */
     const 並び = {
-      'index.html': ['次の四つ', '八篇のプレプリント、Zenodo の 15 件、十のリポジトリ、修了証とオープンバッジの七件。', '、'],
-      'index.en.html': ['these four', 'Eight preprints, 15 Zenodo DOIs, ten repositories, seven certificates and open badges.', ', '],
+      'index.html': ['次の四つ', '八篇のプレプリント、Zenodo の 15 件、十のリポジトリ、修了証とオープンバッジの八件。', '、'],
+      'index.en.html': ['these four', 'Eight preprints, 15 Zenodo DOIs, ten repositories, eight certificates and open badges.', ', '],
     };
     const 四ずれ = Object.keys(並び).filter((f) => {
       const [語, 列, 区切り] = 並び[f];
@@ -1997,7 +1997,7 @@ section('10.59 自己紹介が名乗っていること');
     ok('「次の四つ」が、すぐ後ろに並べた項目の数と合う', 四ずれ.length === 0, 四ずれ.join(', ') || '日英とも 4');
     ok('学部一年時の実績として並べた四つの数が、数え直したものと合う',
        ずれ.length === 0 && 散文,
-       ずれ.length ? ずれ.join(', ') : (散文 ? '8 / 15 / 10 / 7（二年次の一篇を除く）' : '散文の並びが無い'));
+       ずれ.length ? ずれ.join(', ') : (散文 ? '8 / 15 / 10 / 8（二年次の一篇を除く）' : '散文の並びが無い'));
   }
 
   /* **暫定の IQ は、数と一緒に条件と断りを置く。**数だけが残ると、監督付きの検査の結果に読める。
@@ -2559,8 +2559,8 @@ const entryOf = (md) => {
 /* 資格と外部プロフィールは消していない。折りたたんで下に置いてある。 */
 ['README.md', 'README.en.md'].forEach((f) => {
   const md = read(f);
-  ok(f + ' が修了証 7 件を残している',
-     (md.match(/openbadge-global|courses\.edx\.org\/certificates/g) || []).length >= 7);
+  ok(f + ' が修了証 8 件を残している',
+     (md.match(/openbadge-global|courses\.edx\.org\/certificates/g) || []).length >= 8);
   ok(f + ' が修了証と外部プロフィールを折りたたんでいる',
      (md.match(/<details>/g) || []).length >= 2);
 });
