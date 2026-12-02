@@ -7768,7 +7768,7 @@ console.log('\n13l. 2026-11-26：削除した HAL の ID のうち、OpenAlex �
 }
 
 /* 2026-11-30。利用者が求めた「SNS だけは緩く運用しています」。配っているサイトのリポジトリ
- * （作者のサイト・予想のサイト・Sophaxis・Nusquama・ステルス・ウィザード、2026-12-01 から天機剣理流も）が、決まった五つの文を日英でそろえて持つ。
+ * （作者のサイト・予想のサイト・Sophaxis・Nusquama・ステルス・ウィザード、2026-12-01 から天機剣理流も、2026-12-02 から abc 予想と IUT の記録も）が、決まった五つの文を日英でそろえて持つ。
  * 文は git の追っているファイル（md と html）から探す。html の文字参照は戻してから比べる。
  * 研究の系列と創作の系列は互いにつながないので、ここで見るのは文があることだけで、道は見ない。 */
 {
@@ -7782,7 +7782,7 @@ console.log('\n13l. 2026-11-26：削除した HAL の ID のうち、OpenAlex �
     'Where a social media post and this site differ, this site prevails.',
     "Social media posts form no part of this site's terms or commitments.",
     'The looseness concerns only how strictly posts are checked; the law is observed on social media too.'];
-  const 五 = ['cpsbvbng26-dotcom', 'trinity-operator', 'sophaxis', 'nusquama', 'quiet-wizard', 'tenki-kenri-ryu'];
+  const 五 = ['cpsbvbng26-dotcom', 'trinity-operator', 'sophaxis', 'nusquama', 'quiet-wizard', 'tenki-kenri-ryu', 'where-the-proof-stands'];
   const 戻す = (t) => t.replace(/&#39;|&#x27;|&apos;|’/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ');
   const 文 = {};
   for (const r of 五) {
@@ -7863,7 +7863,8 @@ console.log('\n13n. 2026-12-01：根本卓哉を名乗るサイトのどの頁�
  * 「このサイトの根本卓哉は、ORCID 0009-0000-1406-0547 の根本卓哉です。同姓同名の別の方とは関係がありません。」
  * （英語の頁は英語の決めた文）を、下の欄に一つだけ置く。日本語と英語の文は、どのサイトでも一字一句同じ。
  * - プロフィールのサイト（cpsbvbng26-dotcom）：その頁の言葉で。独仏伊の頁は訳で、ORCID の番号を持つことだけを見る。
- * - 予想のサイト（trinity-operator の site/）と天機剣理流のサイト（tenki-kenri-ryu の site/）：その頁の言葉で。
+ * - 予想のサイト（trinity-operator の site/）・天機剣理流のサイト（tenki-kenri-ryu の site/）・abc 予想と IUT の記録（where-the-proof-stands の site/、2026-12-02 から）：その頁の言葉で。
+ *   abc 予想と IUT の記録の 404 は日英の二つの言葉で一つの頁なので、頁の言葉（日本語）の文が一つあることを見る。
  * - Sophaxis（sophaxis の site/）：下の欄はどの頁も英語なので（Sophaxis の検査 87）、英語の文で。
  * Nusquama と quiet-wizard は、運営者の名も ORCID も出さない決め（それぞれの決めごと 4。研究の系列へつながない）なので、
  * 一文を置いていない。名を出した頁が現れたら一文を求める（下の二つ目の検査）。 */
@@ -7889,7 +7890,7 @@ console.log('\n13n. 2026-12-01：根本卓哉を名乗るサイトのどの頁�
     if (want) return t.split(want).length !== 2;
     return !/ORCID 0009-0000-1406-0547/.test(t) || !/class="(?:wrap )?same-name"/.test(欄(h));
   };
-  const サイト = [['cpsbvbng26-dotcom', '', null], ['trinity-operator', 'site', null], ['sophaxis', 'site', 'en'], ['tenki-kenri-ryu', 'site', null]];
+  const サイト = [['cpsbvbng26-dotcom', '', null], ['trinity-operator', 'site', null], ['sophaxis', 'site', 'en'], ['tenki-kenri-ryu', 'site', null], ['where-the-proof-stands', 'site', null]];
   const 無 = [], 欠 = [];
   let 数 = 0;
   for (const [repo, dir, 決め] of サイト) {
@@ -7897,7 +7898,7 @@ console.log('\n13n. 2026-12-01：根本卓哉を名乗るサイトのどの頁�
     if (ps === null) { 欠.push(repo); continue; }
     for (const [n, h] of ps) { 数++; if (問題(n, h, 決め)) 無.push(n); }
   }
-  check('四つのサイト（' + 数 + ' 頁）のどの頁も、同姓同名を見分ける一文を、決めた文のとおりに下の欄に一つ持つ', 無.length === 0 && 欠.length === 0 && 数 > 0,
+  check(サイト.length + ' のサイト（' + 数 + ' 頁）のどの頁も、同姓同名を見分ける一文を、決めた文のとおりに下の欄に一つ持つ', 無.length === 0 && 欠.length === 0 && 数 > 0,
     無.slice(0, 6).concat(欠.map((r) => r + ' が無い')).join(' / '));
   /* 名を出さないと決めた二つのサイトで、名を出した頁が現れたら、一文を求める。 */
   const 名 = /根本卓哉|Takuya Nemoto/;
