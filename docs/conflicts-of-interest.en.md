@@ -5,6 +5,7 @@ It sets down what the author said, from the point of view of conflicts of intere
 The author said it on 2026-11-20, and Claude wrote it down.
 On 2026-11-23, a section was added on research into the principle of ki that was considered and not pursued.
 On 2026-11-24, a subsection on means of contact was added.
+On 2026-12-02, a subsection on the university where I am enrolled and IUT was added.
 
 Japanese: [利益相反の記録](conflicts-of-interest.md)
 
@@ -201,6 +202,24 @@ The pull runs both ways.
 Praise can look like flattery of those who grant credits, recommendations and graduation.
 Criticism may be suspected of having been softened for fear of a disadvantage.
 Public praise near the time of a recommendation can look like a trade.
+
+### The university where I am enrolled, and IUT
+
+The author said this on 2026-12-02, and Claude wrote it down.
+The university where I am enrolled offers courses on Inter-universal Teichmüller Theory (IUT).
+A member of its faculty has introduced IUT to the general public.
+I have not taken IUT lectures.
+I do not intend to.
+
+[The record of how far the abc conjecture and IUT have been checked](https://where-the-proof-stands.vercel.app/index.en.html) is a site I run.
+That site sets out the links between the university and IUT on its disclosure page.
+It does not evaluate whether IUT is correct or what it is worth.
+It does not evaluate the university either.
+
+It is weak now.
+If the record leaned towards accepting IUT, it would look like flattery of the university.
+If it weighted the objections heavily, it would look like a show of distance from the university.
+To lean neither way, that site lists only the stages of checking, together with the primary sources.
 
 ### When they overlap
 
