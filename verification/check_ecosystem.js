@@ -7917,6 +7917,49 @@ console.log('\n13n. 2026-12-01：根本卓哉を名乗るサイトのどの頁�
   check('壊して確かめる：文を一字変える・外す・二つ置く・英語の欄に日本語の文を置く・名だけ出すのどれでも落ちる（' + 壊.length + ' 通り）', 壊.every(Boolean));
 }
 
+console.log('\n13o. 2026-12-03：Sophaxis の代表（Founder and Representative）という役職名は、Sophaxis（sophaxis）の中だけにある');
+
+/* 2026-12-04 から Sophaxis は、運営者一人が運営する国際 NGO（任意団体）になる（Sophaxis #283）。
+ * 運営者は、その代表（Founder and Representative）である。これは決めごと 6 の二つ目の狭い例外で、
+ * 役職名は sophaxis のリポジトリの中でだけ使う。経歴・論文・ほかの頁には書かない。SNS はこの検査の外にある。
+ * 例外の文は CLAUDE.md に、語はこの検査のコードに出てよい。見る範囲は 13m と同じく、ROOT に並んだ
+ * このアカウントのリポジトリである。 */
+{
+  const 語 = ['Founder and Representative', 'Sophaxis の代表', 'ソファクシス代表', 'ソファクシス 代表', 'Representative of Sophaxis'];
+  const 許す = (r, f) => path.basename(f) === 'CLAUDE.md' || r === 'sophaxis'
+    || (r === 'cpsbvbng26-dotcom' && f === 'verification/check_ecosystem.js');
+  const 並び = fs.readdirSync(ROOT).filter((d) => {
+    try {
+      const u = execFileSync('git', ['remote', 'get-url', 'origin'], { cwd: path.join(ROOT, d), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+      const m = /cpsbvbng26-dotcom\/([^/]+?)(?:\.git)?$/.exec(u);
+      return m && m[1] === d;
+    } catch (e) { return false; }
+  });
+  const 出 = {};
+  for (const r of 並び) {
+    let out = '';
+    try { out = execFileSync('git', ['grep', '-I', '-l', '-F', ...語.flatMap((w) => ['-e', w])], { cwd: path.join(ROOT, r), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch (e) { out = ''; }
+    出[r] = out.split('\n').filter(Boolean);
+  }
+  const 外 = (x) => Object.entries(x).flatMap(([r, fs_]) => fs_.filter((f) => !許す(r, f)).map((f) => r + '/' + f));
+  const a = 外(出);
+  check('Sophaxis の代表の役職名が、Sophaxis・CLAUDE.md・この検査のコードの外に無い（' + 並び.length + ' のリポジトリ）',
+    a.length === 0 && 並び.includes('cpsbvbng26-dotcom'), a.slice(0, 5).join(' / '));
+  const 自 = read('cpsbvbng26-dotcom', 'CLAUDE.md');
+  const 文 = '役職名「Sophaxis の代表（Founder and Representative）」は、sophaxis の中でだけ使う。';
+  const 例外 = (t) => { const x = t || ''; const i = x.indexOf(文); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->') && x.indexOf('決めごと 6（自称の肩書きを書かない）の例外は二つある。') >= 0; };
+  const 壊 = [
+    外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['index.html']) })).length > 0,
+    外(Object.assign({}, 出, { 'researcher-profile': (出['researcher-profile'] || []).concat(['cv.json']) })).length > 0,
+    外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['verification/check_text.js']) })).length > 0,
+    !例外((自 || '').replace(文, '役職名は使う。')),
+    !例外((自 || '').replace('例外は二つある。', '例外は一つだけある。')),
+    !例外((自 || '').replace('<!-- 共通ここまで -->', '')),
+  ];
+  check('決めごと 6 の二つ目の例外が CLAUDE.md の共通の区間の後にあり、壊して確かめる：プロフィールの頁・経歴・ほかの検査に書く・例外の文を崩す・例外の数を戻す・共通の区間を外すのどれでも落ちる（' + 壊.length + ' 通り）',
+    例外(自) && 壊.every(Boolean));
+}
+
 console.log('\n14. この検査が名乗る件数');
 
 {
