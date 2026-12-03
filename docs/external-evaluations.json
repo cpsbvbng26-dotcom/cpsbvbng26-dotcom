@@ -293,6 +293,24 @@
     },
     {
       "section": "submissions",
+      "date": "2026-12-04",
+      "venue": "SSRN",
+      "venueType": "preprint server",
+      "work": "Legal Risk Management by Domain for Website Operation in the Age of AI: A Case Study of a Single Operator's Sites",
+      "outcome": "DOI received; Crossref API returned Resource not found at 2026-12-03T16:54Z; Crossref record (created 2026-12-03T16:47:28Z) confirmed at 2026-12-03T21:58Z",
+      "reasonCategory": "not applicable"
+    },
+    {
+      "section": "submissions",
+      "date": "2026-12-04",
+      "venue": "SSRN",
+      "venueType": "preprint server",
+      "work": "The Value of Public Boys' Schools: A Social-Scientific Perspective",
+      "outcome": "DOI received; Crossref record (created 2026-12-03T16:58:41Z) confirmed at 2026-12-03T21:58Z",
+      "reasonCategory": "not applicable"
+    },
+    {
+      "section": "submissions",
       "date": "2026-10-22",
       "venue": "Knowledge Commons",
       "venueType": "repository",

@@ -207,6 +207,8 @@ Zenodo に置いていないものです。いまの正本は下の所在です�
 | Repeated Games through a Cyclic Operator: A Golden-Ratio Threshold, Fractal Payoff Sets, and the Golden-Window Conjecture | Figshare `10.6084/m9.figshare.34419198` |
 | Resolution of the Golden-Window Conjecture and Related Results on β-Transformations with a Hole and on the Trinity-Infinity Series II Game | Figshare `10.6084/m9.figshare.35050300` |
 | Celibacy, Attachment, and the Non-Reproducing Individual: A Psychiatric and Biological Re-examination of “The Nobility and Exemplarity of the Celibate Individual” | SSRN `10.2139/ssrn.7726682` |
+| Legal Risk Management by Domain for Website Operation in the Age of AI: A Case Study of a Single Operator's Sites | SSRN `10.2139/ssrn.7744398` |
+| The Value of Public Boys' Schools: A Social-Scientific Perspective | SSRN `10.2139/ssrn.7744599` |
 
 2026-10-13 の Figshare の稿は凍結しており、黄金比の窓の予想の (a) と (b) を予想のまま載せています。
 二つは、2026-11-18 に trinity-operator のノートの命題 8 と命題 9 で証明しました。(a) と (b) の式は既知の定理の特別な場合です。
@@ -239,6 +241,16 @@ SSRN が頁を公開した日は確かめていません。SSRN の頁は、作�
 原稿は十のリポジトリのどれにも置いていません。
 独身論の正本は Zenodo のままです。この続きだけ、SSRN の DOI を正本とします。2026-11-18 に利用者が決めました。
 SSRN の受け付けの数は、ほかの篇と同じく、受け取った SSRN の DOI の数で数えています。
+
+法的リスクの稿（Legal Risk Management by Domain …）と男子校の稿（The Value of Public Boys' Schools …）の SSRN の DOI は、2026-12-04（日本時間）に利用者から受け取りました。
+2026-12-03T16:54Z（UTC）に、Crossref の API は法的リスクの稿の DOI に Resource not found を返しました。
+2026-12-03T21:58Z（UTC）に、Crossref の API で二つの記録を確かめました。
+記録が作られた時刻は、法的リスクの稿が 2026-12-03T16:47:28Z、男子校の稿が 2026-12-03T16:58:41Z です。
+記録の題は、受け取った題と同じです。男子校の稿の記録だけ、アポストロフィが文字参照のまま登録されています。
+二つの記録の著者は Takuya Nemoto で、ORCID の認証を経た ORCID iD（0009-0000-1406-0547）が付いています。
+原稿は十のリポジトリのどれにも置いていません。
+二つとも新しい主題で、学部一年次の成果の続きではありません。
+決めごと 15 は新しい主題を独学の系列に足さないと決めているので、二つはその系列に数えません。
 
 ### 論文の頁をまだ作っていない本文
 
