@@ -1,6 +1,6 @@
 {
   "_": "Generated from catalog.json in researcher-profile by build_catalog.js. Do not edit by hand.",
-  "asOf": "2026-11-24",
+  "asOf": "2026-12-04",
   "author": {
     "name": "Takuya Nemoto",
     "alternateName": "根本卓哉",
@@ -757,6 +757,46 @@
       "registry": "DataCite (Zenodo)"
     },
     {
+      "id": "public-boys-schools",
+      "type": "essay",
+      "typeJa": "エッセイ",
+      "typeEn": "Essay",
+      "status": "frozen",
+      "statusJa": "凍結",
+      "statusEn": "Frozen",
+      "title": "The Value of Public Boys' Schools: A Social-Scientific Perspective",
+      "titleEn": null,
+      "summaryJa": "公立の男子校の価値をめぐる主張と、平等の側からの批判を、どちらも社会科学の仮説として扱い、読んだ研究の要旨を引いて、調べ方の設計で閉じる",
+      "summaryEn": "Treats the claims for public boys' schools and the equality critique alike as social-scientific hypotheses, quotes the abstracts of the studies read, and ends with a research design",
+      "doi": "10.2139/ssrn.7744599",
+      "conceptDoi": null,
+      "otherDois": [],
+      "url": "https://doi.org/10.2139/ssrn.7744599",
+      "version": null,
+      "repository": null,
+      "canonical": {
+        "ja": "SSRN",
+        "en": "SSRN",
+        "url": "https://doi.org/10.2139/ssrn.7744599"
+      },
+      "licence": {
+        "spdx": [],
+        "ja": "—（リポジトリに置いていない）",
+        "en": "— (not in a repository)"
+      },
+      "resourceType": null,
+      "begun": {
+        "date": "2026-12-04",
+        "basis": "record",
+        "period": "second",
+        "ja": "学部二年次",
+        "en": "Second undergraduate year",
+        "noteJa": "原稿は十のリポジトリのどれにも置いていません。DOI は 2026-12-04（日本時間）に利用者から受け取りました。2026-12-03T21:58Z（UTC）に、Crossref の API で記録を確かめました。記録が作られた時刻は 2026-12-03T16:58:41Z です。記録の題は、アポストロフィが文字参照（&#39;）のまま登録されている点を除いて、受け取った題と同じです。記録の著者は Takuya Nemoto で、ORCID の認証を経た ORCID iD（0009-0000-1406-0547）が付いています。始めた時期は、記録が作られた日（日本時間）で数えています。新しい主題で、学部一年次の成果の続きではありません。決めごと 15 は新しい主題を独学の系列に足さないと決めており、この稿はその系列に数えません",
+        "noteEn": "The manuscript is not in any of the ten repositories. The DOI was received from the owner on 2026-12-04 (JST). The Crossref record was checked through the Crossref API at 2026-12-03T21:58Z (UTC). The record was created at 2026-12-03T16:58:41Z. The title in the record is the same as the title received, except that the apostrophe is registered as a character reference (&#39;). The author in the record is Takuya Nemoto, with the ORCID iD 0009-0000-1406-0547 added through ORCID authentication. The period begun is counted from the day the record was created (JST). It is a new subject, not a continuation of first-year work. Rule 15 keeps new subjects out of the self-study series, and this paper is not counted in it"
+      },
+      "registry": "Crossref"
+    },
+    {
       "id": "naval-gazette-otani-tsune",
       "type": "historical",
       "typeJa": "史料研究・事例研究",
@@ -837,6 +877,46 @@
         "en": "First undergraduate year",
         "noteJa": "SSRN に出した日（外部からの評価の記録）",
         "noteEn": "The date it was submitted to SSRN (record of external evaluations)"
+      },
+      "registry": "Crossref"
+    },
+    {
+      "id": "legal-risk-by-domain",
+      "type": "historical",
+      "typeJa": "史料研究・事例研究",
+      "typeEn": "Historical and case study",
+      "status": "frozen",
+      "statusJa": "凍結",
+      "statusEn": "Frozen",
+      "title": "Legal Risk Management by Domain for Website Operation in the Age of AI: A Case Study of a Single Operator's Sites",
+      "titleEn": null,
+      "summaryJa": "言語モデルとともに一人でサイトを運営する者が、分野ごとに法的リスクをどう扱っているかを、運営者自身のサイトを事例に記した事例研究",
+      "summaryEn": "A case study of how one person running sites with a language model handles legal risk, domain by domain, using the operator's own sites",
+      "doi": "10.2139/ssrn.7744398",
+      "conceptDoi": null,
+      "otherDois": [],
+      "url": "https://doi.org/10.2139/ssrn.7744398",
+      "version": null,
+      "repository": null,
+      "canonical": {
+        "ja": "SSRN",
+        "en": "SSRN",
+        "url": "https://doi.org/10.2139/ssrn.7744398"
+      },
+      "licence": {
+        "spdx": [],
+        "ja": "—（リポジトリに置いていない）",
+        "en": "— (not in a repository)"
+      },
+      "resourceType": null,
+      "begun": {
+        "date": "2026-12-04",
+        "basis": "record",
+        "period": "second",
+        "ja": "学部二年次",
+        "en": "Second undergraduate year",
+        "noteJa": "原稿は十のリポジトリのどれにも置いていません。DOI は 2026-12-04（日本時間）に利用者から受け取りました。2026-12-03T16:54Z（UTC）に Crossref の API は Resource not found を返し、2026-12-03T21:58Z（UTC）に記録を返しました。記録が作られた時刻は 2026-12-03T16:47:28Z です。記録の題は、受け取った題と同じです。記録の著者は Takuya Nemoto で、ORCID の認証を経た ORCID iD（0009-0000-1406-0547）が付いています。始めた時期は、記録が作られた日（日本時間）で数えています。新しい主題で、学部一年次の成果の続きではありません。決めごと 15 は新しい主題を独学の系列に足さないと決めており、この稿はその系列に数えません",
+        "noteEn": "The manuscript is not in any of the ten repositories. The DOI was received from the owner on 2026-12-04 (JST). At 2026-12-03T16:54Z (UTC) the Crossref API returned Resource not found, and at 2026-12-03T21:58Z (UTC) it returned the record. The record was created at 2026-12-03T16:47:28Z. The title in the record is the same as the title received. The author in the record is Takuya Nemoto, with the ORCID iD 0009-0000-1406-0547 added through ORCID authentication. The period begun is counted from the day the record was created (JST). It is a new subject, not a continuation of first-year work. Rule 15 keeps new subjects out of the self-study series, and this paper is not counted in it"
       },
       "registry": "Crossref"
     },
