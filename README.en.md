@@ -8,6 +8,8 @@ Type: Project · Status: Running
 
 Admitted to Tochigi High School (single for life)
 
+Declined all three scouting offers received from startups on Wantedly.
+
 #### In three lines
 
 1. The profile site of Takuya Nemoto, an undergraduate who studies philosophy and game theory independently, with the help of language models.
