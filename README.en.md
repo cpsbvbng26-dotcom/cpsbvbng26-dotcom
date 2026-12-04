@@ -4,6 +4,10 @@
 
 Type: Project · Status: Running
 
+#### In one phrase
+
+Admitted to Tochigi High School (single for life)
+
 #### In three lines
 
 1. The profile site of Takuya Nemoto, an undergraduate who studies philosophy and game theory independently, with the help of language models.
