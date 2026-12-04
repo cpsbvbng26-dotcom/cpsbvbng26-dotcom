@@ -2885,6 +2885,31 @@ console.log('\n12i. 見落としていたもの（2026-11-12 の続き）');
       .concat((K ? K['開く'] : []).filter((u) => !lc.usable(u)).map((u) => '外している: ' + u));
   check('月に一度のリンクの確認が、機械での利用を断る場（edX・DataCite の頁・Google Scholar・Academia.edu・ResearchGate）を開かず、ほかは開く（' + (K ? K['開かない'].length + ' と ' + K['開く'].length : 0) + ' 件）',
     K !== null && 誤り.length === 0, 誤り.join(', '));
+
+  /* 2026-12-04、月に一度のリンクの確認が初めての定時の実行で落ちた。日本語の文に地続きの URL が後ろの文まで拾い、
+   * 切れが 437 件に膨らみ、issue の本文が 65536 字を超えて 422 が返った。拾い方と本文の上限を、見本で固定する。 */
+  const 拾い = [
+    ['[頁](https://cpsbvbng26-dotcom.vercel.app/index.html)）。', false, ['https://cpsbvbng26-dotcom.vercel.app/index.html']],
+    ['https://cpsbvbng26-dotcom.vercel.app/notes/mission.html)と、その英語の版', false, ['https://cpsbvbng26-dotcom.vercel.app/notes/mission.html']],
+    ['（https://doi.org/10.5281/zenodo.1）', false, ['https://doi.org/10.5281/zenodo.1']],
+    ['SC-1,https://github.com/cpsbvbng26-dotcom/x/blob/main/ERRATA.md,2025-10,2026-09-07,再構成', true, ['https://github.com/cpsbvbng26-dotcom/x/blob/main/ERRATA.md']],
+  ];
+  const 拾い誤り = lc === null || typeof lc.urlsIn !== 'function' || typeof lc.fit !== 'function' ? ['linkcheck.js の urlsIn か fit が読めない'] :
+    拾い.filter(([t, csv, want]) => JSON.stringify(lc.urlsIn(t, csv)) !== JSON.stringify(want)).map(([t]) => '拾い違い: ' + t.slice(0, 40));
+  if (lc !== null && typeof lc.fit === 'function') {
+    const 長い = '<!-- linkcheck:monthly -->\n頭\n| URL | 結果 |\n' + '| https://x.example/ | 404 |\n'.repeat(4000) + '\n<details>\n' + '- z\n'.repeat(20000);
+    const 短い = '<!-- linkcheck:monthly -->\n頭\n\n<details>\n- z\n</details>';
+    const f = lc.fit(長い);
+    if (!(f.length <= 65536)) 拾い誤り.push('長い本文が 65536 字に収まらない（' + f.length + ' 字）');
+    if (f.indexOf('<!-- linkcheck:monthly -->') !== 0) 拾い誤り.push('切った本文の頭に印が無い');
+    if (f.indexOf('上限') < 0) 拾い誤り.push('切ったことを本文に書かない');
+    if (lc.fit(短い) !== 短い) 拾い誤り.push('上限に収まる本文を変える');
+    if (lc.BODY_MAX !== 65536) 拾い誤り.push('上限が 65536 字でない');
+  }
+  const lcSrc = read('cpsbvbng26-dotcom', path.join('verification', 'linkcheck.js')) || '';
+  if (lcSrc.indexOf('upsertIssue(fit(body)') < 0) 拾い誤り.push('issue に渡す本文を fit で切っていない');
+  check('月に一度のリンクの確認が、日本語の文と CSV の区切りで URL を止め、issue の本文を 65536 字に収める（見本 ' + 拾い.length + ' 件）',
+    拾い誤り.length === 0, 拾い誤り.join(', '));
 }
 
 /* ---------- 二度目の見落とし（2026-11-12 の続き） ----------
