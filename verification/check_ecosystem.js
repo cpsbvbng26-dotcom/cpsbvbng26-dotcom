@@ -7782,7 +7782,8 @@ console.log('\n13l. 2026-11-26：削除した HAL の ID のうち、OpenAlex �
     'Where a social media post and this site differ, this site prevails.',
     "Social media posts form no part of this site's terms or commitments.",
     'The looseness concerns only how strictly posts are checked; the law is observed on social media too.'];
-  const 五 = ['cpsbvbng26-dotcom', 'trinity-operator', 'sophaxis', 'nusquama', 'quiet-wizard', 'tenki-kenri-ryu', 'where-the-proof-stands'];
+  /* abc 予想と IUT の確かめの記録（where-the-proof-stands）は、2026-12-04 に利用者が求めて閉じた。 */
+  const 五 = ['cpsbvbng26-dotcom', 'trinity-operator', 'sophaxis', 'nusquama', 'quiet-wizard', 'tenki-kenri-ryu'];
   const 戻す = (t) => t.replace(/&#39;|&#x27;|&apos;|’/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ');
   const 文 = {};
   for (const r of 五) {
@@ -7863,8 +7864,7 @@ console.log('\n13n. 2026-12-01：根本卓哉を名乗るサイトのどの頁�
  * 「このサイトの根本卓哉は、ORCID 0009-0000-1406-0547 の根本卓哉です。同姓同名の別の方とは関係がありません。」
  * （英語の頁は英語の決めた文）を、下の欄に一つだけ置く。日本語と英語の文は、どのサイトでも一字一句同じ。
  * - プロフィールのサイト（cpsbvbng26-dotcom）：その頁の言葉で。独仏伊の頁は訳で、ORCID の番号を持つことだけを見る。
- * - 予想のサイト（trinity-operator の site/）・天機剣理流のサイト（tenki-kenri-ryu の site/）・abc 予想と IUT の記録（where-the-proof-stands の site/、2026-12-02 から）：その頁の言葉で。
- *   abc 予想と IUT の記録の 404 は日英の二つの言葉で一つの頁なので、頁の言葉（日本語）の文が一つあることを見る。
+ * - 予想のサイト（trinity-operator の site/）・天機剣理流のサイト（tenki-kenri-ryu の site/）：その頁の言葉で。abc 予想と IUT の記録（where-the-proof-stands、2026-12-02 から）は、2026-12-04 に閉じたので外した。
  * - Sophaxis（sophaxis の site/）：下の欄はどの頁も英語なので（Sophaxis の検査 87）、英語の文で。
  * Nusquama と quiet-wizard は、運営者の名も ORCID も出さない決め（それぞれの決めごと 4。研究の系列へつながない）なので、
  * 一文を置いていない。名を出した頁が現れたら一文を求める（下の二つ目の検査）。 */
@@ -7890,7 +7890,7 @@ console.log('\n13n. 2026-12-01：根本卓哉を名乗るサイトのどの頁�
     if (want) return t.split(want).length !== 2;
     return !/ORCID 0009-0000-1406-0547/.test(t) || !/class="(?:wrap )?same-name"/.test(欄(h));
   };
-  const サイト = [['cpsbvbng26-dotcom', '', null], ['trinity-operator', 'site', null], ['sophaxis', 'site', 'en'], ['tenki-kenri-ryu', 'site', null], ['where-the-proof-stands', 'site', null]];
+  const サイト = [['cpsbvbng26-dotcom', '', null], ['trinity-operator', 'site', null], ['sophaxis', 'site', 'en'], ['tenki-kenri-ryu', 'site', null]];
   const 無 = [], 欠 = [];
   let 数 = 0;
   for (const [repo, dir, 決め] of サイト) {
