@@ -4,9 +4,9 @@
 
 Type: Project · Status: Running
 
-#### As a great-grandson of Lieutenant Commander Otani Tsune, Imperial Japanese Navy
+#### As a great-grandson of Otani Tsune (Lieutenant Commander, Imperial Japanese Navy)
 
-I am a great-grandson of Otani Tsune (大谷恒). By family and press accounts, he graduated from the Tokyo Higher Nautical College, joined Osaka Shosen, and was killed in the air raid on Truk as chief engineer of the auxiliary cruiser Aikoku Maru.
+I am a great-grandson of Otani Tsune (大谷恒, Lieutenant Commander, Imperial Japanese Navy). By family and press accounts, he graduated from the Tokyo Higher Nautical College, joined Osaka Shosen, and was killed in the air raid on Truk as chief engineer of the auxiliary cruiser Aikoku Maru.
 
 One entry has been confirmed from a primary source. The Naval Gazette of 11 September 1943 lists his investiture with the Order of the Sacred Treasure, Fourth Class, as a navy lieutenant. I transcribed this entry and [published it](https://doi.org/10.5281/zenodo.22055709). His final rank of lieutenant commander and his post as chief engineer of the Aikoku Maru have come down through the family and through press reports. Matching them against the state's records is the next step.
 
