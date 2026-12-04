@@ -93,6 +93,35 @@ function clean(u) {
   }
   return x;
 }
+/* 文から URL を拾う。日本語の文に地続きで置いた URL は、後ろの仮名・漢字・全角の記号を
+ * URL の一部として拾っていた（2026-12-04、初めての定時の実行で 437 件の切れのほとんどがこれだった）。
+ * 仮名・漢字・全角の記号で止める。生の漢字を道に持つ URL は短く切れるが、開く場（OPEN）の頁にそういう URL は無い。
+ * CSV では、区切りのカンマでも止める（self-correction の register.csv で、日付の欄まで拾っていた）。 */
+function urlsIn(text, csv = false) {
+  const rx = csv ? /https?:\/\/[^\s"'`<>|^\\,\u3000-\u30ff\u3400-\u9fff\uff00-\uffef]+/g
+    : /https?:\/\/[^\s"'`<>|^\\\u3000-\u30ff\u3400-\u9fff\uff00-\uffef]+/g;
+  return [...text.matchAll(rx)].map((m) => clean(m[0]));
+}
+
+/* issue の本文は 65536 字まで。超えると GitHub は 422 を返す（2026-12-04、初めての定時の実行がこれで落ちた）。
+ * 超えるときは、折り畳みの一覧（止められたもの・確かめていないもの）を外し、それでも超えれば切れの表の行を後ろから外す。
+ * 外したことと件数は本文に書く。全部は実行の要約（GITHUB_STEP_SUMMARY）に残る。 */
+const BODY_MAX = 65536;
+function fit(body, max = BODY_MAX) {
+  if (body.length <= max) return body;
+  const note = '\n\n本文が GitHub の上限（' + max + ' 字）を超えるので、ここで切りました。全部は、この実行の要約（Actions の Summary）にあります。';
+  const at = body.indexOf('\n<details>');
+  let head = at >= 0 ? body.slice(0, at) : body;
+  if (head.length + note.length <= max) return head + note;
+  const lines = head.split('\n');
+  let len = head.length;
+  let cut = 0;
+  while (lines.length > 1 && len + note.length + 40 > max) {
+    len -= lines.pop().length + 1; cut++;
+  }
+  return lines.join('\n') + '\n\n（表の後ろの ' + cut + ' 行を外しました）' + note;
+}
+
 /* 数える URL か。見本・試験用の接頭辞・API の入口・名前空間の識別子は、読み手が開く頁ではないので数えない。 */
 function link(u) {
   if (/[{}…$<>\\]|%s|\*/.test(u)) return false;
@@ -186,8 +215,7 @@ function collect(root, names) {
         let text;
         try { text = fs.readFileSync(full, 'utf8'); } catch (err) { continue; }
         if (text.length > 5e6) continue;
-        for (const m of text.matchAll(/https?:\/\/[^\s"'`<>|^\\]+/g)) {
-          const u = clean(m[0]);
+        for (const u of urlsIn(text, path.extname(e.name) === '.csv')) {
           if (!link(u)) continue;
           const at = repo + '/' + path.relative(base, full);
           if (!where.has(u)) where.set(u, new Set());
@@ -316,7 +344,7 @@ async function upsertIssue(body, brokenCount) {
   }
 }
 
-module.exports = { usable, closed, allowed, link, collect, probe, OPEN, CLOSED, UA, upsertIssue, MARK };
+module.exports = { usable, closed, allowed, link, collect, probe, OPEN, CLOSED, UA, upsertIssue, MARK, urlsIn, fit, BODY_MAX };
 if (require.main === module) (async () => {
   const names0 = await repoNames();
   const { root, names } = checkout(names0);
@@ -336,7 +364,7 @@ if (require.main === module) (async () => {
   const { body, broken } = report(names, results, skipped);
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, body + '\n');
   console.log(body);
-  if (process.env.LINKCHECK_ISSUE === '1') await upsertIssue(body, broken.length);
+  if (process.env.LINKCHECK_ISSUE === '1') await upsertIssue(fit(body), broken.length);
   /* **切れも止められたものも、CI を落とさない。**知らせる先は issue である。 */
 })().catch((e) => {
   console.error('リンクの確認が走りきらなかった: ' + e.message);
