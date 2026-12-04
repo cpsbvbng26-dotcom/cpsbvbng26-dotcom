@@ -211,15 +211,14 @@ A member of its faculty has introduced IUT to the general public.
 I have not taken IUT lectures.
 I do not intend to.
 
-[The record of how far the abc conjecture and IUT have been checked](https://where-the-proof-stands.vercel.app/index.en.html) is a site I run.
-That site sets out the links between the university and IUT on its disclosure page.
-It does not evaluate whether IUT is correct or what it is worth.
-It does not evaluate the university either.
+From 2026-12-02 I ran a site recording how far the abc conjecture and IUT have been checked.
+On 2026-12-04, at the owner's request, that site and its repository were closed.
+I now post about IUT on social media.
+Those posts, too, do not evaluate whether IUT is correct or what it is worth, and do not evaluate the university.
 
 It is weak now.
-If the record leaned towards accepting IUT, it would look like flattery of the university.
-If it weighted the objections heavily, it would look like a show of distance from the university.
-To lean neither way, that site lists only the stages of checking, together with the primary sources.
+If the posts leaned towards accepting IUT, they would look like flattery of the university.
+If they weighted the objections heavily, they would look like a show of distance from the university.
 
 ### When they overlap
 
