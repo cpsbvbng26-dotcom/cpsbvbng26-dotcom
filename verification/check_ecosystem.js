@@ -8031,7 +8031,7 @@ console.log('\n13p. 2026-12-05：名乗り「平和活動家」は、README（�
   const 壊 = [
     外(Object.assign({}, 出, { 'researcher-profile': (出['researcher-profile'] || []).concat(['cv.json']) })).length > 0,
     外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['index.html']) })).length > 0,
-    !合う(ja.replace('#### 私を一言で表すと', '#### 私を一言で表すと\n\n平和活動家'), 見ja),
+    !合う(ja.replace('#### 三行の要約', '#### 三行の要約\n\n平和活動家'), 見ja),
     !合う(en.replace('and as a peace activist, ', ''), 見en),
     !例外(自.replace(文, '')),
   ];
