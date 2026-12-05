@@ -1262,6 +1262,10 @@ SSRN や PhilArchive の欄と並べて読むときも、そこは分けて数�
 | Manifesto of Imperial Selfhood | 同上 | 大陸哲学 **Continental Philosophy** |
 | Trinity-Infinity Series II | 数学研究網 Mathematics Research Network（**MathRN**） | 数値解析 **Numerical Analysis** |
 | A Naval Gazette Entry for Lieutenant Otani Tsune | 歴史研究網 History Research Network（**HistoryRN**） | 東アジア史 **East Asian History** |
+| Machine-mediated Rediscovery | 未確認 | 科学哲学 Philosophy of Science |
+| Celibacy, Attachment, and the Non-Reproducing Individual | 未確認 | 大陸哲学 Continental Philosophy |
+| Legal Risk Management by Domain for Website Operation in the Age of AI | 未確認 | Legal Design & Innovation、Legal Information, Technology & Law Librarianship、Risk, Regulation, & Policy |
+| The Value of Public Boys' Schools | 未確認 | Sociology of Education、Educational Administration & Leadership、Sexuality & Gender Studies、Gender, Politics & Justice、Educational Impact & Evaluation Research |
 
 大陸哲学（`Continental Philosophy`）は PRN の区分の一つです。並んでいるのは
 認識論（`Epistemology`）、倫理学（`Ethics`）、形而上学（`Metaphysics`）、
@@ -1279,6 +1283,11 @@ SSRN や PhilArchive の欄と並べて読むときも、そこは分けて数�
 海軍公報の史料ノートを東アジア史の区分として出したことは、著者の証言です。
 この表の行は 2026-09-30 に足しました。受け付けられたことは上の表に載っていたが、
 どの区分かが抜けていました（利用者の指摘）。
+
+表の後ろの四行は 2026-12-05 に足しました。
+Machine-mediated Rediscovery と Celibacy の再検討の区分は、著者の証言です。
+Legal Risk と男子校の稿の区分は、利用者が送った SSRN の頁の写真から写しました。頁の「Related Alerts」に並んでいた区分です。
+研究網の名は写真に写っていないので、未確認としています。
 
 **落とされた一篇は、この表に無い**。受け付けられていないので、どの eJournal にも
 載っていません。出したときの区分は `Continental Philosophy` であると著者が述べています
