@@ -7972,16 +7972,70 @@ console.log('\n13o. 2026-12-03：Sophaxis の代表（Founder and Representative
     a.length === 0 && 並び.includes('cpsbvbng26-dotcom'), a.slice(0, 5).join(' / '));
   const 自 = read('cpsbvbng26-dotcom', 'CLAUDE.md');
   const 文 = '役職名「Sophaxis の代表（Founder and Representative）」は、sophaxis の中でだけ使う。';
-  const 例外 = (t) => { const x = t || ''; const i = x.indexOf(文); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->') && x.indexOf('決めごと 6（自称の肩書きを書かない）の例外は二つある。') >= 0; };
+  const 例外 = (t) => { const x = t || ''; const i = x.indexOf(文); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->') && x.indexOf('決めごと 6（自称の肩書きを書かない）の例外は三つある。') >= 0; };
   const 壊 = [
     外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['index.html']) })).length > 0,
     外(Object.assign({}, 出, { 'researcher-profile': (出['researcher-profile'] || []).concat(['cv.json']) })).length > 0,
     外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['verification/check_text.js']) })).length > 0,
     !例外((自 || '').replace(文, '役職名は使う。')),
-    !例外((自 || '').replace('例外は二つある。', '例外は一つだけある。')),
+    !例外((自 || '').replace('例外は三つある。', '例外は一つだけある。')),
     !例外((自 || '').replace('<!-- 共通ここまで -->', '')),
   ];
   check('決めごと 6 の二つ目の例外が CLAUDE.md の共通の区間の後にあり、壊して確かめる：プロフィールの頁・経歴・ほかの検査に書く・例外の文を崩す・例外の数を戻す・共通の区間を外すのどれでも落ちる（' + 壊.length + ' 通り）',
+    例外(自) && 壊.every(Boolean));
+}
+
+console.log('\n13p. 2026-12-05：名乗り「平和活動家」は、README（日英）の大谷恒（海軍少佐）の曾孫の節の中だけにある');
+
+/* 決めごと 6 の三つ目の例外。利用者が求め、Claude が決めた（2026-12-05）。
+ * 語は cpsbvbng26-dotcom の README.md と README.en.md の、「大谷恒（海軍少佐）の曾孫として」の節の中でだけ使う。
+ * 経歴・論文・ほかの頁には書かない。SNS はこの検査の外にある。例外の文は CLAUDE.md に、語はこの検査のコードに出てよい。 */
+{
+  const 語 = ['平和活動家', 'peace activist', 'Peace activist', 'Peace Activist'];
+  const 許す = (r, f) => path.basename(f) === 'CLAUDE.md'
+    || (r === 'cpsbvbng26-dotcom' && (f === 'verification/check_ecosystem.js' || f === 'README.md' || f === 'README.en.md'));
+  const 並び = fs.readdirSync(ROOT).filter((d) => {
+    try {
+      const u = execFileSync('git', ['remote', 'get-url', 'origin'], { cwd: path.join(ROOT, d), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+      const m = /cpsbvbng26-dotcom\/([^/]+?)(?:\.git)?$/.exec(u);
+      return m && m[1] === d;
+    } catch (e) { return false; }
+  });
+  const 出 = {};
+  for (const r of 並び) {
+    let out = '';
+    try { out = execFileSync('git', ['grep', '-I', '-l', '-F', ...語.flatMap((w) => ['-e', w])], { cwd: path.join(ROOT, r), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch (e) { out = ''; }
+    出[r] = out.split('\n').filter(Boolean);
+  }
+  const 外 = (x) => Object.entries(x).flatMap(([r, fs_]) => fs_.filter((f) => !許す(r, f)).map((f) => r + '/' + f));
+  const a = 外(出);
+  check('平和活動家の名乗りが、README（日英）・CLAUDE.md・この検査のコードの外に無い（' + 並び.length + ' のリポジトリ）',
+    a.length === 0 && 並び.includes('cpsbvbng26-dotcom'), a.slice(0, 5).join(' / '));
+  /* README の中でも、曾孫の節の外に出たら落とす。節は見出しから次の見出しまで。 */
+  const 節の外 = (t, 見出し) => {
+    const x = t || '';
+    const i = x.indexOf(見出し);
+    const 内 = i < 0 ? '' : x.slice(i, (() => { const j = x.indexOf('\n#', i + 見出し.length); return j < 0 ? x.length : j; })());
+    const 外側 = i < 0 ? x : x.replace(内, '');
+    return { 内: 語.some((w) => 内.indexOf(w) >= 0), 外: 語.some((w) => 外側.indexOf(w) >= 0) };
+  };
+  const ja = read('cpsbvbng26-dotcom', 'README.md') || '';
+  const en = read('cpsbvbng26-dotcom', 'README.en.md') || '';
+  const 見ja = '#### 大谷恒（海軍少佐）の曾孫として';
+  const 見en = '#### As a great-grandson of Otani Tsune (Lieutenant Commander, Imperial Japanese Navy)';
+  const 合う = (t, 見) => { const r = 節の外(t, 見); return r.内 && !r.外; };
+  check('README（日英）で、平和活動家の名乗りが曾孫の節の中にだけある', 合う(ja, 見ja) && 合う(en, 見en));
+  const 自 = read('cpsbvbng26-dotcom', 'CLAUDE.md') || '';
+  const 文 = '三つ目。名乗り「平和活動家」（英語は peace activist）は、README.md と README.en.md の「大谷恒（海軍少佐）の曾孫として」の節の中でだけ使う。';
+  const 例外 = (t) => { const i = t.indexOf(文); return i >= 0 && i > t.indexOf('<!-- 共通ここまで -->') && t.indexOf('<!-- 共通ここまで -->') >= 0; };
+  const 壊 = [
+    外(Object.assign({}, 出, { 'researcher-profile': (出['researcher-profile'] || []).concat(['cv.json']) })).length > 0,
+    外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['index.html']) })).length > 0,
+    !合う(ja.replace('#### 私を一言で表すと', '#### 私を一言で表すと\n\n平和活動家'), 見ja),
+    !合う(en.replace('and as a peace activist, ', ''), 見en),
+    !例外(自.replace(文, '')),
+  ];
+  check('壊して確かめる：経歴・プロフィールの頁に書く・README の節の外に書く・節から消す・例外の文を外すのどれでも落ちる（' + 壊.length + ' 通り）',
     例外(自) && 壊.every(Boolean));
 }
 
