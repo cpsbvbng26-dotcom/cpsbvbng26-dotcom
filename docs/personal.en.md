@@ -3,6 +3,7 @@
 On 2026-11-08 the background and daily life that opened the README were moved to this page, so that the README begins with the research and what is published. The text is as it was before the move.
 On 2026-11-21, aiki taiso was added to the daily routine.
 On 2026-11-23, the tokushin course of Utsunomiya Junior College Attached High School (宇短附特進) was added to the schools that admitted me.
+On 2026-12-05, the "In one phrase" line and the sentence on the Wantedly scouting offers were moved here from the top of the README.
 
 Japanese: [来歴と暮らし](personal.md)
 
@@ -22,6 +23,14 @@ Aiki taiso (合氣体操), the exercises of aikido, is also part of each day.
 Since coming of age I have lived on my own, going home only at New Year. I hold net financial assets, and have paid all my tuition and hobby expenses since adulthood myself.
 
 Motto: “Brand precedes form.”
+
+## In one phrase
+
+Admitted to Tochigi High School (single for life)
+
+## Job offers
+
+Declined all three scouting offers received from startups on Wantedly.
 
 ## Provisional IQ
 

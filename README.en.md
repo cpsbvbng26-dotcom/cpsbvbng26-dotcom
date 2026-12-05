@@ -22,12 +22,6 @@ Descendants and families of those who died in the war, people who study its reco
 The form and the date are decided together.
 Requests are taken through a [GitHub issue](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/issues/new/choose). Issues are public.
 
-#### In one phrase
-
-Admitted to Tochigi High School (single for life)
-
-Declined all three scouting offers received from startups on Wantedly.
-
 #### In three lines
 
 1. The profile site of Takuya Nemoto, an undergraduate who studies philosophy and game theory independently, with the help of language models.
