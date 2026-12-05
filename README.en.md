@@ -16,7 +16,7 @@ As his great-grandson, I will:
 - publish what I confirm as a continuation of the source note, and record any errors in its errata;
 - keep three days of remembrance: 17 February (the air raid on Truk), the spring memorial for seafarers lost in war at Kannonzaki, and 15 August.
 
-As his great-grandson, I am looking for people to talk with, in dialogue or in a recorded conversation.
+As his great-grandson, and as a peace activist, I am looking for people to talk with, in dialogue or in a recorded conversation.
 The subject is how to pass on the memory of the war, and how to keep the peace.
 Descendants and families of those who died in the war, people who study its records and history, and people who work for peace are welcome.
 The form and the date are decided together.
