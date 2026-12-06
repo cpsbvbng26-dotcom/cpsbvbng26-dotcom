@@ -3851,14 +3851,15 @@
     ]
   },
   "出す先の決め": {
-    "_": "決めごと 14（ダイヤモンド・オープンアクセス縛り）を、自己紹介にも出す。",
+    "_": "決めごと 14（ダイヤモンド・オープンアクセスか、掲載料・投稿料を払わない形の Q1 の誌）を、自己紹介にも出す。2026-12-06 に Q1 の誌を足した。",
     "_なぜ": "**方針は、行使して初めて意味を持つ。**そして行使した事実を書くなら、**相手を評価していないことも同じ場所に書く。**片方だけだと、勧誘してきた側への判定に読める。五言語あるので、一つだけ直して残りが古いまま、が起きる。",
     "決めごと": 14,
     "出す場所": [
       {
         "file": "index.html",
         "必ず書いてあること": [
-          "ダイヤモンド・オープンアクセスの場にしか出しません",
+          "ダイヤモンド・オープンアクセスの場か、分野の区分で Q1 の誌にしか出しません",
+          "Q1 の誌に出すのは、掲載料・投稿料を払わない形に限ります",
           "無償を謳う勧誘にも応じません",
           "返信していません",
           "相手を評価したのではありません"
@@ -3867,7 +3868,8 @@
       {
         "file": "index.en.html",
         "必ず書いてあること": [
-          "goes only to diamond open-access venues",
+          "goes only to diamond open-access venues or to journals ranked Q1 in their field category",
+          "A Q1 journal is used only in a form that pays no publication or submission fee",
           "Solicitations that advertise being free are declined as well",
           "no reply was sent",
           "That was not a judgment about them"
@@ -3876,7 +3878,8 @@
       {
         "file": "index.de.html",
         "必ず書いてあること": [
-          "geht ausschließlich an Diamond-Open-Access-Orte",
+          "geht ausschließlich an Diamond-Open-Access-Orte oder an Zeitschriften im ersten Quartil (Q1) ihres Fachgebiets",
+          "in der keine Publikations- und keine Einreichungsgebühr gezahlt wird",
           "Auch Angebote, die mit Kostenfreiheit werben, werden abgelehnt",
           "es wurde nicht geantwortet",
           "Das war kein Urteil über den Verlag"
@@ -3885,7 +3888,8 @@
       {
         "file": "index.fr.html",
         "必ず書いてあること": [
-          "ne va qu’à des lieux en accès ouvert diamant",
+          "ne va qu’à des lieux en accès ouvert diamant ou à des revues classées Q1 dans leur catégorie",
+          "Une revue Q1 n’est retenue que sous une forme sans frais de publication ni de soumission",
           "Les sollicitations qui se disent gratuites sont également déclinées",
           "aucune réponse n’a été envoyée",
           "Ce n’était pas un jugement sur lui"
@@ -3894,7 +3898,8 @@
       {
         "file": "index.it.html",
         "必ず書いてあること": [
-          "va soltanto in sedi ad accesso aperto diamante",
+          "va soltanto in sedi ad accesso aperto diamante o in riviste classificate Q1 nella loro categoria",
+          "Una rivista Q1 si sceglie solo in una forma senza spese di pubblicazione né di sottomissione",
           "Anche le sollecitazioni che si dichiarano gratuite vengono rifiutate",
           "non è stata inviata alcuna risposta",
           "Non era un giudizio su di lui"
