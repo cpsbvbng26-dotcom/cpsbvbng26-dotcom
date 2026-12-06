@@ -65,7 +65,7 @@ edX の修了証を、技術の目安として先に書きます。線形代数�
 
 ここにあるものの根幹は、独学と、言語モデルを使って進めたことです。指導教員も共同研究者もいません。肩書きは名乗っていません。一学部生です。ただし、大学の単位は独学ではありません。授業を受け、課題を出し、評価を受けて得たものです。下の表に並んでいるものがそれで、独学と言語モデルの話は、その外にあります —— 哲学の三篇と、Trinity-Infinity の三篇と、ここに置いた道具と記録のことです。
 
-この場所そのものは、Anthropic の Claude を使って作っています。頁の生成、検査の道具、記録 —— git の履歴に Co-Authored-By: Claude Opus 5 が並んでいます。ただし、哲学三篇の英訳に何を使ったかは特定できません —— 記録が残っておらず、著者の記憶でも定まりません（三篇の正誤表 E5）。Trinity-Infinity の側は特定できます —— 2025 年の初稿は言語モデル（ChatGPT / OpenAI）が生成し、2026 年の改訂は Claude Code（Anthropic）で書いています。哲学三篇の改訂と起草に Claude（Anthropic）を使ったことは、三篇それぞれの開示文にあります。道具の名前を一つに絞れないのは、哲学三篇の英訳だけです。
+この場所そのものは、Anthropic の Claude を使って作っています。頁の生成、検査の道具、記録 —— git の履歴に Co-Authored-By: Claude Opus 5 が並んでいます。ただし、哲学三篇の英訳に何を使ったかは特定できません —— 記録が残っておらず、著者の記憶でも定まりません（三篇の正誤表 E5）。Trinity-Infinity の側は特定できます —— 2025 年の初稿は言語モデル（ChatGPT / OpenAI）が生成し、2026 年の改訂は Claude Code（Anthropic）で書いています。哲学三篇の改訂と起草に Claude（Anthropic）を使ったことは、三篇それぞれの開示文にあります。道具の名前を一つに絞れないのは、哲学三篇の英訳だけです。哲学三篇は、エッセイを大規模言語モデルで論文の体裁に整えたものです。厳密な学術的哲学ではありません。科学哲学の事例研究、数学の予想と証明、史料ノート、法学と社会科学の稿は、学術の作法で書いています。
 
 場の明文は、取り寄せた頁にある分を、場の言葉のまま置きます。SSRN —— 論文が学術的な内容の基準を満たすかどうかを、SSRN が決めます（SSRN must determine if a paper meets the criteria of scholarly content）。SSRN は、プレプリントを査読しません（SSRN does not peer review preprints）。非学術的なものは、投稿の要件を満たしません（Non-scholarly content does not meet our submission requirements）。題・執筆日・要旨・全著者の情報が要ります。PhilArchive —— 学術哲学のすべての領域で、論文・書籍・学位論文を受け付けます（works of all types (articles, books, dissertations) in all areas of academic philosophy）。哲学でないものも、学際的で、哲学者に明らかな関心がある場合には受け付けます（cross-disciplinary and of clear interest to philosophers）。投稿するすべての本と論文に、専門職の水準を求めています（All books and papers submitted should be of professional quality）。脅迫・嫌がらせ、無断の個人情報、なりすましは禁じられています。載る前に誰が何を確かめるかは、PhilArchive の取り寄せた頁のどれにも書かれていません。
 
