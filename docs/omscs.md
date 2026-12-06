@@ -1,0 +1,30 @@
+# OMSCS への出願の準備
+
+README の目標の表に、Georgia Tech の OMSCS（Online Master of Science in Computer Science）で修士号を取ることがあります。
+この頁は、その出願の準備の記録です。
+
+## 出願の条件
+
+2026-12-05 に、OMSCS と Georgia Tech の公式の頁で確かめました。
+
+- 入学までに、4 年制の学士号かそれと同等の学位が授与されている必要があります。職歴で代えることはできません（[Admission Criteria](https://www.omscs.gatech.edu/admission-criteria)）。
+- 推薦者は 3 人です。出願の仕組みが推薦者にメールを送り、推薦者本人が関係と評価と推薦状を入力して出します（[Prospective Student FAQs](https://omscs.gatech.edu/prospective-student-faqs)、[Application Instructions](https://grad.gatech.edu/admissions/application-instructions)）。
+- 推薦者には、CS の力を直接知っている教授や上司を求めています。学業の推薦者を少なくとも 1 人、できれば 2 人と書いています。友人・同僚・家族などには頼まないよう求めています（[Additional Application Guidelines](https://omscs.gatech.edu/additional-app-guidelines)）。
+- 英語は、TOEFL iBT（2026 年 1 月以降の尺度）で 5 以上か、IELTS Academic で 7.5 以上です（[Graduate Education](https://gradapp.gatech.edu/portal/program-info?cmd=view-program&program=c159cc55-b4ad-730f-9d45-7abfef0d8feb)）。
+
+学士号はまだありません。ZEN大学の在学中です。
+出願できるのは、学士号の授与の見込みが立つ最終学年からです。
+
+## 推薦者
+
+3 人のうち、暫定で 1 人が決まりました。2026-12-05 のことです。
+
+- 属性：研究歴のある方です。専攻は CS ではありません。
+- 形：CS の力を専門家として評価する形にはしません。第三者として、実際に見て知っていることを書いてもらう形です。
+- 推薦者本人が出願の仕組みで入力することは、伝えて承知してもらっています。
+- 条件付きです。出願の時期に、引き受けられるかを改めて判断してもらいます。
+
+名前は書きません（決めごと 9）。やり取りの文も記録しません（決めごと 17）。
+
+残りの 2 人は決まっていません。
+CS の力を評価する 1 人は、ZEN大学で CS か数学の科目を受け持った教員を考えています。
