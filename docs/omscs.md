@@ -18,6 +18,7 @@ README の目標の表に、Georgia Tech の OMSCS（Online Master of Science in
 ## 準備の講座
 
 Georgia Tech が edX で出している講座（GTx）は受けないことにしました。2026-12-06 に利用者が決めました。
+費用が掛かるためです。
 
 ## 推薦者
 
