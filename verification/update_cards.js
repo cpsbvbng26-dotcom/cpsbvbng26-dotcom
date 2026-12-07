@@ -54,6 +54,29 @@ p { margin: 18px 0 0; font-size: 28px; line-height: 1.6; color: #55555c;
 </body></html>`;
 }
 
+/* 2026-12-07。ブラウザの書く PNG は、画素の列を軽く圧縮している。画素は変えずに、IDAT を zlib の最も強い段で圧縮し直す。
+ * 紋章のロゴを入れると、そのままでは check_site.js の重さの上限（100,000 バイト）を超えるカードがあった。 */
+function 締める(png) {
+  const zlib = require('zlib');
+  const sig = png.subarray(0, 8), chunks = [];
+  let off = 8; const idat = [];
+  while (off < png.length) {
+    const len = png.readUInt32BE(off), type = png.toString('ascii', off + 4, off + 8);
+    const data = png.subarray(off + 8, off + 8 + len);
+    if (type === 'IDAT') idat.push(data); else chunks.push([type, data]);
+    off += 12 + len;
+  }
+  const raw = zlib.inflateSync(Buffer.concat(idat));
+  const packed = zlib.deflateSync(raw, { level: 9, memLevel: 9 });
+  const crcTable = Array.from({ length: 256 }, (_, n) => { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; return c >>> 0; });
+  const crc = (b) => { let c = 0xffffffff; for (const x of b) c = crcTable[(c ^ x) & 0xff] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+  const chunk = (type, data) => { const h = Buffer.alloc(8); h.writeUInt32BE(data.length, 0); h.write(type, 4, 'ascii');
+    const t = Buffer.alloc(4); t.writeUInt32BE(crc(Buffer.concat([h.subarray(4), data])), 0); return Buffer.concat([h, data, t]); };
+  const out = [sig];
+  for (const [type, data] of chunks) { if (type === 'IEND') out.push(chunk('IDAT', packed)); out.push(chunk(type, data)); }
+  return Buffer.concat(out);
+}
+
 async function main() {
   let pw;
   try { pw = require('playwright'); } catch (e) {
@@ -62,7 +85,12 @@ async function main() {
   }
   const logoFile = path.join(SITE, 'favicon.svg');
   if (!fs.existsSync(logoFile)) throw new Error('ロゴがありません: ' + logoFile);
-  const logo = fs.readFileSync(logoFile, 'utf8').replace(/<title>[\s\S]*?<\/title>/, '');
+  /* 2026-12-07。ロゴは竜と剣の紋章で、地と金と鋼に濃淡（linearGradient）がある。カードでは濃淡を外し、
+   * 各色の濃淡の中ほどの一色で塗る。濃淡のままだと、画像が check_site.js の重さの上限（100,000 バイト）を超える。 */
+  const 平ら = { f: '#6a0d1b', g: '#dcb65f', b: '#d9dfe8' };
+  const logo = fs.readFileSync(logoFile, 'utf8').replace(/<title>[\s\S]*?<\/title>/, '')
+    .replace(/<defs>[\s\S]*?<\/defs>/, '')
+    .replace(/url\(#[a-z]+-([fgb])\)/g, (m, k) => 平ら[k]);
   const jobs = [];
   pages(SITE).forEach((rel) => {
     const html = fs.readFileSync(path.join(SITE, rel), 'utf8');
@@ -85,7 +113,7 @@ async function main() {
   const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
   for (const j of jobs) {
     await page.setContent(j.html);
-    await page.screenshot({ path: path.join(OUT, j.name + '.png'), type: 'png' });
+    fs.writeFileSync(path.join(OUT, j.name + '.png'), 締める(await page.screenshot({ type: 'png' })));
   }
   await browser.close();
   /* 指す頁の無くなった画像は消す。残すと、どこからも使われない画像が溜まる。 */
