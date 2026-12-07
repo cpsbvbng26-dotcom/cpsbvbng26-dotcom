@@ -32,7 +32,7 @@ Receiving criticism and corrections is what this place is chiefly for ([the top 
 1. At present, reading the pages costs nothing. At present, the pages carry no sales, no advertising and no request for donations.
 2. The texts, papers and code can be reused under the licence of each repository (Disclaimer, “Reuse”).
 3. Texts by others that these repositories quote, or keep to verify their quotations, remain their owners’.
-4. Anything taken this far by self-study goes only to diamond open-access venues, which charge neither the reader nor the writer ([README](../README.en.md)).
+4. Anything taken this far by self-study goes only to diamond open-access venues, which charge neither the reader nor the writer, or to journals ranked Q1 in their field category, used only in a form that pays no publication or submission fee ([README](../README.en.md)).
 5. That nothing is charged does not mean that accuracy or completeness is guaranteed. What is not guaranteed is set out in the Disclaimer, “How the works are offered”.
 
 ## Article 4 (Preprints, not peer-reviewed)
