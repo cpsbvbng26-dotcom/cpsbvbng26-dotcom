@@ -1613,7 +1613,9 @@ console.log('\n7.8 出す先の決め');
   const cl = read('cpsbvbng26-dotcom', 'CLAUDE.md') || '';
   check('決めごと 14 が、共通の決めごとに実在する',
     cl.indexOf('ダイヤモンド・オープンアクセスの場か、分野の区分で Q1 の誌にしか出さない') >= 0
-    && cl.indexOf('Q1 の誌に出すのは、掲載料・投稿料を払わない形に限る。') >= 0
+    && cl.indexOf('Q1 は、Scimago（SJR）の、その分野の区分で、出した年の最新の版で Q1 であることとする。') >= 0
+    && cl.indexOf('誌に出すために払うお金は、名目を問わず払わない。') >= 0
+    && cl.indexOf('哲学三篇と Trinity-Infinity の三篇は、どの誌にも出さない。趣味の枠とする。') >= 0
     && cl.indexOf('無償を謳う勧誘にも応じない') >= 0,
     '決めごと ' + D['決めごと']);
   for (const 場 of D['出す場所']) {
@@ -1956,22 +1958,22 @@ console.log('\n7.11 JOSS —— 十の状態');
 
   /* **出す先と、出さない先は、同じ文書に置く。**片方だけだと、決めが半分に見える。
    * **そして「出さない」を「取り下げた」と読ませない。**登録簿の撤回とは別の話である。 */
-  check('出す先が二つとも、同じ文書に並べてある',
-    md.indexOf('## 論文の側も出す —— 開示できない部分を、できないまま書いて出す') >= 0
+  check('出す先と出さない先が、同じ文書に並べてある',
+    md.indexOf('## 論文の側は誌に出さない —— 2026-12-07 に決めを変えた') >= 0
     && md.indexOf('| **道具（リポジトリ）** | **JOSS** |') >= 0
-    && md.indexOf('| **論文（プレプリント）** | **ダイヤモンド・オープンアクセスの査読誌** |') >= 0);
+    && md.indexOf('| **論文（プレプリント）** | **誌には出さない（趣味の枠）** |') >= 0);
   /* **決めを変えたなら、前の決めと変えた理由を同じ節に残す。**
-   * 書き換えただけだと、最初からそう決めていたように読める。 */
-  check('費用が理由ではないと書いてある',
-    md.indexOf('**費用の問題ではありません**。決めごと 14 は、その六篇について障害になっていません。') >= 0
+   * 書き換えただけだと、最初からそう決めていたように読める。
+   * 2026-12-07 に二度目の変更をした。**一度目の理由も、消さずに残す。** */
+  check('前の二つの決めが、同じ節に残してある',
+    md.indexOf('**2026-12-07 に決めを変えました**。') >= 0
+    && md.indexOf('**2026-09-15 に決めを変えました**。') >= 0
+    && md.indexOf('前は「開示が書けないから出さない」でした。') >= 0
     && md.indexOf('不完全なのは開示ではなく、開示できる材料のほうです。') >= 0);
-  check('前の決めと、変えた理由が同じ節にある',
-    md.indexOf('**2026-09-15 に決めを変えました**。') >= 0
-    && md.indexOf('前は「開示が書けないから出さない」でした。') >= 0);
   /* **撤回ではない。**棚から動かさないだけである。ここを落とすと、取り下げに読める。 */
   check('取り下げではないと書いてある',
     md.indexOf('**プレプリントは動かしません**。') >= 0
-    && md.indexOf('**取り下げるのではありません**。査読誌に出すこととは別です。') >= 0);
+    && md.indexOf('**取り下げるのではありません**。誌に出さないだけです。') >= 0);
   /* **申告と開示は別である。**丸を付けない欄があることを、同じ節に書く。 */
   check('丸を付けない欄があると書いてある',
     md.indexOf('「文章は実質的に著者自身のものである」という申告には、丸を付けません。') >= 0);
@@ -1981,7 +1983,7 @@ console.log('\n7.11 JOSS —— 十の状態');
     const 哲 = 数('autonomy-and-self-cultivation');
     const ti = 数('trinity-infinity');
     check('「六篇」が、哲学三篇と Trinity-Infinity 三篇の和と合う',
-      哲 + ti === 6 && md.indexOf('**出すのは六篇です**。') >= 0,
+      哲 + ti === 6 && md.indexOf('**出さないのは六篇です**。') >= 0,
       '哲学 ' + 哲 + ' / Trinity-Infinity ' + ti);
   }
 
@@ -4029,11 +4031,11 @@ console.log('\n12q. 十度目の見落とし：引用情報の振る舞い・Phi
     ['一つの頁の connect-src を開く', 替('cpsbvbng26-dotcom', pages[0] || 'index.html', "connect-src 'none'", "connect-src 'self'")],
     ['日本語の設定を現在形に戻す', 替('researcher-profile', 'site.json', 'PhilArchive には三篇とも載りました。', 'PhilArchive には三篇とも載っています。')],
     ['英語の頁から確かめていない一文を外す', 替('cpsbvbng26-dotcom', 'index.en.html', ' Whether it is still on PhilArchive has not been checked from here.', '')],
-    ['ドイツ語の頁を「置いたまま」に戻す', 替('cpsbvbng26-dotcom', 'index.de.html', ': Für eine Einreichung bei einer Zeitschrift wird keiner von Zenodo, SSRN oder PhilArchive genommen.', ', auf Zenodo, PhilArchive und SSRN.')],
+    ['ドイツ語の頁を「置いたまま」に戻す', 替('cpsbvbng26-dotcom', 'index.de.html', ': Keiner wird von Zenodo, SSRN oder PhilArchive genommen.', ', auf Zenodo, PhilArchive und SSRN.')],
     ['フランス語の設定から削除の依頼を外す', 替('researcher-profile', 'site.fr.json', ' La suppression du troisième a été demandée le 2026-09-26.', '')],
     ['イタリア語の頁の所在の欄から削除の依頼を外す', 替('cpsbvbng26-dotcom', 'index.it.html', ' (cancellazione richiesta il 2026-09-26)', '')],
     ['README を現在形に戻す', 替('cpsbvbng26-dotcom', 'README.md', 'PhilArchive には三篇とも載りました。', 'PhilArchive には三篇とも載っています。')],
-    ['joss.md を「置いたまま」に戻す', 替('cpsbvbng26-dotcom', 'docs/joss.md', '査読誌に出すために、Zenodo・SSRN・PhilArchive から下ろすことはしません。', 'Zenodo と PhilArchive と SSRN に置いたままにします。')],
+    ['joss.md を「置いたまま」に戻す', 替('cpsbvbng26-dotcom', 'docs/joss.md', 'Zenodo・SSRN・PhilArchive から下ろすことはしません。', 'Zenodo と PhilArchive と SSRN に置いたままにします。')],
     ['OSF の部品の文を osf.md に書く', 替('cpsbvbng26-dotcom', 'docs/osf.md', /$/, '\nEach repository is a component and links to its GitHub repository.\n')],
     ['OSF の部品の和文をほかのリポジトリに書く', 替('trinity-operator', 'README.md', /$/, '\n各リポジトリは部品として置き、GitHub につないでいます。\n')],
     ['記録から DataCite の SHA-256 を外す', 替('cpsbvbng26-dotcom', 'docs/legal-audit-2026-11-12.md', 'df234f07e9e8090fc56d9ac4c6c1ed96af2376da36dee5611e7ed20a6d010662', '0'.repeat(64))],

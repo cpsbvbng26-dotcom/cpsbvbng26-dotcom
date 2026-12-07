@@ -31,7 +31,24 @@ Georgia Tech が edX で出している講座（GTx）は受けないことに�
 TOEFL iBT で受けます。スコアの有効期限は、受験日から 2 年です。
 受験チケットの付いた Santa TOEFL（Socra AI）の有料プランを、出願の締め切りの 2 年前を過ぎてから買います。2026-12-06 に利用者が決めました。
 そうすれば、本番のスコアが出願のときに有効なまま残ります。
-出願の締め切りの日付は、まだ確かめていません。
+締め切りの日付は、2026-12-07 に、下の「出願の締め切り」の節に書きました。
+いちばん早い出願なら、締め切りは 2029-08-15 です。その 2 年前は 2027-08-15 です。
+
+## 出願の締め切り
+
+2026-12-07 に、OMSCS と Georgia Tech の公式の頁で確かめました。
+
+- 秋の入学は 3 月 1 日、春の入学は 8 月 15 日が締め切りです。夏の入学はありません（[Deadlines, Decisions, Requirements, and Guidelines](https://omscs.gatech.edu/deadlines-decisions-requirements-and-guidelines)）。
+- 締め切りの時刻は、米国東部時間の 23 時 59 分です。Georgia Tech の出願の頁には、Spring 2028 の 2027-08-15 までの日付が並んでいます（[Graduate Education](https://gradapp.gatech.edu/portal/program-info?cmd=view-program&program=c159cc55-b4ad-730f-9d45-7abfef0d8feb)）。
+- 二つの締め切りの日は変わらないと書いてあります（[Priority Decisions](https://omscs.gatech.edu/priority-decisions)）。
+- 締め切りより後に修めた学業は、審査に使われません。締め切りの時点で履修中の科目も、使われません。
+- TOEFL と IELTS のスコアは、出願を終える時点で要ります。後から出すことはできません（[Prospective Student FAQs](https://omscs.gatech.edu/prospective-student-faqs)）。
+- 合否は、締め切りのおよそ 10 週から 12 週の後に出ます。
+
+ZEN大学を最短で卒業するのは、2029 年の秋です。
+学士号は入学までに授与されている必要があるので、いちばん早いのは Spring 2030 の入学です。
+その締め切りは 2029-08-15 です。Spring 2030 の日付そのものは、まだ公式の頁に載っていません。
+2029-08-15 は、「二つの締め切りの日は変わらない」という記述から割り出した日付です。
 
 ## 推薦者
 
