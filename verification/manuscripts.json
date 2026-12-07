@@ -1,0 +1,22 @@
+{
+  "_": "目録（researcher-profile の catalog.json）の稿（kind が text のもの）ごとの原稿の所在。2026-12-07 に、公開した三篇の原稿がどのリポジトリにも無いと分かった（self-correction の SC-047）。check_ecosystem.js の 7.9 が、目録の稿と一つずつ突き合わせ、所在のファイルがあることを見る。無いものは「無い」に理由を書き、名指しで残す。",
+  "所在": {
+    "trinity-infinity-series-i": { "repo": "trinity-infinity", "path": "pdf/trinity-infinity-series-i-revised.pdf" },
+    "trinity-infinity-series-ii": { "repo": "trinity-infinity", "path": "pdf/trinity-infinity-series-ii-revised.pdf" },
+    "trinity-infinity-series-iii": { "repo": "trinity-infinity", "path": "pdf/trinity-infinity-series-iii.pdf" },
+    "repeated-games-cyclic-operator": { "無い": "Figshare に凍結した版（10.6084/m9.figshare.34419198）の原稿は、どのリポジトリにもありません。trinity-operator にあるのは、保守しているノートの頁と台本です。SC-047" },
+    "golden-window-preregistration": { "repo": "trinity-operator", "path": "games/PREREGISTRATION.md" },
+    "golden-window-resolution": { "repo": "golden-window-resolution", "path": "paper/golden-window-resolution.pdf" },
+    "celibate-individual": { "repo": "autonomy-and-self-cultivation", "path": "pdf/nobility-and-exemplarity-of-the-celibate-individual-v2.pdf" },
+    "celibate-individual-follow-up": { "無い": "2026-11-18 に作業の環境で作った原稿と PDF を、どのリポジトリにもコミットしませんでした。SSRN に出した PDF の SHA-256 は fdf8c1dee9b67b000810cf1c5d9c4f75ec4f6d0b0e9c74dede16c31d868d6eb1 です（self-correction の CA-001）。SC-047" },
+    "imperial-selfhood": { "repo": "autonomy-and-self-cultivation", "path": "pdf/manifesto-of-imperial-selfhood-revised.pdf" },
+    "fragmentarian-spiritual-individualism": { "repo": "autonomy-and-self-cultivation", "path": "pdf/fragmentarian-spiritual-individualism.pdf" },
+    "solitary-school": { "repo": "solitary-school", "path": "preprint/solitary-school-en.pdf" },
+    "wizard-at-thirty": { "無い": "リポジトリを持たない稿で、Zenodo に置いた版（10.5281/zenodo.23114131）の原稿は、どのリポジトリにもありません。SC-047" },
+    "justice-and-algorithms": { "repo": "justice-and-algorithms", "path": "README.md" },
+    "public-boys-schools": { "repo": "boys-school-philosophy", "path": "paper/boys-school-philosophy.pdf" },
+    "naval-gazette-otani-tsune": { "repo": "naval-gazette-notes", "path": "pdf/naval-gazette-entry-otani-tsune.pdf" },
+    "machine-mediated-rediscovery": { "repo": "sophaxis", "path": "data/pdf/2026.0002v1.pdf" },
+    "legal-risk-by-domain": { "repo": "site-legal-risk", "path": "paper/site-legal-risk.pdf" }
+  }
+}

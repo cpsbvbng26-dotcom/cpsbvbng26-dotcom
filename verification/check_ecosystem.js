@@ -1633,6 +1633,59 @@ console.log('\n7.8 出す先の決め');
     出た.length ? ('出ている: ' + 出た.join(', ')) : D['社名を出さない'].length + ' 箇所');
 }
 
+/* **作った原稿は、公開先に出す前にリポジトリに置く。**2026-12-07 に、公開した三篇の原稿がどのリポジトリにも
+ * 無いと分かった（self-correction の SC-047）。一篇は作業の環境で作り、コミットしないまま環境と一緒に消えた。
+ * 目録の稿（kind が text）ごとに所在の表を持ち、所在のファイルがあることを見る。無いものは理由と SC-047 を書いて名指しで残す。
+ * 表に無い稿・表にだけある稿・ファイルの無い所在・記録の数のずれは、どれも落ちる。 */
+
+console.log('\n7.9 原稿の所在');
+
+{
+  const 原稿の問題 = (cat, tbl, md, exists) => {
+    const bad = [];
+    const 稿 = [];
+    const walk = (o) => { if (Array.isArray(o)) o.forEach(walk); else if (o && typeof o === 'object') { if (o.id && o.kind === 'text') 稿.push(o.id); Object.values(o).forEach(walk); } };
+    walk(cat);
+    const 所在 = (tbl && tbl['所在']) || {};
+    稿.filter((id) => !(id in 所在)).forEach((id) => bad.push('表に無い稿 ' + id));
+    Object.keys(所在).filter((id) => 稿.indexOf(id) < 0).forEach((id) => bad.push('目録に無い行 ' + id));
+    const 無い = [], ある = [];
+    for (const [id, v] of Object.entries(所在)) {
+      if (v['無い'] !== undefined) {
+        無い.push(id);
+        if (!/SC-047/.test(v['無い'])) bad.push(id + ' の理由に SC-047 が無い');
+      } else if (!v.repo || !v.path || !exists(v.repo, v.path)) bad.push(id + ' の所在のファイルが無い（' + v.repo + '/' + v.path + '）');
+      else ある.push(id);
+    }
+    const 数 = (re) => Number((re.exec(md || '') || [])[1]);
+    if (数(/目録の稿は (\d+) 篇です。/) !== 稿.length) bad.push('記録の稿の数');
+    if (数(/原稿がリポジトリにあるのは (\d+) 篇です。/) !== ある.length) bad.push('記録のある数');
+    if (数(/原稿がどのリポジトリにも無いのは (\d+) 篇です。/) !== 無い.length) bad.push('記録の無い数');
+    return { bad, 稿: 稿.length, ある: ある.length, 無い };
+  };
+  let cat = null, tbl = null;
+  try { cat = JSON.parse(read('researcher-profile', 'catalog.json') || 'null'); } catch (e) { cat = null; }
+  try { tbl = JSON.parse(read('cpsbvbng26-dotcom', path.join('verification', 'manuscripts.json')) || 'null'); } catch (e) { tbl = null; }
+  const md = read('cpsbvbng26-dotcom', path.join('docs', 'manuscripts.md')) || '';
+  const exists = (repo, rel) => fs.existsSync(path.join(ROOT, repo, rel));
+  const now = cat && tbl ? 原稿の問題(cat, tbl, md, exists) : { bad: ['目録か所在の表を読めない'], 稿: 0, ある: 0, 無い: [] };
+  check('目録の稿 ' + now.稿 + ' 篇の原稿の所在が表にあり、所在のファイルがある（' + now.ある + ' 篇）。無いのは ' + now.無い.length + ' 篇で、どれも SC-047 を名指す',
+    now.bad.length === 0, now.bad.length ? now.bad.join(' / ') : now.無い.join(', '));
+  if (cat && tbl) {
+    const 写す = () => JSON.parse(JSON.stringify(tbl));
+    const 壊す = [
+      ['所在の一つを無いファイルに向ける', (() => { const t = 写す(); t['所在']['celibate-individual'].path = 'pdf/x.pdf'; return [cat, t, md, exists]; })()],
+      ['表から一行を外す', (() => { const t = 写す(); delete t['所在']['solitary-school']; return [cat, t, md, exists]; })()],
+      ['無い理由から SC-047 を外す', (() => { const t = 写す(); t['所在']['wizard-at-thirty']['無い'] = 'リポジトリを持たない'; return [cat, t, md, exists]; })()],
+      ['記録の無い数を変える', [cat, tbl, md.replace(/原稿がどのリポジトリにも無いのは (\d+) 篇です。/, (m, n) => '原稿がどのリポジトリにも無いのは ' + (Number(n) - 1) + ' 篇です。'), exists]],
+      ['所在のリポジトリが読めない', [cat, tbl, md, (repo, rel) => repo !== 'site-legal-risk' && exists(repo, rel)]],
+    ];
+    const 落ちた = 壊す.filter(([, a]) => 原稿の問題(...a).bad.length > 0).map(([n]) => n);
+    check('壊して確かめる：所在のファイル・表の行・理由の名指し・記録の数・読めないリポジトリのどれでも落ちる（' + 落ちた.length + ' / ' + 壊す.length + '）',
+      落ちた.length === 壊す.length, 壊す.filter(([n]) => !落ちた.includes(n)).map(([n]) => n).join(' / '));
+  }
+}
+
 /* **勧誘は通過の記録ではない。**だが、来たことは残す。
  * 落ちた記録を同じ欄に置いてあるのと同じ理由である。 */
 
