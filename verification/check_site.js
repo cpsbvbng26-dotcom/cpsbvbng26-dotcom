@@ -2298,7 +2298,7 @@ section('10.59 自己紹介が名乗っていること');
     for (let k = 始; 始 >= 0 && k < 節.length && /^\|/.test(節[k]); k++) 行.push(節[k]);
     const 本体 = 行.join('\n');
     const di = read('docs/doi-index.md');
-    const 番号 = [...new Set([...di.matchAll(/SSRN `(10\.2139\/ssrn\.\d+)`|PhilArchive `([A-Z]+)`/g)]
+    const 番号 = [...new Set([...di.matchAll(/SSRN `(10\.2139\/ssrn\.\d+)`|PhilArchive `([A-Z]+(?:-\d+)?)`/g)]
       .map((m) => m[1] || m[2]))];
     const 欠け = 番号.filter((x) => 本体.indexOf('`' + x + '`') < 0);
     ok('所在の表の SSRN と PhilArchive の番号が、出した先の表にすべてある（' + 番号.length + ' 件）',
@@ -2306,11 +2306,12 @@ section('10.59 自己紹介が名乗っていること');
   }
 
   /* **PhilArchive の収録の数も、所在の一覧から数え直す。**門を通ったかは証言だが、
-   * 載っている数は記号の数で決まる。四篇目を足したときに、欄が 3 のまま残りかけた。 */
+   * 載っている数は記号の数で決まる。四篇目を足したときに、欄が 3 のまま残りかけた。
+   * 2026-12-07 から、記号に `-3` のような番号の付くもの（NEMTVO-3）がある。記号の形をそれに合わせて拾う。 */
   {
     const di = read('docs/doi-index.md');
     const 節 = di.slice(di.indexOf('## 別の所在にある同一本文'), di.indexOf('## 削除した所在'));
-    const 記号 = new Set([...節.matchAll(/PhilArchive `([A-Z]+)`/g)].map((m) => m[1]));
+    const 記号 = new Set([...節.matchAll(/PhilArchive `([A-Z]+(?:-\d+)?)`/g)].map((m) => m[1]));
     const m = /^\| PhilArchive の収録 \|[^|]*\| \*\*(\d+) 収録 /m.exec(read('docs/self-assessment.md'));
     ok('PhilArchive の収録の数が、所在の一覧の記号の数と合う（' + 記号.size + ' 件）',
        m !== null && Number(m[1]) === 記号.size, m ? ('名乗り ' + m[1]) : '欄が無い');
