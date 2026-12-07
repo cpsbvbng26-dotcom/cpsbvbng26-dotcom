@@ -8028,13 +8028,13 @@ console.log('\n13o. 2026-12-03：Sophaxis の代表（Founder and Representative
     a.length === 0 && 並び.includes('cpsbvbng26-dotcom'), a.slice(0, 5).join(' / '));
   const 自 = read('cpsbvbng26-dotcom', 'CLAUDE.md');
   const 文 = '役職名「Sophaxis の代表（Founder and Representative）」は、sophaxis の中でだけ使う。';
-  const 例外 = (t) => { const x = t || ''; const i = x.indexOf(文); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->') && x.indexOf('決めごと 6（自称の肩書きを書かない）の例外は三つある。') >= 0; };
+  const 例外 = (t) => { const x = t || ''; const i = x.indexOf(文); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->') && x.indexOf('決めごと 6（自称の肩書きを書かない）の例外は四つある。') >= 0; };
   const 壊 = [
     外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['index.html']) })).length > 0,
     外(Object.assign({}, 出, { 'researcher-profile': (出['researcher-profile'] || []).concat(['cv.json']) })).length > 0,
     外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['verification/check_text.js']) })).length > 0,
     !例外((自 || '').replace(文, '役職名は使う。')),
-    !例外((自 || '').replace('例外は三つある。', '例外は一つだけある。')),
+    !例外((自 || '').replace('例外は四つある。', '例外は一つだけある。')),
     !例外((自 || '').replace('<!-- 共通ここまで -->', '')),
   ];
   check('決めごと 6 の二つ目の例外が CLAUDE.md の共通の区間の後にあり、壊して確かめる：プロフィールの頁・経歴・ほかの検査に書く・例外の文を崩す・例外の数を戻す・共通の区間を外すのどれでも落ちる（' + 壊.length + ' 通り）',
@@ -8093,6 +8093,53 @@ console.log('\n13p. 2026-12-05：名乗り「平和活動家」は、README（�
   ];
   check('壊して確かめる：経歴・プロフィールの頁に書く・README の節の外に書く・節から消す・例外の文を外すのどれでも落ちる（' + 壊.length + ' 通り）',
     例外(自) && 壊.every(Boolean));
+}
+
+console.log('\n13q. 2026-12-07：名乗り「著述家」は、writings のリポジトリの中だけにあり、根拠は全国書誌（電子書籍編）だけ');
+
+/* 決めごと 6 の四つ目の例外。利用者が求め、Claude が決めた（2026-12-07）。
+ * 語は writings のリポジトリの中でだけ使う。経歴・論文・ほかの頁には書かない。例外の文は CLAUDE.md に、語はこの検査のコードに出てよい。
+ * writings が並んでいれば、その README（日英）が名乗りを持ち、根拠を全国書誌（電子書籍編）に限っていることも見る。 */
+{
+  const 語 = ['著述家', 'is a writer'];
+  const 許す = (r, f) => path.basename(f) === 'CLAUDE.md' || r === 'writings'
+    || (r === 'cpsbvbng26-dotcom' && (f === 'verification/check_ecosystem.js' || f === '.github/workflows/ecosystem.yml'));
+  const 並び = fs.readdirSync(ROOT).filter((d) => {
+    try {
+      const u = execFileSync('git', ['remote', 'get-url', 'origin'], { cwd: path.join(ROOT, d), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+      const m = /cpsbvbng26-dotcom\/([^/]+?)(?:\.git)?$/.exec(u);
+      return m && m[1] === d;
+    } catch (e) { return false; }
+  });
+  const 出 = {};
+  for (const r of 並び) {
+    let out = '';
+    try { out = execFileSync('git', ['grep', '-I', '-l', '-F', ...語.flatMap((w) => ['-e', w])], { cwd: path.join(ROOT, r), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch (e) { out = ''; }
+    出[r] = out.split('\n').filter(Boolean);
+  }
+  const 外 = (x) => Object.entries(x).flatMap(([r, fs_]) => fs_.filter((f) => !許す(r, f)).map((f) => r + '/' + f));
+  const a = 外(出);
+  check('著述家の名乗りが、writings・CLAUDE.md・この検査のコードの外に無い（' + 並び.length + ' のリポジトリ）',
+    a.length === 0 && 並び.includes('cpsbvbng26-dotcom'), a.slice(0, 5).join(' / '));
+  const 自 = read('cpsbvbng26-dotcom', 'CLAUDE.md') || '';
+  const 文 = '四つ目。名乗り「著述家」（英語は writer）は、writings のリポジトリの中でだけ使う。';
+  const 根 = '根拠は、国立国会図書館の全国書誌（電子書籍編）に載った著作だけとする。';
+  const 例外 = (t) => { const i = t.indexOf(文); const k = t.indexOf('<!-- 共通ここまで -->'); return i >= 0 && k >= 0 && i > k && t.indexOf(根) > i; };
+  const ja = 並び.includes('writings') ? (read('writings', 'README.md') || '') : null;
+  const en = 並び.includes('writings') ? (read('writings', 'README.en.md') || '') : null;
+  const 頁 = (j, e) => j === null || (j.includes('\n根本卓哉は、著述家です。\n') && j.includes('ここに挙げる著作は、国立国会図書館の全国書誌（電子書籍編）に載ったものだけです。')
+    && e.includes('\nTakuya Nemoto is a writer.\n') && e.includes('The works listed here are only those in the Japanese National Bibliography (electronic books)'));
+  check('決めごと 6 の四つ目の例外が CLAUDE.md の共通の区間の後にあり、writings の README（日英）が名乗りと根拠の限りを持つ' + (ja === null ? '（writings は並んでいないので、例外の文だけを見た）' : ''),
+    例外(自) && 頁(ja, en));
+  const 壊 = [
+    外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['README.md']) })).length > 0,
+    外(Object.assign({}, 出, { 'researcher-profile': (出['researcher-profile'] || []).concat(['site.json']) })).length > 0,
+    !例外(自.replace(文, '名乗りは使う。')),
+    !例外(自.replace(根, '根拠は問わない。')),
+    ja === null || !頁(ja.replace('ここに挙げる著作は、国立国会図書館の全国書誌（電子書籍編）に載ったものだけです。', 'ここに著作を挙げます。'), en),
+    ja === null || !頁(ja, en.replace('Takuya Nemoto is a writer.', 'Takuya Nemoto writes.')),
+  ];
+  check('壊して確かめる：プロフィールの README・設定に書く・例外の文と根拠を崩す・README の根拠の限りと名乗りを外すのどれでも落ちる（' + 壊.length + ' 通り）', 壊.every(Boolean));
 }
 
 console.log('\n14. この検査が名乗る件数');

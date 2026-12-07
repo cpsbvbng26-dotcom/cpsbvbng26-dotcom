@@ -66,6 +66,9 @@ jobs:
       # 天機剣理流（名乗りのサイト、十の外、2026-12-01）。SNS の断りの文と、名乗りがそのサイトの外に出ていないかを読む。読むだけで、つなぎはしない。
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: { repository: cpsbvbng26-dotcom/tenki-kenri-ryu, path: repos/tenki-kenri-ryu, fetch-depth: 0, persist-credentials: false }
+      # 著作目録（名乗り「著述家」のリポジトリ、十の外、2026-12-07）。13q が、名乗りがその外に出ていないかと、根拠の限りを読む。読むだけ。
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { repository: cpsbvbng26-dotcom/writings, path: repos/writings, persist-credentials: false }
       # 原稿の所在（2026-12-07、十の外）。7.9 が、目録の稿の原稿のファイルがあることを見るので、PDF を持つ二つを読む。読むだけ。
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: { repository: cpsbvbng26-dotcom/boys-school-philosophy, path: repos/boys-school-philosophy, persist-credentials: false }
