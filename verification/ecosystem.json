@@ -3851,7 +3851,7 @@
     ]
   },
   "出す先の決め": {
-    "_": "決めごと 14（ダイヤモンド・オープンアクセスか、掲載料・投稿料を払わない形の Q1 の誌）を、自己紹介にも出す。2026-12-06 に Q1 の誌を足した。",
+    "_": "決めごと 14（ダイヤモンド・オープンアクセスか、Scimago（SJR）で Q1 の誌。誌に出すために払うお金は、名目を問わず払わない）を、自己紹介にも出す。2026-12-06 に Q1 の誌を足した。2026-12-07 に Q1 の物差しと、払わないお金の範囲を決めた。",
     "_なぜ": "**方針は、行使して初めて意味を持つ。**そして行使した事実を書くなら、**相手を評価していないことも同じ場所に書く。**片方だけだと、勧誘してきた側への判定に読める。五言語あるので、一つだけ直して残りが古いまま、が起きる。",
     "決めごと": 14,
     "出す場所": [
@@ -3859,7 +3859,8 @@
         "file": "index.html",
         "必ず書いてあること": [
           "ダイヤモンド・オープンアクセスの場か、分野の区分で Q1 の誌にしか出しません",
-          "Q1 の誌に出すのは、掲載料・投稿料を払わない形に限ります",
+          "Scimago（SJR）の、その分野の区分で、出した年の最新の版で Q1",
+          "誌に出すために払うお金は、名目を問わず払いません",
           "無償を謳う勧誘にも応じません",
           "返信していません",
           "相手を評価したのではありません"
@@ -3869,7 +3870,8 @@
         "file": "index.en.html",
         "必ず書いてあること": [
           "goes only to diamond open-access venues or to journals ranked Q1 in their field category",
-          "A Q1 journal is used only in a form that pays no publication or submission fee",
+          "Q1 in the field category of Scimago (SJR), in the latest edition available in the year of submission",
+          "No money is paid to appear in a journal, under any name",
           "Solicitations that advertise being free are declined as well",
           "no reply was sent",
           "That was not a judgment about them"
@@ -3879,7 +3881,8 @@
         "file": "index.de.html",
         "必ず書いてあること": [
           "geht ausschließlich an Diamond-Open-Access-Orte oder an Zeitschriften im ersten Quartil (Q1) ihres Fachgebiets",
-          "in der keine Publikations- und keine Einreichungsgebühr gezahlt wird",
+          "Q1 in der Fachkategorie von Scimago (SJR), in der neuesten Ausgabe im Jahr der Einreichung",
+          "unter welcher Bezeichnung auch immer",
           "Auch Angebote, die mit Kostenfreiheit werben, werden abgelehnt",
           "es wurde nicht geantwortet",
           "Das war kein Urteil über den Verlag"
@@ -3889,7 +3892,8 @@
         "file": "index.fr.html",
         "必ず書いてあること": [
           "ne va qu’à des lieux en accès ouvert diamant ou à des revues classées Q1 dans leur catégorie",
-          "Une revue Q1 n’est retenue que sous une forme sans frais de publication ni de soumission",
+          "Q1 dans la catégorie du domaine, dans la dernière édition disponible l’année de la soumission",
+          "Aucune somme n’est versée pour paraître dans une revue, quel qu’en soit l’intitulé",
           "Les sollicitations qui se disent gratuites sont également déclinées",
           "aucune réponse n’a été envoyée",
           "Ce n’était pas un jugement sur lui"
@@ -3899,7 +3903,8 @@
         "file": "index.it.html",
         "必ず書いてあること": [
           "va soltanto in sedi ad accesso aperto diamante o in riviste classificate Q1 nella loro categoria",
-          "Una rivista Q1 si sceglie solo in una forma senza spese di pubblicazione né di sottomissione",
+          "Q1 nella categoria del settore, nell’edizione più recente disponibile nell’anno dell’invio",
+          "Non si paga alcuna somma per uscire in una rivista, sotto qualunque nome",
           "Anche le sollecitazioni che si dichiarano gratuite vengono rifiutate",
           "non è stata inviata alcuna risposta",
           "Non era un giudizio su di lui"
@@ -3985,7 +3990,8 @@
           "出すのはその先です",
           "リンクと強調の記法だけ外してあります",
           "出すのは errata-check・Sophaxis・deposit-check の三本です",
-          "論文の側も出します",
+          "論文の側は、誌には出しません",
+          "哲学三篇も Trinity-Infinity の三篇も、<b>趣味の枠です。</b>",
           "プレプリントは動かしません",
           "取り下げるのではありません"
         ]
@@ -4004,7 +4010,7 @@
           "Submission comes after that",
           "with only link and emphasis markup removed",
           "Three are to be submitted: errata-check, Sophaxis and deposit-check",
-          "are being submitted too",
+          "The papers are not sent to journals",
           "The preprints do not move",
           "This is not a withdrawal",
           "For errata-check, one of the three to be submitted"
@@ -4019,7 +4025,7 @@
           "Erreicht ist davon noch nichts",
           "Eingereicht wurde noch nichts",
           "Eingereicht werden errata-check, Sophaxis und deposit-check",
-          "Auch die Aufsätze werden eingereicht",
+          "Die Aufsätze gehen an keine Zeitschrift",
           "Die Preprints bleiben, wo sie sind",
           "Zurückgezogen wird nichts"
         ]
@@ -4033,7 +4039,7 @@
           "Rien de tout cela n’est atteint",
           "Rien n’a encore été soumis",
           "Seront soumis errata-check, Sophaxis et deposit-check",
-          "Les articles, eux aussi, seront soumis",
+          "Les articles ne vont à aucune revue",
           "Les préprints ne bougent pas",
           "Rien n’est retiré"
         ]
@@ -4047,7 +4053,7 @@
           "Nulla di ciò è ancora raggiunto",
           "Nulla è stato ancora inviato",
           "Verranno inviati errata-check, Sophaxis e deposit-check",
-          "Anche i saggi verranno inviati",
+          "I saggi non vanno a nessuna rivista",
           "I preprint restano dove sono",
           "Nulla viene ritirato"
         ]
@@ -4060,7 +4066,7 @@
           "六か月の条件から逆算すると",
           "出すのはその先です",
           "出すのは errata-check・Sophaxis・deposit-check の三本です",
-          "論文の側も出します",
+          "論文の側は、誌には出しません",
           "プレプリントは動かしません"
         ]
       },
@@ -4072,7 +4078,7 @@
           "Counting back from the six-month requirement",
           "Submission comes after that",
           "Three are to be submitted: errata-check, Sophaxis and deposit-check",
-          "are being submitted too",
+          "The papers are not sent to journals",
           "The preprints do not move"
         ]
       }
@@ -5798,31 +5804,31 @@
           "PhilArchive には三篇とも載りました。",
           "門が下りていない一篇は、2026-09-26 に削除を依頼しました。",
           "いま PhilArchive に残っているかは、ここからは確かめていません。",
-          "査読誌に出すために、Zenodo・SSRN・PhilArchive から下ろすことはしません。"
+          "Zenodo・SSRN・PhilArchive から下ろすことはしません。"
         ],
         "en": [
           "On PhilArchive all three were posted",
           "Deletion of the third was requested on 2026-09-26.",
           "Whether it is still on PhilArchive has not been checked from here.",
-          "None is taken down from Zenodo, SSRN or PhilArchive in order to submit to a journal."
+          "None is taken down from Zenodo, SSRN or PhilArchive."
         ],
         "de": [
           "Auf PhilArchive erschienen alle drei",
           "Für den dritten wurde am 2026-09-26 die Löschung beantragt.",
           "Ob er noch auf PhilArchive steht, wurde von hier aus nicht geprüft.",
-          "Für eine Einreichung bei einer Zeitschrift wird keiner von Zenodo, SSRN oder PhilArchive genommen."
+          "Keiner wird von Zenodo, SSRN oder PhilArchive genommen."
         ],
         "fr": [
           "Sur PhilArchive, les trois ont été mis en ligne",
           "La suppression du troisième a été demandée le 2026-09-26.",
           "Sa présence actuelle sur PhilArchive n’a pas été vérifiée d’ici.",
-          "aucun n’est enlevé de Zenodo, de SSRN ou de PhilArchive pour être soumis à une revue."
+          "aucun n’est enlevé de Zenodo, de SSRN ou de PhilArchive."
         ],
         "it": [
           "Su PhilArchive sono stati pubblicati tutti e tre",
           "Per il terzo è stata chiesta la cancellazione il 2026-09-26.",
           "Se sia ancora su PhilArchive non è stato verificato da qui.",
-          "nessuno viene tolto da Zenodo, SSRN o PhilArchive per inviarlo a una rivista."
+          "nessuno viene tolto da Zenodo, SSRN o PhilArchive."
         ]
       },
       "所在の欄": {
