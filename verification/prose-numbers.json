@@ -3534,14 +3534,14 @@
       "ファイル": "cpsbvbng26-dotcom/docs/name-disambiguation.md",
       "前": "作品は ",
       "語": "件",
-      "文": "作品は 4 件です。",
+      "文": "作品は 7 件です。",
       "理由": "OpenAlex・DataCite・ORCID の応答。外のサービスで、作業環境から届かない"
     },
     {
       "ファイル": "cpsbvbng26-dotcom/docs/name-disambiguation.md",
       "前": "",
       "語": "件",
-      "文": "4 件とも SSRN の記録です。",
+      "文": "7 件とも SSRN の記録です。",
       "理由": "OpenAlex・DataCite・ORCID の応答。外のサービスで、作業環境から届かない"
     },
     {
@@ -3557,6 +3557,27 @@
       "語": "件",
       "文": "2026-11-12 には 5 件あり、5 件目は OSF のプロジェクト（`10.1",
       "理由": "OpenAlex・DataCite・ORCID の応答。外のサービスで、作業環境から届かない"
+    },
+    {
+      "ファイル": "cpsbvbng26-dotcom/docs/name-disambiguation.md",
+      "前": "#-#-# には ",
+      "語": "件",
+      "文": "2026-11-30 には 5 件、それより前のこの節の記録では 4 件でした。",
+      "理由": "OpenAlex・DataCite・ORCID の応答。外のサービスで、作業環境から届かない"
+    },
+    {
+      "ファイル": "cpsbvbng26-dotcom/docs/name-disambiguation.md",
+      "前": "、それより前のこの節の記録では ",
+      "語": "件",
+      "文": "2026-11-30 には 5 件、それより前のこの節の記録では 4 件でした。",
+      "理由": "この節の過去の記録の数。いまの文ではない数の引用で、外のサービスの応答による"
+    },
+    {
+      "ファイル": "cpsbvbng26-dotcom/docs/name-disambiguation.md",
+      "前": " の付いた SSRN の記録は ",
+      "語": "件",
+      "文": "Crossref で ORCID iD の付いた SSRN の記録は 8 件あります。",
+      "理由": "Crossref の応答（2026-12-07）。外のサービスの数で、git に数え直す元が無い"
     },
     {
       "ファイル": "cpsbvbng26-dotcom/docs/predictions.md",
