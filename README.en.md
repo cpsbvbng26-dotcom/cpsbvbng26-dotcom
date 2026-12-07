@@ -6,6 +6,8 @@ Type: Project · Status: Running
 
 The name 根本卓哉 (Nemoto Takuya) can also be read as a line of classical Chinese (kanbun). Read in the Japanese way, it becomes 根本卓なる哉 (konpon taku naru kana): “how excellent the root is!” The characters were chosen at Utsunomiya Futarasan Shrine (宇都宮二荒山神社), which is styled Ichinomiya of Shimotsuke Province.
 
+I was born on 18 January 2001, in the first month of the first year of the 21st century.
+
 #### As a great-grandson of Otani Tsune (Lieutenant Commander, Imperial Japanese Navy)
 
 I am a great-grandson of Otani Tsune (大谷恒, Lieutenant Commander, Imperial Japanese Navy). By family and press accounts, he graduated from the Tokyo Higher Nautical College, joined Osaka Shosen, and was killed in the air raid on Truk as chief engineer of the auxiliary cruiser Aikoku Maru.
