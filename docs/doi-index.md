@@ -180,8 +180,16 @@ budo-first-person-notes、family-history-archive、social-data-experiments の�
 | The Nobility and Exemplarity of the Celibate Individual | `10.5281/zenodo.22058254` | SSRN `10.2139/ssrn.7358779`、PhilArchive `NEMTNA`、国立国会図書館 `info:ndljp/pid/15017937`、全国書誌（電子書籍編） [`R100000039-I15017937`](https://ndlsearch.ndl.go.jp/books/R100000039-I15017937) |
 | Manifesto of Imperial Selfhood | `10.5281/zenodo.22057583` | SSRN `10.2139/ssrn.7358818`、PhilArchive `NEMMOI`、国立国会図書館 `info:ndljp/pid/15017938`、全国書誌（電子書籍編） [`R100000039-I15017938`](https://ndlsearch.ndl.go.jp/books/R100000039-I15017938) |
 | Fragmentarian Spiritual Individualism | `10.5281/zenodo.22064241` | PhilArchive `NEMFSI` |
+| 自己実験としての名乗り（英語版 Naming as Self-Experiment） | `10.5281/zenodo.22765695` | PhilArchive `NEMNAS` |
 | Trinity-Infinity Series II 改訂版 | `10.5281/zenodo.22058777` | SSRN `10.2139/ssrn.7446961` |
 | A Naval Gazette Entry for Lieutenant Otani Tsune | `10.5281/zenodo.22055709` | SSRN `10.2139/ssrn.7449338`、Knowledge Commons `q36z2-98e12`、国立国会図書館 `info:ndljp/pid/15017939`、全国書誌（電子書籍編） [`R100000039-I15017939`](https://ndlsearch.ndl.go.jp/books/R100000039-I15017939) |
+
+PhilArchive の `NEMNAS` は、2026-12-07 に置きました。記号は利用者から受け取りました。
+置いた PDF は、solitary-school の `preprint/solitary-school-en.pdf` です。
+PhilArchive の `NEMTVO-3`（The Value of Public Boys' Schools）も、2026-12-07 に置きました。記号は利用者から受け取りました。
+置いた PDF は、boys-school-philosophy の `paper/boys-school-philosophy.pdf` です。
+PhilArchive の `NEMCAA-2`（Celibacy, Attachment, and the Non-Reproducing Individual）も、2026-12-07 に置きました。記号は利用者から受け取りました。
+置いた PDF は、利用者が SSRN から落とした版です。
 
 国立国会図書館の番号は、デジタルコレクションの資料の番号です。DOI ではありません。
 独身の論文、帝国的自己の論文、海軍公報の史料ノートが、e デポで収集されて載りました。
@@ -206,9 +214,9 @@ Zenodo に置いていないものです。いまの正本は下の所在です�
 | Machine-mediated Rediscovery: A Case Study in Novelty, Priority, and Self-correction | SSRN `10.2139/ssrn.7537983`、PhilArchive `NEMMRA`、aiXiv.science `aixiv.261024.000001` |
 | Repeated Games through a Cyclic Operator: A Golden-Ratio Threshold, Fractal Payoff Sets, and the Golden-Window Conjecture | Figshare `10.6084/m9.figshare.34419198` |
 | Resolution of the Golden-Window Conjecture and Related Results on β-Transformations with a Hole and on the Trinity-Infinity Series II Game | Figshare `10.6084/m9.figshare.35050300` |
-| Celibacy, Attachment, and the Non-Reproducing Individual: A Psychiatric and Biological Re-examination of “The Nobility and Exemplarity of the Celibate Individual” | SSRN `10.2139/ssrn.7726682` |
+| Celibacy, Attachment, and the Non-Reproducing Individual: A Psychiatric and Biological Re-examination of “The Nobility and Exemplarity of the Celibate Individual” | SSRN `10.2139/ssrn.7726682`、PhilArchive `NEMCAA-2` |
 | Legal Risk Management by Domain for Website Operation in the Age of AI: A Case Study of a Single Operator's Sites | SSRN `10.2139/ssrn.7744398` |
-| The Value of Public Boys' Schools: A Social-Scientific Perspective | SSRN `10.2139/ssrn.7744599` |
+| The Value of Public Boys' Schools: A Social-Scientific Perspective | SSRN `10.2139/ssrn.7744599`、PhilArchive `NEMTVO-3` |
 
 2026-10-13 の Figshare の稿は凍結しており、黄金比の窓の予想の (a) と (b) を予想のまま載せています。
 二つは、2026-11-18 に trinity-operator のノートの命題 8 と命題 9 で証明しました。(a) と (b) の式は既知の定理の特別な場合です。
