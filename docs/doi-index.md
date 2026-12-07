@@ -188,6 +188,8 @@ PhilArchive の `NEMNAS` は、2026-12-07 に置きました。記号は利用�
 置いた PDF は、solitary-school の `preprint/solitary-school-en.pdf` です。
 PhilArchive の `NEMTVO-3`（The Value of Public Boys' Schools）も、2026-12-07 に置きました。記号は利用者から受け取りました。
 置いた PDF は、boys-school-philosophy の `paper/boys-school-philosophy.pdf` です。
+PhilArchive の `NEMCAA-2`（Celibacy, Attachment, and the Non-Reproducing Individual）も、2026-12-07 に置きました。記号は利用者から受け取りました。
+置いた PDF は、利用者が SSRN から落とした版です。
 
 国立国会図書館の番号は、デジタルコレクションの資料の番号です。DOI ではありません。
 独身の論文、帝国的自己の論文、海軍公報の史料ノートが、e デポで収集されて載りました。
@@ -212,7 +214,7 @@ Zenodo に置いていないものです。いまの正本は下の所在です�
 | Machine-mediated Rediscovery: A Case Study in Novelty, Priority, and Self-correction | SSRN `10.2139/ssrn.7537983`、PhilArchive `NEMMRA`、aiXiv.science `aixiv.261024.000001` |
 | Repeated Games through a Cyclic Operator: A Golden-Ratio Threshold, Fractal Payoff Sets, and the Golden-Window Conjecture | Figshare `10.6084/m9.figshare.34419198` |
 | Resolution of the Golden-Window Conjecture and Related Results on β-Transformations with a Hole and on the Trinity-Infinity Series II Game | Figshare `10.6084/m9.figshare.35050300` |
-| Celibacy, Attachment, and the Non-Reproducing Individual: A Psychiatric and Biological Re-examination of “The Nobility and Exemplarity of the Celibate Individual” | SSRN `10.2139/ssrn.7726682` |
+| Celibacy, Attachment, and the Non-Reproducing Individual: A Psychiatric and Biological Re-examination of “The Nobility and Exemplarity of the Celibate Individual” | SSRN `10.2139/ssrn.7726682`、PhilArchive `NEMCAA-2` |
 | Legal Risk Management by Domain for Website Operation in the Age of AI: A Case Study of a Single Operator's Sites | SSRN `10.2139/ssrn.7744398` |
 | The Value of Public Boys' Schools: A Social-Scientific Perspective | SSRN `10.2139/ssrn.7744599`、PhilArchive `NEMTVO-3` |
 
