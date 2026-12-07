@@ -180,8 +180,12 @@ budo-first-person-notes、family-history-archive、social-data-experiments の�
 | The Nobility and Exemplarity of the Celibate Individual | `10.5281/zenodo.22058254` | SSRN `10.2139/ssrn.7358779`、PhilArchive `NEMTNA`、国立国会図書館 `info:ndljp/pid/15017937`、全国書誌（電子書籍編） [`R100000039-I15017937`](https://ndlsearch.ndl.go.jp/books/R100000039-I15017937) |
 | Manifesto of Imperial Selfhood | `10.5281/zenodo.22057583` | SSRN `10.2139/ssrn.7358818`、PhilArchive `NEMMOI`、国立国会図書館 `info:ndljp/pid/15017938`、全国書誌（電子書籍編） [`R100000039-I15017938`](https://ndlsearch.ndl.go.jp/books/R100000039-I15017938) |
 | Fragmentarian Spiritual Individualism | `10.5281/zenodo.22064241` | PhilArchive `NEMFSI` |
+| 自己実験としての名乗り（英語版 Naming as Self-Experiment） | `10.5281/zenodo.22765695` | PhilArchive `NEMNAS` |
 | Trinity-Infinity Series II 改訂版 | `10.5281/zenodo.22058777` | SSRN `10.2139/ssrn.7446961` |
 | A Naval Gazette Entry for Lieutenant Otani Tsune | `10.5281/zenodo.22055709` | SSRN `10.2139/ssrn.7449338`、Knowledge Commons `q36z2-98e12`、国立国会図書館 `info:ndljp/pid/15017939`、全国書誌（電子書籍編） [`R100000039-I15017939`](https://ndlsearch.ndl.go.jp/books/R100000039-I15017939) |
+
+PhilArchive の `NEMNAS` は、2026-12-07 に置きました。記号は利用者から受け取りました。
+置いた PDF は、solitary-school の `preprint/solitary-school-en.pdf` です。
 
 国立国会図書館の番号は、デジタルコレクションの資料の番号です。DOI ではありません。
 独身の論文、帝国的自己の論文、海軍公報の史料ノートが、e デポで収集されて載りました。
