@@ -6,6 +6,8 @@ Type: Project · Status: Running
 
 The name 根本卓哉 (Nemoto Takuya) can also be read as a line of classical Chinese (kanbun). Read in the Japanese way, it becomes 根本卓なる哉 (konpon taku naru kana): “how excellent the root is!” The characters were chosen at Utsunomiya Futarasan Shrine (宇都宮二荒山神社), which is styled Ichinomiya of Shimotsuke Province.
 
+I was born on 18 January 2001. In the Gregorian calendar this is the first month of the first year of the 21st century, which began in 2001, not in 2000. In the old lunisolar calendar, the new year of 2001 fell on 24 January, so 18 January was still the 24th day of the twelfth month of the year 庚辰 (kanoe-tatsu). By the one calendar it is the first month of the 21st century; by the other, the last month of the 20th. Counted from Risshun, the beginning of spring (4 February 2001), as the Four Pillars count the year, the year is still 庚辰, not 辛巳 (kanoto-mi). The sexagenary sign of the day itself, however, is 辛巳. The word 根本 means the root, the origin of things.
+
 #### As a great-grandson of Otani Tsune (Lieutenant Commander, Imperial Japanese Navy)
 
 I am a great-grandson of Otani Tsune (大谷恒, Lieutenant Commander, Imperial Japanese Navy). By family and press accounts, he graduated from the Tokyo Higher Nautical College, joined Osaka Shosen, and was killed in the air raid on Truk as chief engineer of the auxiliary cruiser Aikoku Maru.
