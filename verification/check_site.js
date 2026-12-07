@@ -3829,12 +3829,15 @@ section('10.69 デザインに関する法的な扱いの頁（2026-11-22）');
       if (n !== og.length || n !== 指す || !og.every((f) => c.sizes[f] === '1200x630')) bad.push(l + ' の共有カードの枚数か大きさ（頁 ' + n + ' / 実際 ' + og.length + ' / 指す頁 ' + 指す + '）');
       if (c.sizes['og.png'] !== '600x600' || cells.indexOf(l === 'ja' ? 'og.png</code>（600×600 px）' : 'og.png</code> (600×600 px)') < 0) bad.push(l + ' の og.png の大きさ');
       const logo = (l === 'ja' ? rj : re)[0].join(' ');
-      if (logo.indexOf(l === 'ja' ? '長方形 6 つと多角形 1 つ' : 'Six rectangles and one polygon') < 0 || logo.indexOf('#16161a') < 0 || logo.indexOf('#b08d57') < 0) bad.push(l + ' のロゴの行');
+      /* 2026-12-07 にロゴを竜と剣の紋章に替えた。頁の行が、紋章であることと、紅と金の値を書く。 */
+      if (logo.indexOf(l === 'ja' ? '竜と剣の紋章です。' : 'A crest of a dragon and a sword') < 0 || logo.indexOf('#8f1022') < 0 || logo.indexOf('#dcb65f') < 0) bad.push(l + ' のロゴの行');
     });
-    const tags = [...c.favicon.matchAll(/<([a-z]+)\b/g)].map((m) => m[1]);
-    const colors = [...new Set([...c.favicon.matchAll(/(?:fill|stroke)="([^"]+)"/g)].map((m) => m[1]))].sort();
-    if (tags.filter((t) => t === 'rect').length !== 6 || tags.filter((t) => t === 'polygon').length !== 1 || tags.some((t) => ['svg', 'title', 'rect', 'polygon'].indexOf(t) < 0)
-        || /href|<text|<image|font/i.test(c.favicon) || colors.join() !== '#16161a,#b08d57,none') bad.push('ロゴの図形か色');
+    /* ロゴは、題と型・道・長方形だけで組む。字も外への参照も持たない。色は紋章の八つだけ。 */
+    const tags = [...c.favicon.matchAll(/<([a-zA-Z]+)\b/g)].map((m) => m[1]);
+    const colors = [...new Set([...c.favicon.matchAll(/(?:fill|stroke|stop-color)="(#[0-9a-fA-F]{6})"/g)].map((m) => m[1].toLowerCase()))].sort();
+    if (tags.some((t) => ['svg', 'title', 'defs', 'linearGradient', 'stop', 'path', 'g', 'rect'].indexOf(t) < 0)
+        || /href|<text|<image|font/i.test(c.favicon)
+        || colors.join() !== '#3d0610,#8b95a7,#8f1022,#b8862b,#d9dfe8,#dcb65f,#ffe7a3,#ffffff') bad.push('ロゴの図形か色');
     /* 三。書体。 */
     const 名 = new Set();
     Object.values(c.pages).forEach((h) => {
