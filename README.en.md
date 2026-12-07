@@ -4,7 +4,7 @@
 
 Type: Project · Status: Running
 
-The name 根本卓哉 (Nemoto Takuya) can also be read as a line of classical Chinese (kanbun). Read in the Japanese way, it becomes 根本卓なる哉 (konpon taku naru kana): “how excellent the root is!”
+The name 根本卓哉 (Nemoto Takuya) can also be read as a line of classical Chinese (kanbun). Read in the Japanese way, it becomes 根本卓なる哉 (konpon taku naru kana): “how excellent the root is!” The characters were chosen at Utsunomiya Futarasan Shrine (宇都宮二荒山神社), which is styled Ichinomiya of Shimotsuke Province.
 
 #### As a great-grandson of Otani Tsune (Lieutenant Commander, Imperial Japanese Navy)
 
