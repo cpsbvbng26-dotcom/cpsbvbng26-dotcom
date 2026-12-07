@@ -248,12 +248,13 @@ node verification/linkcheck.js         # 外部リンクの切れを数える（
 | `docs/library.bib` | `docs/library.toml`（と兄弟の `autonomy-and-self-cultivation` の書棚）を直して `python3 verification/build_library.py` |
 | CSP の `<meta>` | `node verification/update_csp.js`（中身を書き換えたら必ず） |
 
-`favicon.svg` と `og.png` は手で置いたもので、生成物ではない。ロゴは文字のフォントを使わず、
-長方形と多角形だけで組んである（どの端末でも同じ形に描かれ、書体の権利も絡まない）。
-`og.png` は共有したときのカードの画像で、ロゴを角を丸めずに正方形の PNG にしたもの。
-`favicon.ico`（16・32・48 px）・`favicon-192.png`・`apple-touch-icon.png`（180 px、角を丸めない）も
+`favicon.svg` と `og.png` は手で置いたもので、生成物ではない。ロゴは竜と剣の紋章で（2026-12-07 に利用者が求めて替えた）、
+`researcher-profile` の `design.js` の `logoSvg()` が描くものと一字一句同じにする。文字のフォントは使わず、
+題と型・道・長方形だけで組んである（どの端末でも同じ形に描かれ、書体の権利も絡まない）。
+`og.png` は共有したときのカードの画像で、紋章を濃い紅の正方形の地に置いた PNG にしたもの。
+`favicon.ico`（16・32・48 px）・`favicon-192.png`・`apple-touch-icon.png`（180 px、濃い紅の正方形の地）も
 同じロゴを画素にしたもので、手で置いてある。検索結果のアイコンに SVG を読まない場合のため。
-ブラウザで 960 px に描き、半分ずつ縮めて作った。参照はトップの頁の設定（`researcher-profile` の
+ブラウザで 960 px に描き、半分ずつ縮めて作った。`og.png` は重さの上限のため 256 色に減らした。参照はトップの頁の設定（`researcher-profile` の
 `site*.json` の `headExtra`）から出る。
 ロゴを変えたら、こちらも描き直す。
 
