@@ -2478,7 +2478,7 @@ console.log('\n12b2. 作者のサイトの意匠と、訂正の登録簿の年�
     pages.length > 20 && now.length === 0, now.slice(0, 5).join(' / '));
   const 替 = (f, a, b) => Object.assign({}, 実, { pages: Object.assign({}, 実.pages, { [f]: 実.pages[f].replace(a, b) }) });
   const 壊す = [
-    ['favicon の枠の太さを変える', Object.assign({}, 実, { favicon: (実.favicon || '').replace('stroke-width="3"', 'stroke-width="2"') })],
+    ['favicon の盾の縁の太さを変える', Object.assign({}, 実, { favicon: (実.favicon || '').replace('stroke-width="9"', 'stroke-width="8"') })],
     /* 2026-12-01 から、帯の型の一周りはフィボナッチ語の 34 拍の長さである。手で直す壊し方は前と同じく、一周りを延ばす。 */
     ['帯の枠の間を変える', 替('cv.html', /(<pattern id="band-frames" width=")([\d.]+)/, (m, a, v) => a + String(Number(v) + 2))],
     ['窓の正方形を手で動かす', 替('index.html', /(<rect x=")([\d.]+)(" y="[\d.]+" width="[\d.]+" height="[\d.]+" class="golden-sq golden-2"\/>)/, (m, a, v, c) => a + String(Number(v) + 1) + c)],
