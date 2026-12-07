@@ -40,6 +40,8 @@ My main platforms are GitHub, SSRN, PhilArchive, Figshare and OSF. On aiXiv.scie
 
 Errors in what I have published are kept, not deleted, in the errata and the [record of corrections](https://github.com/cpsbvbng26-dotcom/self-correction).
 
+Apart from research, the pages of a martial art I created are at [tenki-kenri-ryu.vercel.app](https://tenki-kenri-ryu.vercel.app/). It does not encourage violence, and it is not affiliated with any school or organisation.
+
 My family line, the course of my schooling, my daily routine, how I live, my motto and my provisional IQ are now on the page [Background and daily life](docs/personal.en.md).
 
 <sub>A record of studying computer science and artificial intelligence</sub>

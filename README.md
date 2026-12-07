@@ -40,6 +40,8 @@
 
 公開したものの誤りは、消さずに正誤表と[訂正の記録](https://github.com/cpsbvbng26-dotcom/self-correction)に残しています。
 
+研究とは別に、自分で創った創作武術の頁を [tenki-kenri-ryu.vercel.app](https://tenki-kenri-ryu.vercel.app/) に置いています。暴力を推奨するものではなく、どの流派とも団体とも関係がありません。
+
 家系、学歴の経緯、日課、暮らし向き、モットー、暫定の IQ は、[来歴と暮らし](docs/personal.md)の頁に移しました。
 
 <sub>コンピュータサイエンス・人工知能の学習記録</sub>
