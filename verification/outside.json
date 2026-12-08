@@ -5,10 +5,10 @@
     "check_ecosystem.js が、docs/name-disambiguation.md の数とここの数を突き合わせる。",
     "2026-11-15 に、ORCID・OpenAlex・DataCite の数を作業環境から公開の API で読み直した。zenodoAbstract は Zenodo に届かないので読み直しておらず、2026-11-12 の値のまま（zenodoAbstractAsOf）。",
     "zenodoStats は、2026-11-17 に Zenodo の API（/api/records/<番号>）から読んだ、重複を除いた閲覧とダウンロードの数（全版の合計）。DataCite の viewCount と downloadCount は 0 のままで、Zenodo の数は DataCite に届いていない。",
-    "wikidata は、2026-12-08 23 時 04 分（日本時間、readAt は協定世界時）に Wikidata の Special:EntityData/<Q>.json から読んだ値。person は人物の項目、personIds はその項目の識別子（P31 のほか）、works は著者（P50）としてその項目を指す作品の項目と、項目にある DOI（Wikidata の書き方のまま大文字）。check_ecosystem.js が、docs/name-disambiguation.md の Wikidata の節の二つの表と件数、生成した頁の構造化データ、doi-index.md と突き合わせる。",
+    "wikidata は、2026-12-08 23 時 16 分（日本時間、readAt は協定世界時）に Wikidata の Special:EntityData/<Q>.json から読んだ値。person は人物の項目、personIds はその項目の識別子（P31 のほか）、works は著者（P50）としてその項目を指す作品の項目と、項目にある DOI（Wikidata の書き方のまま大文字）。check_ecosystem.js が、docs/name-disambiguation.md の Wikidata の節の二つの表と件数、生成した頁の構造化データ、doi-index.md と突き合わせる。",
     "2026-11-30（日本時間）に、ORCID の作品の数と OpenAlex の著者の ID の数を、作業環境から公開の API で読み直した（rereadAsOf と rereadFields）。ORCID の作品は 5 件で、どれも SSRN の DOI。OpenAlex は 2026-11-25 の直しを 2026-11-26 に反映し、分かれていた三つの ID は本体の A5133339711 を返す。ほかの数は asOf の日の値のまま。",
     "2026-12-07（日本時間）に、同じ二つの数を読み直した。ORCID の作品は 7 件で、どれも SSRN の DOI。ORCID の記録の最終更新は 2026-12-04 06 時 57 分（日本時間）。OpenAlex の著者の ID は、ORCID iD で引いて A5133339711 の一つ。",
-    "2026-12-08 23 時 04 分（日本時間）に、Wikidata の人物の項目を読み直した。利用者が同じ日に足した Google のナレッジグラフ ID（P2671）と公式ウェブサイト（P856）が入っていた。ほかの識別子、ラベル、説明、著者として項目を指す作品の項目 4 件は、2026-11-16 から変わっていなかった。"
+    "2026-12-08 23 時 16 分（日本時間）に、Wikidata の人物の項目を読み直した。利用者が同じ日に足した Google のナレッジグラフ ID（P2671）と公式ウェブサイト（P856）と生年月日（P569、出典は公式サイト）が入っていた。ほかの識別子、ラベル、説明、著者として項目を指す作品の項目 4 件は、2026-11-16 から変わっていなかった。"
   ],
   "asOf": "2026-11-15",
   "rereadAsOf": "2026-12-07",
@@ -125,7 +125,7 @@
   },
   "wikidata": {
     "asOf": "2026-12-08",
-    "readAt": "2026-12-08T14:04:22Z",
+    "readAt": "2026-12-08T14:16:32Z",
     "person": "Q139590485",
     "personIds": {
       "P496": "0009-0000-1406-0547",
@@ -141,6 +141,7 @@
       "P2671": "/g/11nvxvc0jv"
     },
     "officialWebsite": "https://cpsbvbng26-dotcom.vercel.app/",
+    "birthDate": "2001-01-18",
     "works": {
       "Q142184034": "10.5281/ZENODO.22058254",
       "Q142184151": "10.5281/ZENODO.22057583",
