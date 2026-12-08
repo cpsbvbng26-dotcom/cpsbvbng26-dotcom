@@ -22,6 +22,40 @@
 作業環境からは、Release の作成も枝の削除も通りません（403）。
 届かない段は、作業環境からは進められません。
 
+## 保存先の現状
+
+2026-12-08 に、Claude が Software Heritage の API と Wayback Machine の API を引いて読んだ値です。
+どちらも、作業環境からは直に届かないので、取得の道具を通して読みました。
+
+Software Heritage が持っているリポジトリと、最後に訪れた日（協定世界時）です。
+
+| リポジトリ | 最後に訪れた日 |
+| --- | --- |
+| errata-check | 2026-11-23 |
+| researcher-profile | 2026-11-23 |
+| cpsbvbng26-dotcom | 2026-11-26 |
+| trinity-infinity | 2026-11-26 |
+| trinity-operator | 2026-11-26 |
+| autonomy-and-self-cultivation | 2026-11-28 |
+
+上の表のうち、errata-check と researcher-profile のほかは、それまでの記録に無かった保存です。
+誰が頼んだ保存かは、Software Heritage の記録からは読んでいません。
+
+次のリポジトリは、Software Heritage が持っていませんでした（API が 404 を返しました）。
+sophaxis、tenki-kenri-ryu、quiet-wizard、writings、golden-window-resolution、deposit-check、self-correction、nusquama、where-the-proof-stands、solitary-school、boys-school-philosophy、site-legal-risk、research-collaboration、naval-gazette-notes です。
+justice-and-algorithms は、取得の途中で通信が切れ、読めませんでした。
+
+Wayback Machine に写しのあるサイトと、いちばん新しい写しの日です。
+
+| サイト | 写しの日 |
+| --- | --- |
+| sophaxis.vercel.app | 2026-12-03 |
+| golden-window-conjecture.vercel.app | 2026-11-24 |
+| quiet-wizard.vercel.app | 2026-11-24 |
+| nusquama.vercel.app | 2026-11-24 |
+
+cpsbvbng26-dotcom.vercel.app、tenki-kenri-ryu.vercel.app、where-the-proof-stands.vercel.app は、写しが見つかりませんでした。
+
 ## GitHub が使えなくなったとき（写しの場所）
 
 GitHub の外に、履歴ごとの写しを置く案です。
