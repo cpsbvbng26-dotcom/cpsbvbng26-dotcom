@@ -262,7 +262,7 @@ Interactive figures drawn from the papers and repositories. The golden window is
 ✴︎Credentials✴︎
 
 <details>
-<summary>Eleven certificates and open badges (each links to the issuer's verification page)</summary>
+<summary>29 certificates and open badges (each links to the issuer's verification page)</summary>
 
 **edX** (5)
 
@@ -284,15 +284,51 @@ Interactive figures drawn from the papers and repositories. The golden window is
 
 [![Tohoku University MOOC: Mystery of Aurora](https://img.shields.io/badge/Tohoku%20University%20MOOC-Mystery%20of%20Aurora-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/cDB4elE1ejd1UDBLZGx6d1NWV2Y5Zz09)
 
-**Claude Academy** (3)
+**Claude Academy** (21)
 
-Completion badges from Anthropic's Claude Academy, earned in December 2026, in the second undergraduate year. A language model helped with the answers to the final quizzes.
+Completion badges from Anthropic's Claude Academy, earned in December 2026, in the second undergraduate year. For those earned on 2026-12-01, a language model helped with the answers to the final quizzes. For those earned from 2026-12-02 on, whether it helped is not recorded.
 
 [![Claude Academy: Claude 101](https://img.shields.io/badge/Claude%20Academy-Claude%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/249194a7e64202ce619e86d26a02ba77)
 
 [![Claude Academy: AI Fluency: Framework and foundations](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%3A%20Framework%20and%20foundations-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/b5a2db1fc432d3e922a73df35decefa2)
 
 [![Claude Academy: AI capabilities and limitations](https://img.shields.io/badge/Claude%20Academy-AI%20capabilities%20and%20limitations-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/9fd2ff005939386d6ebf485ab55fae23)
+
+[![Claude Academy: Building effective human-agent teams (beta)](https://img.shields.io/badge/Claude%20Academy-Building%20effective%20human--agent%20teams%20%28beta%29-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/57ce5ddaca059eff1f0bc7cd7b258617)
+
+[![Claude Academy: Claude Code 101](https://img.shields.io/badge/Claude%20Academy-Claude%20Code%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/fc3732b5daeec7d23339b5f3cf6c6a3f)
+
+[![Claude Academy: Claude Platform 101](https://img.shields.io/badge/Claude%20Academy-Claude%20Platform%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/5bb6cdf36def33155be9bda1cbf17b44)
+
+[![Claude Academy: Introduction to Claude Cowork](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20Claude%20Cowork-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/0665b5cdaff31e93196a6136f04b5bf8)
+
+[![Claude Academy: Introduction to Claude Tag](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20Claude%20Tag-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/bd8e89248a1c6724becef94d621d999f)
+
+[![Claude Academy: Claude Code in action](https://img.shields.io/badge/Claude%20Academy-Claude%20Code%20in%20action-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/6032303d681736b5670bbbf7922257c3)
+
+[![Claude Academy: Introduction to Model Context Protocol](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20Model%20Context%20Protocol-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/ae3d9f748943066fd5b60a1320636530)
+
+[![Claude Academy: Model Context Protocol: Advanced topics](https://img.shields.io/badge/Claude%20Academy-Model%20Context%20Protocol%3A%20Advanced%20topics-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/2d6f68b6ca38ab3e40160d443f31d195)
+
+[![Claude Academy: Deploying Claude Enterprise with confidence: The five decisions that shape your rollout](https://img.shields.io/badge/Claude%20Academy-Deploying%20Claude%20Enterprise%20with%20confidence%3A%20The%20five%20decisions%20that%20shape%20your%20rollout-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/7b730b5026d896aff5b425cfa05a6f0d)
+
+[![Claude Academy: AI Fluency for builders](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20builders-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/0d0513abcf2e4d46a44d909d73b72d80)
+
+[![Claude Academy: AI Fluency for creative work](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20creative%20work-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/d654b0bceb069255b7d841968dd89a11)
+
+[![Claude Academy: AI Fluency for educators](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20educators-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/8493e0016a5a2ed14c39dcc6041e5f8b)
+
+[![Claude Academy: AI Fluency for pK–12 educators](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20pK%E2%80%9312%20educators-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/839d73d5883dc779f4c41d9dcc3bd470)
+
+[![Claude Academy: Teaching AI Fluency](https://img.shields.io/badge/Claude%20Academy-Teaching%20AI%20Fluency-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/f68799a339114b67c465582915348ba8)
+
+[![Claude Academy: AI Fluency for nonprofits](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20nonprofits-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/1ef17c9e246434a8302639900ffe807b)
+
+[![Claude Academy: AI Fluency for small businesses](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20small%20businesses-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/e189633211edc0929694d48cce2f4cf5)
+
+[![Claude Academy: AI Fluency for students](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20students-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/6a46c9ad8c10e2b668a83084b8213ea8)
+
+[![Claude Academy: Building with the Claude API](https://img.shields.io/badge/Claude%20Academy-Building%20with%20the%20Claude%20API-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/61b6ce81c8b0e5a1a553312c63af60fc)
 
 </details>
 
