@@ -6625,7 +6625,7 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
     });
     const W = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
     const m = en ? /<summary>(\w+) certificates and open badges/.exec(sec) : /<summary>修了証・オープンバッジ 計 (\d+) 件/.exec(sec);
-    const 名 = m ? (en ? W.indexOf(m[1].toLowerCase()) : Number(m[1])) : -1;
+    const 名 = m ? (en && !/^\d+$/.test(m[1]) ? W.indexOf(m[1].toLowerCase()) : Number(m[1])) : -1;
     if (名 !== 全) bad.push('合計 ' + (m ? m[1] : '無し') + ' / 実際 ' + 全);
     return bad;
   };
@@ -6634,7 +6634,8 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
   check('README（日英）の修了証の節が名乗る群ごとの件数と合計が、並ぶバッジの数と合う', now.length === 0, now.join(' / '));
   const 壊し = [
     問題(ja.replace('**edX**（5 件）', '**edX**（6 件）'), false),
-    問題(ja.replace('修了証・オープンバッジ 計 11 件', '修了証・オープンバッジ 計 12 件'), false),
+    問題(ja.replace('修了証・オープンバッジ 計 29 件', '修了証・オープンバッジ 計 30 件'), false),
+    問題(en.replace('<summary>29 certificates and open badges', '<summary>28 certificates and open badges'), true),
     問題(en.replace('**edX** (5)', '**edX** (4)'), true),
     問題(ja.replace(/\n\[!\[ER22\.1x[^\n]*\n/, '\n'), false),
   ];

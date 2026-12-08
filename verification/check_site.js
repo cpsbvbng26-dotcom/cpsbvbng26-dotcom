@@ -514,7 +514,7 @@ ok('cv.html に修了証 8 件がある',
      !!名乗る && Number(名乗る[1]) === academy.length, (名乗る ? 名乗る[1] : '無し') + ' / ' + academy.length);
   const 断り = { 'cv.html': '最後のクイズに答えるときに、言語モデルの補助を使っています',
     'README.md': '最後のクイズに答えるときに、言語モデルの補助を使っています',
-    'README.en.md': 'A language model helped with the answers to the final quizzes' };
+    'README.en.md': 'a language model helped with the answers to the final quizzes' };
   const 無い = Object.keys(断り).filter((f) => read(f).indexOf(断り[f]) < 0);
   ok('Claude Academy の修了バッジに、クイズで言語モデルの補助を使った断りがある', 無い.length === 0, 無い.join(', '));
   ['README.md', 'README.en.md'].forEach((f) => {
