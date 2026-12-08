@@ -288,7 +288,7 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 
 **Claude Academy**（21 件）
 
-Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 年 12 月に得ました。2026-12-01 に得たものは、最後のクイズに答えるときに、言語モデルの補助を使っています。2026-12-02 以降に得たものは、補助を使ったかどうかを記録していません。
+Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 年 12 月に得ました。どれも、最後のクイズに答えるときに、言語モデルの補助を使っています。
 
 [![Claude Academy: Claude 101](https://img.shields.io/badge/Claude%20Academy-Claude%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/249194a7e64202ce619e86d26a02ba77)
 

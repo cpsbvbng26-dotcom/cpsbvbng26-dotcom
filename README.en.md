@@ -286,7 +286,7 @@ Interactive figures drawn from the papers and repositories. The golden window is
 
 **Claude Academy** (21)
 
-Completion badges from Anthropic's Claude Academy, earned in December 2026, in the second undergraduate year. For those earned on 2026-12-01, a language model helped with the answers to the final quizzes. For those earned from 2026-12-02 on, whether it helped is not recorded.
+Completion badges from Anthropic's Claude Academy, earned in December 2026, in the second undergraduate year. For every one of them, a language model helped with the answers to the final quizzes.
 
 [![Claude Academy: Claude 101](https://img.shields.io/badge/Claude%20Academy-Claude%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/249194a7e64202ce619e86d26a02ba77)
 
