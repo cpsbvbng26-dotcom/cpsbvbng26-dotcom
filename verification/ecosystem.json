@@ -443,7 +443,7 @@
         {
           "repo": "cpsbvbng26-dotcom",
           "file": "index.en.html",
-          "regex": "(\\d+) on the three Trinity-Infinity papers"
+          "regex": "(\\d+) on the three Trinity-Infinity mathematical attempts"
         },
         {
           "repo": "self-correction",
