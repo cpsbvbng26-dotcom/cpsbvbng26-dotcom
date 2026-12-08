@@ -204,7 +204,7 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 
 ✴︎Papers✴︎
 
-いずれも査読前の論文です。哲学の三篇は全文と PDF を [autonomy-and-self-cultivation](https://github.com/cpsbvbng26-dotcom/autonomy-and-self-cultivation) に、Trinity-Infinity の三篇は [trinity-infinity](https://github.com/cpsbvbng26-dotcom/trinity-infinity) に置いています。史料ノートを含め、DOI のあるものは Zenodo が正です。
+いずれも査読前です。哲学の三篇は全文と PDF を [autonomy-and-self-cultivation](https://github.com/cpsbvbng26-dotcom/autonomy-and-self-cultivation) に、Trinity-Infinity の三篇は [trinity-infinity](https://github.com/cpsbvbng26-dotcom/trinity-infinity) に置いています。史料ノートを含め、DOI のあるものは Zenodo が正です。
 
 | 論文 | 内容 | 版 | DOI |
 | --- | --- | --- | --- |
@@ -212,14 +212,21 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 | [Manifesto of Imperial Selfhood](https://github.com/cpsbvbng26-dotcom/autonomy-and-self-cultivation/blob/main/papers/imperial-selfhood.md) | 断片化した自己の統合を、カントの立法・ニーチェの価値転換・ユンガーの動員という三層で捉える | 改訂版 — 2026年8月 | [10.5281/zenodo.22057583](https://doi.org/10.5281/zenodo.22057583)<br>SSRN [10.2139/ssrn.7358818](https://doi.org/10.2139/ssrn.7358818)<br>PhilArchive [NEMMOI](https://philarchive.org/rec/NEMMOI)<br>NDL [info:ndljp/pid/15017938](https://dl.ndl.go.jp/pid/15017938)（[全国書誌（電子書籍編）](https://ndlsearch.ndl.go.jp/books/R100000039-I15017938)の 2026-11-24 提供分に収録） |
 | [Fragmentarian Spiritual Individualism](https://github.com/cpsbvbng26-dotcom/autonomy-and-self-cultivation/blob/main/papers/fragmentarian-spiritual-individualism.md) | 断片化を修復すべき傷とみなさず、そこに住まうための規律を組み立てる | 2026年8月 | [10.5281/zenodo.22064241](https://doi.org/10.5281/zenodo.22064241)<br>PhilArchive [NEMFSI](https://philarchive.org/rec/NEMFSI)（2026-09-26 に削除を依頼。いまの状態は、ここからは確かめていません） |
 | [A Naval Gazette Entry for Lieutenant Otani Tsune（大谷恒）](https://doi.org/10.5281/zenodo.22055709) | アジア歴史資料センターが公開する海軍公報から叙勲記録一件を翻刻し、史料で確定できることとできないことを切り分ける | — | [10.5281/zenodo.22055709](https://doi.org/10.5281/zenodo.22055709)<br>SSRN [10.2139/ssrn.7449338](https://doi.org/10.2139/ssrn.7449338)<br>Knowledge Commons [レコード](https://works.hcommons.org/records/q36z2-98e12)<br>NDL [info:ndljp/pid/15017939](https://dl.ndl.go.jp/pid/15017939)（[全国書誌（電子書籍編）](https://ndlsearch.ndl.go.jp/books/R100000039-I15017939)の 2026-11-24 提供分に収録） |
-| [Trinity-Infinity Framework, Series I](https://doi.org/10.5281/zenodo.22058624) | 三要素の再帰作用素が一意の不動点へ幾何収束することを証明し、ゲーム理論・論理学・工学への接続を、証明済みの結果・既知の結果・類推に区別して示す。 | 改訂版 — 2026年8月 | [10.5281/zenodo.22058624](https://doi.org/10.5281/zenodo.22058624) |
-| [Trinity-Infinity Framework, Series II](https://doi.org/10.5281/zenodo.22058777) | 混合率を座標ごとに変えても不動点の一意性が保たれることを示し、均衡利得集合の特徴づけとばね系の完全な計算例を加える。 | 改訂版 — 2026年8月 | [10.5281/zenodo.22058777](https://doi.org/10.5281/zenodo.22058777)<br>SSRN [10.2139/ssrn.7446961](https://doi.org/10.2139/ssrn.7446961) |
-| [Trinity-Infinity Framework, Series III](https://doi.org/10.5281/zenodo.22058964) | 収束定理が三要素を必要としないこと（任意の n ≥ 2 で成立）を示し、この系列が何を確立し、何を撤回したかを回顧する。 | 2026年8月 | [10.5281/zenodo.22058964](https://doi.org/10.5281/zenodo.22058964) |
 | [Machine-mediated Rediscovery: A Case Study in Novelty, Priority, and Self-correction](https://doi.org/10.2139/ssrn.7537983) | Trinity-Infinity の中心の作用素が Friedkin–Johnsen 模型の特殊例だと分かるまでの経路を事例に、生成を機械が担ったとき新規性と先取権の主張を科学哲学の枠組みがどこまで扱えるかを論じる。数学の新規性は主張しない。 | 2026年9月 | SSRN [10.2139/ssrn.7537983](https://doi.org/10.2139/ssrn.7537983)<br>PhilArchive [NEMMRA](https://philarchive.org/rec/NEMMRA)（Zenodo には置いていない） |
 | [Celibacy, Attachment, and the Non-Reproducing Individual](https://doi.org/10.2139/ssrn.7726682) | 独身論（The Nobility and Exemplarity of the Celibate Individual）の続き。原論文が拠る心理学・精神医学と進化生物学の主張を、公刊された研究に照らして検討し直し、支えられた点と直すべき点を示す。臨床上の主張はしない。 | 2026年11月 | SSRN [10.2139/ssrn.7726682](https://doi.org/10.2139/ssrn.7726682)（Zenodo には置いていない） |
 | [Legal Risk Management by Domain for Website Operation in the Age of AI](https://doi.org/10.2139/ssrn.7744398) | 言語モデルとともに一人でサイトを運営する者が、分野ごとに法的リスクをどう扱っているかを、運営者自身のサイトを事例に記した事例研究。新しい主題で、独学の系列（決めごと 15）には数えない | 2026年12月 | SSRN [10.2139/ssrn.7744398](https://doi.org/10.2139/ssrn.7744398)（Zenodo には置いていない） |
 | [The Value of Public Boys' Schools: A Social-Scientific Perspective](https://doi.org/10.2139/ssrn.7744599) | 公立の男子校の価値をめぐる主張と平等の側からの批判を、どちらも社会科学の仮説として扱い、調べ方の設計で閉じる。新しい主題で、独学の系列（決めごと 15）には数えない | 2026年12月 | SSRN [10.2139/ssrn.7744599](https://doi.org/10.2139/ssrn.7744599)（Zenodo には置いていない） |
 | [「30歳魔法使い」都市伝説の構造分析 —— クラスチェンジと強化解除の物語的メカニズム](https://doi.org/10.5281/zenodo.23114131) | エッセイです。論文ではありません。「30歳まで性経験がなければ魔法使いになる」という都市伝説を、反転した通過儀礼として読む。超自然の能力の主張は退け、地位・名乗り・社会的な因果としての「魔法使い」を分析する。日本語。 | 2026年10月 | [10.5281/zenodo.23114131](https://doi.org/10.5281/zenodo.23114131)（論文の頁と正誤表はまだ無い）<br>Knowledge Commons [vaa96-ss949](https://works.hcommons.org/records/vaa96-ss949) |
+
+#### 数学的な試み
+
+Trinity-Infinity の三篇は、論文ではなく、数学的な試みとして扱います。2026-12-08 に利用者が決めました。凍結した PDF の英文は paper と書いていますが、PDF は改変しません。
+
+| 数学的な試み | 内容 | 版 | DOI |
+| --- | --- | --- | --- |
+| [Trinity-Infinity Framework, Series I](https://doi.org/10.5281/zenodo.22058624) | 三要素の再帰作用素が一意の不動点へ幾何収束することを証明し、ゲーム理論・論理学・工学への接続を、証明済みの結果・既知の結果・類推に区別して示す。 | 改訂版 — 2026年8月 | [10.5281/zenodo.22058624](https://doi.org/10.5281/zenodo.22058624) |
+| [Trinity-Infinity Framework, Series II](https://doi.org/10.5281/zenodo.22058777) | 混合率を座標ごとに変えても不動点の一意性が保たれることを示し、均衡利得集合の特徴づけとばね系の完全な計算例を加える。 | 改訂版 — 2026年8月 | [10.5281/zenodo.22058777](https://doi.org/10.5281/zenodo.22058777)<br>SSRN [10.2139/ssrn.7446961](https://doi.org/10.2139/ssrn.7446961) |
+| [Trinity-Infinity Framework, Series III](https://doi.org/10.5281/zenodo.22058964) | 収束定理が三要素を必要としないこと（任意の n ≥ 2 で成立）を示し、この系列が何を確立し、何を撤回したかを回顧する。 | 2026年8月 | [10.5281/zenodo.22058964](https://doi.org/10.5281/zenodo.22058964) |
 
 > Series I についての注記。 Series II と III は、改訂版の Series I を指すつもりで `10.5281/zenodo.17173703` を引いている。これは**この系列が訂正した 2025 年の初版**の DOI である。改訂版は `10.5281/zenodo.22058624` である。[ERRATA.md](https://github.com/cpsbvbng26-dotcom/trinity-infinity/blob/main/ERRATA.md) を見ること。撤回した内容は消していない。
 
