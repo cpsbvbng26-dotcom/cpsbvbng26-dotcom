@@ -6634,8 +6634,8 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
   check('README（日英）の修了証の節が名乗る群ごとの件数と合計が、並ぶバッジの数と合う', now.length === 0, now.join(' / '));
   const 壊し = [
     問題(ja.replace('**edX**（5 件）', '**edX**（6 件）'), false),
-    問題(ja.replace('修了証・オープンバッジ 計 31 件', '修了証・オープンバッジ 計 32 件'), false),
-    問題(en.replace('<summary>31 certificates and open badges', '<summary>30 certificates and open badges'), true),
+    問題(ja.replace('修了証・オープンバッジ 計 32 件', '修了証・オープンバッジ 計 33 件'), false),
+    問題(en.replace('<summary>32 certificates and open badges', '<summary>31 certificates and open badges'), true),
     問題(en.replace('**edX** (5)', '**edX** (4)'), true),
     問題(ja.replace(/\n\[!\[ER22\.1x[^\n]*\n/, '\n'), false),
   ];
