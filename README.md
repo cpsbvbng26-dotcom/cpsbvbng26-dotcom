@@ -271,7 +271,7 @@ Trinity-Infinity の三篇は、論文ではなく、数学的な試みとして
 ✴︎Credentials✴︎
 
 <details>
-<summary>修了証・オープンバッジ 計 32 件（各バッジは発行機関の検証ページに繋がる）</summary>
+<summary>修了証・オープンバッジ 計 33 件（各バッジは発行機関の検証ページに繋がる）</summary>
 
 **edX**（5 件）
 
@@ -293,7 +293,7 @@ Trinity-Infinity の三篇は、論文ではなく、数学的な試みとして
 
 [![Tohoku University MOOC: Mystery of Aurora](https://img.shields.io/badge/Tohoku%20University%20MOOC-Mystery%20of%20Aurora-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/cDB4elE1ejd1UDBLZGx6d1NWV2Y5Zz09)
 
-**Claude Academy**（24 件）
+**Claude Academy**（25 件）
 
 Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 年 12 月に得ました。どれも、最後のクイズに答えるときに、言語モデルの補助を使っています。
 
@@ -344,6 +344,8 @@ Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 
 [![Claude Academy: Introduction to evals](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20evals-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/c3d05b405b2e9ed4d271609fc5c27ac0)
 
 [![Claude Academy: Claude with Amazon Bedrock](https://img.shields.io/badge/Claude%20Academy-Claude%20with%20Amazon%20Bedrock-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/719c17d63ab36369f9fedde1a62aa057)
+
+[![Claude Academy: Claude on Google Cloud](https://img.shields.io/badge/Claude%20Academy-Claude%20on%20Google%20Cloud-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/a194d7ffeed35fcb028974495824b1a7)
 
 <!-- 新しい修了証を追加するときは、上のいずれかのグループに 1 行足すこと。
      [![講座名](https://img.shields.io/badge/発行元-講座名-色?style=for-the-badge)](検証ページのURL) -->
