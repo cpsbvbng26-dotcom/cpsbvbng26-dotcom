@@ -41,18 +41,18 @@ Software Heritage が持っているリポジトリと、最後に訪れた日�
 上の表のうち、errata-check と researcher-profile のほかは、それまでの記録に無かった保存です。
 誰が頼んだ保存かは、Software Heritage の記録からは読んでいません。
 
-次のリポジトリは、Software Heritage が持っていませんでした（API が 404 を返しました）。
-sophaxis、tenki-kenri-ryu、quiet-wizard、writings、golden-window-resolution、deposit-check、self-correction、nusquama、where-the-proof-stands、solitary-school、boys-school-philosophy、site-legal-risk、research-collaboration、naval-gazette-notes です。
+次のリポジトリは、Software Heritage が持っていませんでした（API が 404 を返しました）。創作の系列のリポジトリは、この頁には並べません。
+sophaxis、tenki-kenri-ryu、quiet-wizard、writings、golden-window-resolution、deposit-check、self-correction、where-the-proof-stands、solitary-school、boys-school-philosophy、site-legal-risk、research-collaboration、naval-gazette-notes です。
 justice-and-algorithms は、取得の途中で通信が切れ、読めませんでした。
 
 Wayback Machine に写しのあるサイトと、いちばん新しい写しの日です。
+創作の系列のサイトは、この頁には並べません。
 
 | サイト | 写しの日 |
 | --- | --- |
 | sophaxis.vercel.app | 2026-12-03 |
 | golden-window-conjecture.vercel.app | 2026-11-24 |
 | quiet-wizard.vercel.app | 2026-11-24 |
-| nusquama.vercel.app | 2026-11-24 |
 
 cpsbvbng26-dotcom.vercel.app、tenki-kenri-ryu.vercel.app、where-the-proof-stands.vercel.app は、写しが見つかりませんでした。
 
