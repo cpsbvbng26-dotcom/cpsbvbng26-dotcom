@@ -269,7 +269,7 @@ Interactive figures drawn from the papers and repositories. The golden window is
 ✴︎Credentials✴︎
 
 <details>
-<summary>32 certificates and open badges (each links to the issuer's verification page)</summary>
+<summary>33 certificates and open badges (each links to the issuer's verification page)</summary>
 
 **edX** (5)
 
@@ -291,7 +291,7 @@ Interactive figures drawn from the papers and repositories. The golden window is
 
 [![Tohoku University MOOC: Mystery of Aurora](https://img.shields.io/badge/Tohoku%20University%20MOOC-Mystery%20of%20Aurora-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/cDB4elE1ejd1UDBLZGx6d1NWV2Y5Zz09)
 
-**Claude Academy** (24)
+**Claude Academy** (25)
 
 Completion badges from Anthropic's Claude Academy, earned in December 2026, in the second undergraduate year. For every one of them, a language model helped with the answers to the final quizzes.
 
@@ -342,6 +342,8 @@ Completion badges from Anthropic's Claude Academy, earned in December 2026, in t
 [![Claude Academy: Introduction to evals](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20evals-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/c3d05b405b2e9ed4d271609fc5c27ac0)
 
 [![Claude Academy: Claude with Amazon Bedrock](https://img.shields.io/badge/Claude%20Academy-Claude%20with%20Amazon%20Bedrock-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/719c17d63ab36369f9fedde1a62aa057)
+
+[![Claude Academy: Claude on Google Cloud](https://img.shields.io/badge/Claude%20Academy-Claude%20on%20Google%20Cloud-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/a194d7ffeed35fcb028974495824b1a7)
 
 </details>
 
