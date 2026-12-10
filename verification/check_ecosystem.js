@@ -7922,7 +7922,7 @@ console.log('\n13m. 2026-12-01：名乗り「天機剣理流理主」は、天�
   const 独我 = (t) => (t || '').indexOf('これは流派ではない。') >= 0;
   check('独我流の頁が、天機剣理流に包まれても「これは流派ではない。」のまま', 独我(独));
   const 自 = read('cpsbvbng26-dotcom', 'CLAUDE.md');
-  const 例外 = (t) => { const x = t || ''; const i = x.indexOf('名乗り「天機剣理流理主」は、tenki-kenri-ryu のサイトの中でだけ使う。'); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->'); };
+  const 例外 = (t) => { const x = t || ''; const i = x.indexOf('名乗り「天機剣理流理主」は、tenki-kenri-ryu のサイトの中と、ニコニコ大百科の「根本卓哉」の記事でだけ使う。'); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->'); };
   const 天 = 並び.includes('tenki-kenri-ryu') ? read('tenki-kenri-ryu', 'src/index.md') : null;
   const 暴力 = (t) => t === null || (t || '').indexOf('天機剣理流は、暴力を推奨するものではありません。') >= 0;
   check('決めごと 6 の例外が CLAUDE.md の共通の区間の後にあり、天機剣理流のサイト（置いてあれば）のはじめの頁が暴力を推奨しない旨を持つ', 例外(自) && 暴力(天),
@@ -7932,7 +7932,7 @@ console.log('\n13m. 2026-12-01：名乗り「天機剣理流理主」は、天�
     外(Object.assign({}, 出, { 'solitary-school': (出['solitary-school'] || []).concat(['notes/index.md']) })).length > 0,
     外(Object.assign({}, 出, { 'budo-first-person-notes': ['ryuha/tenki-kenri-ryu.md'] })).length > 0,
     !独我((独 || '').replace('これは流派ではない。', 'これは流派である。')),
-    !例外((自 || '').replace('名乗り「天機剣理流理主」は、tenki-kenri-ryu のサイトの中でだけ使う。', '名乗りは使う。')),
+    !例外((自 || '').replace('名乗り「天機剣理流理主」は、tenki-kenri-ryu のサイトの中と、ニコニコ大百科の「根本卓哉」の記事でだけ使う。', '名乗りは使う。')),
     !例外((自 || '').replace('<!-- 共通ここまで -->', '')),
     !暴力('天機剣理流は、暴力を推奨します。'),
   ];
