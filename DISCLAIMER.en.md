@@ -1,6 +1,6 @@
 # Disclaimer
 
-Last updated: 2026-12-01 (Japan time).
+Last updated: 2026-12-10 (Japan time).
 
 Japanese: [免責事項](DISCLAIMER.md). It governs where this translation differs.
 
@@ -93,6 +93,7 @@ When a reader picks the light or dark display, the choice is kept only in that b
 Everything a page needs is loaded from the host that serves it.
 Vercel and GitHub, which serve the pages, may keep records of the requests they receive, under their own policies.
 Personal information received by email or in an issue is used only to answer the request, to keep the record of corrections, to keep the record of use, and to check who reports a bug.
+From 2026-12-10 (Japan time), the name and subject in a request for a conversation under the README, and the emails that arrange its date, are used only to answer the request and to set the date. A conversation is not recorded and not published.
 From 2026-12-01 (Japan time), the checked intake checks who reports a bug in deposit-check (`bug_report.yml`).
 It reads only the links section of the public ORCID record of the iD given in the report, and the ORCID iDs of the creators in the metadata of the DOI given in the report (at DataCite or Crossref).
 It checks that the record links the GitHub account that opened the issue, and that the DOI lists that iD for a creator.
