@@ -1778,29 +1778,30 @@ section('10.59 自己紹介が名乗っていること');
 
   /* **目標を二つと書いた頁に、三つ目に見えるものを足した。**学会と賞である。
    * 2026-11-19 に、目標の表に Georgia Tech の OMSCS での修士号を足した（所有者が決めた）。これも一つ目への途上に置く。
+   * 2026-12-11 に、OMSCS をやめて経営学修士（MBA）に替えた（利用者が決めた）。これは二つ目（個人事業主）への途上に置く。
    * **途上だと書いておかないと、眼中にないと言った二つが三つに増える。**
    * 数を書いた側（二つ）と、増えていないと書いた側を、同じところで固める。 */
   {
     const 途上 = {
-      'index.html': ['学会と賞、そして Georgia Tech の OMSCS での修士号は、その一つ目に向かう途上にあります', '修士号は目標の表に載せましたが、眼中の二つが三つに増えたのではありません',
-                    '修士号について、いま具体的に進めているのは、出願の条件を満たすことです（学士号、計算機科学の基礎、推薦状、英語の試験）'],
-      'index.en.html': ['Conferences and awards, and a master’s degree through Georgia Tech’s OMSCS, lie on the way to the first of those',
+      'index.html': ['学会と賞は一つ目に、経営学修士（MBA）は二つ目に向かう途上にあります', '修士号は目標の表に載せましたが、眼中の二つが三つに増えたのではありません',
+                    '修士号について、いま具体的に進めているのは、出願の条件を満たすことで、まず学士号です'],
+      'index.en.html': ['Conferences and awards lie on the way to the first of those, and a Master of Business Administration (MBA) on the way to the second',
                         'The master’s degree is in the table of aims, but the two in view have not become three',
-                    'For the master’s degree, what is in progress now is meeting the application requirements: a bachelor’s degree, the foundations of computer science, letters of recommendation and an English test'],
-      'index.de.html': ['Fachtagungen und Auszeichnungen sowie ein Masterabschluss über das OMSCS von Georgia Tech liegen auf dem Weg zum ersten dieser Ziele',
+                    'For the master’s degree, what is in progress now is meeting the application requirements, beginning with a bachelor’s degree'],
+      'index.de.html': ['Fachtagungen und Auszeichnungen liegen auf dem Weg zum ersten dieser Ziele, ein Master of Business Administration (MBA) auf dem Weg zum zweiten',
                         'Der Masterabschluss steht in der Tabelle der Ziele, aber aus den zwei Zielen sind nicht drei geworden',
-                    'Für den Masterabschluss wird jetzt konkret daran gearbeitet, die Zulassungsvoraussetzungen zu erfüllen: ein Bachelorabschluss, die Grundlagen der Informatik, Empfehlungsschreiben und ein Englischtest'],
-      'index.fr.html': ['Les congrès et les distinctions, ainsi qu’un master par l’OMSCS de Georgia Tech, se situent sur le chemin du premier de ces buts',
+                    'Für den Masterabschluss wird jetzt konkret daran gearbeitet, die Zulassungsvoraussetzungen zu erfüllen, zuerst einen Bachelorabschluss'],
+      'index.fr.html': ['Les congrès et les distinctions se situent sur le chemin du premier de ces buts, et un MBA (master en administration des affaires) sur le chemin du second',
                         'Le master figure dans le tableau des buts, mais les deux buts en vue ne sont pas passés à trois',
-                    'Pour le master, ce qui avance concrètement aujourd’hui, c’est de remplir les conditions de candidature : une licence, les bases de l’informatique, des lettres de recommandation et un test d’anglais'],
-      'index.it.html': ['I convegni e i riconoscimenti, e una laurea magistrale con l’OMSCS di Georgia Tech, stanno sulla via del primo di quei due obiettivi',
-                        'La laurea magistrale è nella tabella degli obiettivi, ma i due obiettivi in vista non sono diventati tre',
-                    'Per la laurea magistrale, ciò che è concretamente in corso ora è soddisfare i requisiti di ammissione: una laurea triennale, le basi dell’informatica, lettere di raccomandazione e un test di inglese'],
-      'README.md': ['学会と賞、そして Georgia Tech の OMSCS での修士号は、その一つ目に向かう途上にあります', '修士号は目標の表に載せましたが、眼中の二つが三つに増えたのではありません',
-                    '修士号について、いま具体的に進めているのは、出願の条件を満たすことです（学士号、計算機科学の基礎、推薦状、英語の試験）'],
-      'README.en.md': ['Conferences and awards, and a master’s degree through Georgia Tech’s OMSCS, lie on the way to the first of those',
+                    'Pour le master, ce qui avance concrètement aujourd’hui, c’est de remplir les conditions de candidature, à commencer par une licence'],
+      'index.it.html': ['I convegni e i riconoscimenti stanno sulla via del primo di quei due obiettivi, e un MBA (master in amministrazione aziendale) sulla via del secondo',
+                        'Il master è nella tabella degli obiettivi, ma i due obiettivi in vista non sono diventati tre',
+                    'Per il master, ciò che è concretamente in corso ora è soddisfare i requisiti di ammissione, a cominciare da una laurea triennale'],
+      'README.md': ['学会と賞は一つ目に、経営学修士（MBA）は二つ目に向かう途上にあります', '修士号は目標の表に載せましたが、眼中の二つが三つに増えたのではありません',
+                    '修士号について、いま具体的に進めているのは、出願の条件を満たすことで、まず学士号です'],
+      'README.en.md': ['Conferences and awards lie on the way to the first of those, and a Master of Business Administration (MBA) on the way to the second',
                        'The master’s degree is in the table of aims, but the two in view have not become three',
-                    'For the master’s degree, what is in progress now is meeting the application requirements: a bachelor’s degree, the foundations of computer science, letters of recommendation and an English test'],
+                    'For the master’s degree, what is in progress now is meeting the application requirements, beginning with a bachelor’s degree'],
     };
     const 落ち = [];
     Object.keys(途上).forEach((f) => {
