@@ -1,6 +1,11 @@
 # OMSCS への出願の準備
 
-README の目標の表に、Georgia Tech の OMSCS（Online Master of Science in Computer Science）で修士号を取ることがあります。
+2026-12-11 に、利用者が OMSCS をやめると決めました。
+目指す学位は、University at Buffalo のオンライン博士課程（応用オントロジー）と、経営学修士（MBA）の二つにしました。
+README とサイトの目標の表は、OMSCS の行を経営学修士の行に替えました。
+この頁は、それまでの出願の準備の記録として残します。下の節は、2026-12-10 までに書いたものです。
+
+README の目標の表には、2026-12-10 まで、Georgia Tech の OMSCS（Online Master of Science in Computer Science）で修士号を取ることがありました。
 この頁は、その出願の準備の記録です。
 
 ## 出願の条件
