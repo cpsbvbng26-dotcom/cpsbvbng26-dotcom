@@ -7437,7 +7437,7 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
         '私は、国民民主党の本部登録ファンです。', '党の名は、著者が公開すると決めて書いています。', '政治についての見解は、個人情報保護法でいう「信条」に当たりえます。',
         '党の政策に近い結論は、学術の形をとった政治的な支持に読めます。', 'ほかの党や今の制度への批判は、支持する党を守る議論に読めます。',
         'そうなった時点で、この利益相反は中程度になります。', '大学の名は、この記録には書きません。',
-        '私自身の道は、いまのオンラインの学習、その先の OMSCS、その先のオンラインの博士課程です。',
+        '私自身の道は、いまのオンラインの学習、その先のオンラインの博士課程（応用オントロジー）と、経営学修士（MBA）です。',
         '褒めれば、単位・推薦・卒業を与える側へのへつらいに見えます。', '批判すれば、不利益を恐れて弱めたのではないかと疑われます。',
         '党と大学が重なると、弱いもの同士が中程度になります。', 'これらの主題を書くときは、開示を冒頭に置きます。', '事実と評価を分けます。',
         '在籍する大学やオンラインの学位についての一般的な評価を、研究としては書きません。', 'Sophaxis の除外は、氣の原理の主題にだけ掛かります。'],
@@ -7456,13 +7456,13 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
         "A political view can be a creed (「信条」) under Japan's Act on the Protection of Personal Information.",
         "A conclusion close to the party's policy can read as political endorsement in academic dress.", 'Criticism of other parties or of present institutions can read as a defence of the party I support.',
         'At that point this conflict of interest is of medium strength.', 'The name of the university is not written in this record.',
-        'My own path is online study now, then OMSCS, then an online doctorate.',
+        'My own path is online study now, then an online doctorate in Applied Ontology and a Master of Business Administration (MBA).',
         'Praise can look like flattery of those who grant credits, recommendations and graduation.', 'Criticism may be suspected of having been softened for fear of a disadvantage.',
         'Where the party and the university overlap, weak and weak become medium.', 'When I write on these subjects, the disclosure comes first.', 'Facts and evaluation are kept apart.',
         'No general evaluation of the university where I am enrolled, or of online degrees, is written as research.', 'The exclusion on Sophaxis applies only to the principle of ki.'],
     };
     const 断り = { ja: ['高い評価', 'これは私自身の受け止めとして書くもので、確かめた事実ではありません。'], en: ['rated highly', 'This is my own account, not a verified fact.'] };
-    const 年の式 = { ja: [/心身統一合氣道を (\d+) 年間経験しました。/, /師範に (\d+) 年間師事して学んだ/, /本場である栃木で通算 (\d+) 年と書いています。/],
+    const 年の式 = { ja: [/心身統一合氣道を (\d+) 年間経験しました。/, /師範に (\d+) 年間師事して学んだ/, /栃木で通算 (\d+) 年と書いています。/],
       en: [/Shinshin Toitsu Aikido \(心身統一合氣道\) for (\d+) years\./, /for (\d+) years I studied under a teacher/, /says (\d+) years in all, in Tochigi/] };
     const 利の問題 = (x) => {
       const bad = [];
@@ -7479,10 +7479,10 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
         /* 在籍する大学の名は書かない（大学は名を伏せて挙げる）。 */
         if (t.indexOf('ZEN') >= 0) bad.push(利[l] + ' に在籍する大学の名');
       }
-      /* 記録が書く道（OMSCS、その先のオンラインの博士課程）は、README の目標の表にあるものだけである。 */
-      if (x.rj.indexOf('| Georgia Tech の OMSCS（Online Master of Science in Computer Science）で修士号を取得すること |') < 0
+      /* 記録が書く道（オンラインの博士課程、経営学修士）は、README の目標の表にあるものだけである。2026-12-11 に OMSCS をやめ、経営学修士に替えた（利用者が決めた）。 */
+      if (x.rj.indexOf('| 経営学修士（MBA）を取得すること |') < 0
           || x.rj.indexOf('University at Buffalo のオンライン博士課程') < 0
-          || x.re.indexOf("| To earn a master’s degree through Georgia Tech’s OMSCS") < 0 || x.re.indexOf('University at Buffalo’s online doctoral program') < 0) bad.push('記録が書く道が README の目標に無い');
+          || x.re.indexOf('| To earn a Master of Business Administration (MBA) |') < 0 || x.re.indexOf('University at Buffalo’s online doctoral program') < 0) bad.push('記録が書く道が README の目標に無い');
       if (x.通算 === null) bad.push('独我流の頁の通算の年数が読めない');
       if (['<p>心身統一合氣道 五級<span>', '<p>心身統一道 初級<span>', '氣の原理を日常で実践活用し得ることを認める'].some((s) => x.cv.indexOf(s) < 0)) bad.push('記録が指す CV の級が無い');
       if (x.rj.indexOf('(docs/conflicts-of-interest.md)') < 0 || x.re.indexOf('(docs/conflicts-of-interest.en.md)') < 0) bad.push('README から辿れない');
@@ -7553,7 +7553,7 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
       if (x.rj.indexOf('進めないと決めたこと（2026-11-23）') < 0 || x.re.indexOf('the decision not to proceed (2026-11-23') < 0) bad.push('README の行が 2026-11-23 の節を書いていない');
       return bad;
     };
-    const 通算 = (h) => { const m = /本場である栃木で通算 (\d+) 年/.exec(h); return m ? Number(m[1]) : null; };
+    const 通算 = (h) => { const m = /栃木で通算 (\d+) 年/.exec(h); return m ? Number(m[1]) : null; };
     const C_ = (f) => read('cpsbvbng26-dotcom', f) || '';
     const 利今 = { ja: C_(利.ja), en: C_(利.en), 通算: 通算(C_(path.join('notes', 'solitary-school.html'))), cv: C_('cv.html'), rj: C_('README.md'), re: C_('README.en.md') };
     const 利今の問題 = 利の問題(利今);
@@ -7579,7 +7579,7 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
       ['別の言語モデルの分析だという断りを外す', 利替('en', 'Its points come from an analysis by another language model (Muse) that the author passed on.', '')],
       ['支持の向きの片方を外す', 利替('ja', 'ほかの党や今の制度への批判は、支持する党を守る議論に読めます。', '')],
       ['Sophaxis の除外を広げる', 利替('en', 'The exclusion on Sophaxis applies only to the principle of ki.', 'The exclusion on Sophaxis applies to these subjects too.')],
-      ['README の目標から OMSCS が消える', 利替('rj', '| Georgia Tech の OMSCS（Online Master of Science in Computer Science）で修士号を取得すること |', '| 修士号を取得すること |')],
+      ['README の目標から経営学修士が消える', 利替('rj', '| 経営学修士（MBA）を取得すること |', '| 修士号を取得すること |')],
       ['2026-11-23 の節を外す（日）', 利替('ja', '\n## 2026-11-23 に検討したこと\n', '\n## 別の節\n')],
       ['2026-11-23 の節を眠っている利益相反のあとへ動かす（英）', 利替('en', /(\n## Considered on 2026-11-23\n[\s\S]*?)(\n## Dormant conflicts of interest[\s\S]*)$/, (m, a, b) => b + a)],
       ['「危ない」の引用を外す（英）', 利替('en', 'The author judged the legal risk to be too high (「危ない」).', 'The author judged the legal risk to be too high.')],

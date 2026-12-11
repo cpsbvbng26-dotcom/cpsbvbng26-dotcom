@@ -21,7 +21,7 @@ This is my own account, not a verified fact.
 Having been rated highly inside the school is itself a source of bias.
 
 The same experience is written on other pages.
-[The page on the solitary school](../notes/solitary-school.html) says 7 years in all, in Tochigi, where the school has its home.
+[The page on the solitary school](../notes/solitary-school.html) says 7 years in all, in Tochigi.
 The section 「武道」 of [the CV](../cv.html) lists fifth kyu of Shinshin Toitsu Aikido and the first grade (初級) of Shinshin Toitsu Dō (心身統一道), as self-reported.
 Fifth kyu was my last promotion in Shinshin Toitsu Aikido.
 The first grade of Shinshin Toitsu Dō is the grade that recognises being able to put the principle of ki into practice in daily life.
@@ -195,7 +195,7 @@ I am not on the university's staff, and I have no role in promoting it.
 What I record about the university is fact: the credits earned, the requirements, and the preparation of applications.
 
 It wakes when I evaluate that university, or the value of online degrees in general.
-My own path is online study now, then OMSCS, then an online doctorate.
+My own path is online study now, then an online doctorate in Applied Ontology and a Master of Business Administration (MBA).
 Each of these is an aim recorded on this site.
 
 The pull runs both ways.
