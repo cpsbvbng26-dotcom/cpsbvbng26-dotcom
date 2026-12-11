@@ -107,8 +107,8 @@ What is to remain after death (the gravestone and posthumous name, the degree, O
 
 | Aim | Achieved when | Status |
 | --- | --- | --- |
-| To earn a Master of Business Administration (MBA) | When the master’s degree is awarded | Not achieved |
 | Once the tuition is saved, to earn a PhD in Applied Ontology through the University at Buffalo’s online doctoral program, and then to work as an independent researcher | When a doctorate is awarded | Not achieved |
+| To earn a Master of Business Administration (MBA) | When the master’s degree is awarded | Not achieved |
 | To earn a living as a sole proprietor, taking on only work chosen for its quality | When that work alone pays a living | Not achieved |
 
 ### Education

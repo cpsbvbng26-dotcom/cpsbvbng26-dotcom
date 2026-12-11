@@ -195,7 +195,7 @@ I am not on the university's staff, and I have no role in promoting it.
 What I record about the university is fact: the credits earned, the requirements, and the preparation of applications.
 
 It wakes when I evaluate that university, or the value of online degrees in general.
-My own path is online study now, then a Master of Business Administration (MBA) and an online doctorate.
+My own path is online study now, then an online doctorate in Applied Ontology and a Master of Business Administration (MBA).
 Each of these is an aim recorded on this site.
 
 The pull runs both ways.
