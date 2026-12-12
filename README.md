@@ -18,7 +18,7 @@
 
 ---
 
-#### 政治的な立場の分析（Claude による推定）
+## 政治的な立場の分析（Claude による推定）
 
 この節は、公開している記録をもとに、Claude（Anthropic の言語モデル）が政治学の枠組みで推し量ったものです。
 本人が表明した立場ではありません。
@@ -51,7 +51,7 @@
 
 2001 年 1 月 18 日に生まれました。新暦では、21 世紀の最初の年の、最初の月です。21 世紀は 2001 年に始まり、2000 年は 20 世紀の最後の年にあたります。旧暦では、2001 年の正月は 1 月 24 日に来ます。そのため、この日はまだ庚辰（かのえたつ）の年の十二月二十四日です。新暦では 21 世紀の最初の月、旧暦では 20 世紀の最後の月にあたり、世紀の境をまたいで生まれたことになります。立春（2001 年 2 月 4 日）で年を区切る数え方でも、年の干支は辛巳（かのとみ）ではなく庚辰です。ただし、この日そのものの干支は辛巳です。「根本」は、物事のおおもと、始まりを意味します。
 
-#### 大谷恒（海軍少佐）の曾孫として
+## 大谷恒（海軍少佐）の曾孫として
 
 私は、大谷恒（海軍少佐）の曾孫です。大谷恒は東京高等商船学校を出て大阪商船に入り、特設巡洋艦 愛国丸の機関長として、トラック島空襲で戦死したと伝わっています。
 
@@ -71,13 +71,13 @@
 申し込みは [GitHub の issue](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/issues/new/choose) で受けます。issue は公開されます。
 申し込みの issue に書くのは、呼び名と、話したい題だけで足ります。家族や故人のことは、issue には書かずに済みます。日時の相談は、ORCID の記録にあるメールで行います。
 
-#### 三行の要約
+## 三行の要約
 
 1. 言語モデルを使いながら哲学とゲーム理論を独学している学部生、根本卓哉のプロフィールサイトです。
 2. 公開したものは査読前のプレプリントと道具で、誤りは消さずに正誤表と訂正の記録に残しています。
 3. 各リポジトリの検査と、それらをまたぐ横断の検査が、公開物の数と文を機械で突き合わせています。
 
-### 根本卓哉（2001.01.18-）とは？
+## 根本卓哉（2001.01.18-）とは？
 
 独学で、言語モデル（LLM）の助けを借りながら、哲学とゲーム理論を研究しています。博士号を取得したあとは、実存哲学を専門にする計画です。現在、ZEN大学 知能情報社会学部 知能情報社会学科の学生です。2024 年 10 月頃から、個人事業主として働いています。SSRN と PhilArchive に査読前の論文を置き、OSS を公開し、[ROAR](https://roar.eprints.org/27422/)（サウサンプトン大学のオープンアクセス・リポジトリ登録簿）に掲載され、[CORE](https://core.ac.uk/data-providers/27777)（英国のオープン大学のオープンアクセス論文の索引）にデータ提供元として登録された [Sophaxis](https://sophaxis.vercel.app/) を運営しています。Claude 愛好家であり、Claude Code 愛好家です。
 
@@ -235,7 +235,7 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 
 ---
 
-✴︎Papers✴︎
+## Papers
 
 いずれも査読前です。哲学の三篇は全文と PDF を [autonomy-and-self-cultivation](https://github.com/cpsbvbng26-dotcom/autonomy-and-self-cultivation) に、Trinity-Infinity の三篇は [trinity-infinity](https://github.com/cpsbvbng26-dotcom/trinity-infinity) に置いています。史料ノートを含め、DOI のあるものは Zenodo が正です。
 
@@ -251,7 +251,7 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 | [The Value of Public Boys' Schools: A Social-Scientific Perspective](https://doi.org/10.2139/ssrn.7744599) | 公立の男子校の価値をめぐる主張と平等の側からの批判を、どちらも社会科学の仮説として扱い、調べ方の設計で閉じる。新しい主題で、独学の系列（決めごと 15）には数えない | 2026年12月 | SSRN [10.2139/ssrn.7744599](https://doi.org/10.2139/ssrn.7744599)（Zenodo には置いていない） |
 | [「30歳魔法使い」都市伝説の構造分析 —— クラスチェンジと強化解除の物語的メカニズム](https://doi.org/10.5281/zenodo.23114131) | エッセイです。論文ではありません。「30歳まで性経験がなければ魔法使いになる」という都市伝説を、反転した通過儀礼として読む。超自然の能力の主張は退け、地位・名乗り・社会的な因果としての「魔法使い」を分析する。日本語。 | 2026年10月 | [10.5281/zenodo.23114131](https://doi.org/10.5281/zenodo.23114131)（論文の頁と正誤表はまだ無い）<br>Knowledge Commons [vaa96-ss949](https://works.hcommons.org/records/vaa96-ss949) |
 
-#### 数学的な試み
+### 数学的な試み
 
 Trinity-Infinity の三篇は、論文ではなく、数学的な試みとして扱います。2026-12-08 に利用者が決めました。凍結した PDF の英文は paper と書いていますが、PDF は改変しません。
 
@@ -265,7 +265,7 @@ Trinity-Infinity の三篇は、論文ではなく、数学的な試みとして
 
 ---
 
-✴︎Works✴︎
+## Works
 
 | リポジトリ | 内容 | ライセンス | DOI |
 | --- | --- | --- | --- |
@@ -281,7 +281,7 @@ Trinity-Infinity の三篇は、論文ではなく、数学的な試みとして
 
 ---
 
-✴︎Figures✴︎
+## Figures
 
 論文とリポジトリの中身を、手で動かせる図にしました。黄金比の窓は、予想のサイト（golden-window-conjecture.vercel.app）に置いています。ほかは claude.ai のアーティファクトとして置いています。どれも Claude（Anthropic）で作成しました。正本は論文とリポジトリのほうです。
 
@@ -301,7 +301,7 @@ Trinity-Infinity の三篇は、論文ではなく、数学的な試みとして
 
 ---
 
-✴︎Credentials✴︎
+## Credentials
 
 <details>
 <summary>修了証・オープンバッジ 計 33 件（各バッジは発行機関の検証ページに繋がる）</summary>
@@ -387,7 +387,7 @@ Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 
 
 ---
 
-✴︎Areas✴︎
+## Areas
 
 | 領域 | 内容 |
 | --- | --- |
@@ -399,7 +399,7 @@ Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 
 
 ---
 
-✴︎Links✴︎
+## Links
 
 <details>
 <summary>外部のプロフィールと記事（正は ORCID と Zenodo である）</summary>
@@ -425,7 +425,7 @@ Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 
 
 ---
 
-✴︎Verification✴︎
+## Verification
 
 このリポジトリは、push のたびに 2452 項目の検査を通します。依存パッケージはありません。
 
@@ -546,7 +546,7 @@ img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'
 
 ---
 
-✴︎License✴︎
+## License
 
 このリポジトリは二種類のものを含んでいるので、ライセンスも二つに分けています。
 
@@ -570,7 +570,7 @@ img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'
 
 ---
 
-✴︎The Keep✴︎
+## The Keep
 
 城の縄張りに喩えた図（十の曲輪の墨付・凍結・免状つき）は、[docs/castle.md](docs/castle.md) に移しました。
 
@@ -595,7 +595,7 @@ img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'
 
 </details>
 
-✴︎Tools & Disclosure✴︎
+## Tools & Disclosure
 
 このリポジトリは [Claude Code](https://claude.com/claude-code) を使って書いています。監査と法的リスクの管理には [Grok](https://grok.com) を使いました。GitHub内の意匠の整備には Muse を使いました。
 

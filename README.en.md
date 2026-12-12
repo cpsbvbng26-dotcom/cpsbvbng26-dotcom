@@ -18,7 +18,7 @@ Type: Project · Status: Running
 
 ---
 
-#### An analysis of political position (Claude's inference)
+## An analysis of political position (Claude's inference)
 
 This section is Claude's (a language model by Anthropic) inference, made with the frameworks of political science from the records published here.
 It is not a position the author has stated.
@@ -51,7 +51,7 @@ The name 根本卓哉 (Nemoto Takuya) can also be read as a line of classical Ch
 
 I was born on 18 January 2001. In the Gregorian calendar this is the first month of the first year of the 21st century, which began in 2001, not in 2000. In the old lunisolar calendar, the new year of 2001 fell on 24 January, so 18 January was still the 24th day of the twelfth month of the year 庚辰 (kanoe-tatsu). By the one calendar it is the first month of the 21st century; by the other, the last month of the 20th. Counted from Risshun, the beginning of spring (4 February 2001), as the Four Pillars count the year, the year is still 庚辰, not 辛巳 (kanoto-mi). The sexagenary sign of the day itself, however, is 辛巳. The word 根本 means the root, the origin of things.
 
-#### As a great-grandson of Otani Tsune (Lieutenant Commander, Imperial Japanese Navy)
+## As a great-grandson of Otani Tsune (Lieutenant Commander, Imperial Japanese Navy)
 
 I am a great-grandson of Otani Tsune (大谷恒, Lieutenant Commander, Imperial Japanese Navy). By family and press accounts, he graduated from the Tokyo Higher Nautical College, joined Osaka Shosen, and was killed in the air raid on Truk as chief engineer of the auxiliary cruiser Aikoku Maru.
 
@@ -71,13 +71,13 @@ A conversation is not recorded and not published.
 Requests are taken through a [GitHub issue](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/issues/new/choose). Issues are public.
 A request needs only a name to be called by and a subject. Nothing about one's family or the dead needs to be written in the issue. The date is arranged by email, at the address on the ORCID record.
 
-#### In three lines
+## In three lines
 
 1. The profile site of Takuya Nemoto, an undergraduate who studies philosophy and game theory independently, with the help of language models.
 2. What is published here is preprints and tools, none peer reviewed; errors are kept, not deleted, in errata and a record of corrections.
 3. Each repository's checks, and a check across the repositories, compare by machine the numbers and sentences of what is published.
 
-### Who is Takuya Nemoto (born 18 January 2001)?
+## Who is Takuya Nemoto (born 18 January 2001)?
 
 I study philosophy and game theory on my own, with the help of large language models (LLMs). After earning a doctorate, I plan to specialise in existential philosophy. I am currently a student at ZEN University, Faculty of Social Informatics. Since around October 2024, I have also worked as a sole proprietor. I post preprints on SSRN and PhilArchive, publish open-source software, and run [Sophaxis](https://sophaxis.vercel.app/), listed in [ROAR](https://roar.eprints.org/27422/) (the Registry of Open Access Repositories, University of Southampton) and registered with [CORE](https://core.ac.uk/data-providers/27777) (the open access aggregator of the Open University) as a data provider. A Claude enthusiast, and a Claude Code enthusiast.
 
@@ -233,7 +233,7 @@ The listings follow. Read on if you are not in a hurry.
 
 ---
 
-✴︎Papers✴︎
+## Papers
 
 All are preprints and have not been peer-reviewed. Full text and PDFs for the three philosophical papers are in [autonomy-and-self-cultivation](https://github.com/cpsbvbng26-dotcom/autonomy-and-self-cultivation); the three Trinity-Infinity mathematical attempts are in [trinity-infinity](https://github.com/cpsbvbng26-dotcom/trinity-infinity). Where a work carries more than one DOI, **the Zenodo DOI is the one to cite.**
 
@@ -249,7 +249,7 @@ All are preprints and have not been peer-reviewed. Full text and PDFs for the th
 | [The Value of Public Boys' Schools: A Social-Scientific Perspective](https://doi.org/10.2139/ssrn.7744599) | Treats the claims for public boys' schools and the equality critique alike as social-scientific hypotheses, and ends with a research design. A new subject, not counted in the self-study series (rule 15) | Dec 2026 | SSRN [10.2139/ssrn.7744599](https://doi.org/10.2139/ssrn.7744599) (not deposited on Zenodo) |
 | [The “Wizard at Thirty” Urban Legend: A Structural Analysis (in Japanese)](https://doi.org/10.5281/zenodo.23114131) | An essay. Not a research paper. Reads the Japanese urban legend that a person without sexual experience by thirty becomes a wizard as an inverted rite of passage. Rejects the supernatural claim and analyses the “wizard” as a status, a self-designation and a social effect | Oct 2026 | [10.5281/zenodo.23114131](https://doi.org/10.5281/zenodo.23114131) (no paper page or errata yet)<br>Knowledge Commons [vaa96-ss949](https://works.hcommons.org/records/vaa96-ss949) |
 
-#### Mathematical attempts
+### Mathematical attempts
 
 The three Trinity-Infinity works are treated not as papers but as mathematical attempts. The owner decided this on 2026-12-08. The frozen PDFs call themselves papers in their English text; the PDFs are not changed.
 
@@ -263,7 +263,7 @@ The three Trinity-Infinity works are treated not as papers but as mathematical a
 
 ---
 
-✴︎Works✴︎
+## Works
 
 | Repository | Content | Licence | DOI |
 | --- | --- | --- | --- |
@@ -279,7 +279,7 @@ The three Trinity-Infinity works are treated not as papers but as mathematical a
 
 ---
 
-✴︎Figures✴︎
+## Figures
 
 Interactive figures drawn from the papers and repositories. The golden window is on the site of the conjecture (golden-window-conjecture.vercel.app); the others are kept as artifacts on claude.ai. All were made with Claude (Anthropic). The papers and repositories remain the canonical source. The figures are in Japanese.
 
@@ -299,7 +299,7 @@ Interactive figures drawn from the papers and repositories. The golden window is
 
 ---
 
-✴︎Credentials✴︎
+## Credentials
 
 <details>
 <summary>33 certificates and open badges (each links to the issuer's verification page)</summary>
@@ -382,7 +382,7 @@ Completion badges from Anthropic's Claude Academy, earned in December 2026, in t
 
 ---
 
-✴︎Areas✴︎
+## Areas
 
 | Area | Content |
 | --- | --- |
@@ -394,7 +394,7 @@ Completion badges from Anthropic's Claude Academy, earned in December 2026, in t
 
 ---
 
-✴︎Links✴︎
+## Links
 
 <details>
 <summary>External profiles and writing (ORCID and Zenodo are the authoritative ones)</summary>
@@ -420,7 +420,7 @@ Completion badges from Anthropic's Claude Academy, earned in December 2026, in t
 
 ---
 
-✴︎Verification✴︎
+## Verification
 
 **Every push runs 2452 checks.** There are no dependencies to install.
 
@@ -487,7 +487,7 @@ The DOI analyzer, which sent requests to Crossref, DataCite, OpenAlex, Semantic 
 
 ---
 
-✴︎License✴︎
+## License
 
 This repository holds two kinds of thing, so it carries two licences.
 
@@ -508,7 +508,7 @@ Texts by others that this repository quotes, or keeps to verify its quotations, 
 
 ---
 
-✴︎The Keep✴︎
+## The Keep
 
 The castle map (the ten repositories mapped onto the parts of a Japanese castle) is now in [docs/castle.en.md](docs/castle.en.md).
 
@@ -528,7 +528,7 @@ The castle map (the ten repositories mapped onto the parts of a Japanese castle)
 
 </details>
 
-✴︎Tools & Disclosure✴︎
+## Tools & Disclosure
 
 This repository is written with [Claude Code](https://claude.com/claude-code). [Grok](https://grok.com) was used for auditing and legal risk management. Muse was used for styling within GitHub.
 
