@@ -1,8 +1,22 @@
 <div align="center">
 
+<img src="favicon.svg" alt="Takuya Nemoto" width="120">
+
 # Takuya Nemoto / 根本卓哉
 
 Type: Project · Status: Running
+
+<sub>A record of studying computer science and artificial intelligence</sub>
+
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1406--0547-A6CE39?style=for-the-badge)](https://orcid.org/0009-0000-1406-0547) [![Site](https://img.shields.io/badge/Site-cpsbvbng26--dotcom.vercel.app-24292F?style=for-the-badge)](https://cpsbvbng26-dotcom.vercel.app/index.en.html)
+
+[![Checks](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/actions/workflows/verify.yml/badge.svg)](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/actions/workflows/verify.yml)
+
+**English** ｜ [日本語](README.md)
+
+</div>
+
+---
 
 #### An analysis of political position (Claude's inference)
 
@@ -74,18 +88,6 @@ Errors in what I have published are kept, not deleted, in the errata and the [re
 Apart from research, the pages of a martial art I created are at [tenki-kenri-ryu.vercel.app](https://tenki-kenri-ryu.vercel.app/). It does not encourage violence, and it is not affiliated with any school or organisation.
 
 My family line, the course of my schooling, my daily routine, how I live, my motto and my provisional IQ are now on the page [Background and daily life](docs/personal.en.md).
-
-<sub>A record of studying computer science and artificial intelligence</sub>
-
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1406--0547-A6CE39?style=for-the-badge)](https://orcid.org/0009-0000-1406-0547) [![Site](https://img.shields.io/badge/Site-cpsbvbng26--dotcom.vercel.app-24292F?style=for-the-badge)](https://cpsbvbng26-dotcom.vercel.app/index.en.html)
-
-[![Checks](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/actions/workflows/verify.yml/badge.svg)](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/actions/workflows/verify.yml)
-
-**English** ｜ [日本語](README.md)
-
-</div>
-
----
 
 <details>
 <summary><b>About me, education and courses</b></summary>
@@ -528,17 +530,19 @@ The castle map (the ten repositories mapped onto the parts of a Japanese castle)
 
 ✴︎Tools & Disclosure✴︎
 
-This repository is written with [Claude Code](https://claude.com/claude-code). [Grok](https://grok.com) was used for auditing.
+This repository is written with [Claude Code](https://claude.com/claude-code). [Grok](https://grok.com) was used for auditing and legal risk management. Muse was used for styling within GitHub.
 
 The use of language models is set out in the same table in every repository.
 
 | Tool | Used for | Checked by |
 | --- | --- | --- |
 | Claude Code (Anthropic) | The site, the checking scripts, the records and README text | The author |
-| Grok (xAI) | Auditing, and candidate wording for published text | The author |
+| Grok (xAI) | Auditing, candidate wording for published text, and legal risk management | The author |
+| Muse (Meta) | Styling within GitHub | The author |
 
 [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?style=for-the-badge)](https://claude.com/claude-code)
 [![Assisted by Grok](https://img.shields.io/badge/Assisted%20by-Grok-4B5563?style=for-the-badge)](https://grok.com)
+[![Styled by Muse](https://img.shields.io/badge/Styled%20by-Muse-0082FB?style=for-the-badge)](https://muse.ai)
 
 <details>
 <summary>The record of how it was made</summary>
