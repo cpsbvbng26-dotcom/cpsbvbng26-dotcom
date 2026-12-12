@@ -71,7 +71,7 @@ A conversation is not recorded and not published.
 Requests are taken through a [GitHub issue](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/issues/new/choose). Issues are public.
 A request needs only a name to be called by and a subject. Nothing about one's family or the dead needs to be written in the issue. The date is arranged by email, at the address on the ORCID record.
 
-## In three lines
+#### In three lines
 
 1. The profile site of Takuya Nemoto, an undergraduate who studies philosophy and game theory independently, with the help of language models.
 2. What is published here is preprints and tools, none peer reviewed; errors are kept, not deleted, in errata and a record of corrections.
@@ -233,7 +233,7 @@ The listings follow. Read on if you are not in a hurry.
 
 ---
 
-## Papers
+✴︎Papers✴︎
 
 All are preprints and have not been peer-reviewed. Full text and PDFs for the three philosophical papers are in [autonomy-and-self-cultivation](https://github.com/cpsbvbng26-dotcom/autonomy-and-self-cultivation); the three Trinity-Infinity mathematical attempts are in [trinity-infinity](https://github.com/cpsbvbng26-dotcom/trinity-infinity). Where a work carries more than one DOI, **the Zenodo DOI is the one to cite.**
 
@@ -263,7 +263,7 @@ The three Trinity-Infinity works are treated not as papers but as mathematical a
 
 ---
 
-## Works
+✴︎Works✴︎
 
 | Repository | Content | Licence | DOI |
 | --- | --- | --- | --- |
@@ -394,7 +394,7 @@ Completion badges from Anthropic's Claude Academy, earned in December 2026, in t
 
 ---
 
-## Links
+✴︎Links✴︎
 
 <details>
 <summary>External profiles and writing (ORCID and Zenodo are the authoritative ones)</summary>

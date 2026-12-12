@@ -71,7 +71,7 @@
 申し込みは [GitHub の issue](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/issues/new/choose) で受けます。issue は公開されます。
 申し込みの issue に書くのは、呼び名と、話したい題だけで足ります。家族や故人のことは、issue には書かずに済みます。日時の相談は、ORCID の記録にあるメールで行います。
 
-## 三行の要約
+#### 三行の要約
 
 1. 言語モデルを使いながら哲学とゲーム理論を独学している学部生、根本卓哉のプロフィールサイトです。
 2. 公開したものは査読前のプレプリントと道具で、誤りは消さずに正誤表と訂正の記録に残しています。
@@ -235,7 +235,7 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 
 ---
 
-## Papers
+✴︎Papers✴︎
 
 いずれも査読前です。哲学の三篇は全文と PDF を [autonomy-and-self-cultivation](https://github.com/cpsbvbng26-dotcom/autonomy-and-self-cultivation) に、Trinity-Infinity の三篇は [trinity-infinity](https://github.com/cpsbvbng26-dotcom/trinity-infinity) に置いています。史料ノートを含め、DOI のあるものは Zenodo が正です。
 
@@ -265,7 +265,7 @@ Trinity-Infinity の三篇は、論文ではなく、数学的な試みとして
 
 ---
 
-## Works
+✴︎Works✴︎
 
 | リポジトリ | 内容 | ライセンス | DOI |
 | --- | --- | --- | --- |
@@ -399,7 +399,7 @@ Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 
 
 ---
 
-## Links
+✴︎Links✴︎
 
 <details>
 <summary>外部のプロフィールと記事（正は ORCID と Zenodo である）</summary>
