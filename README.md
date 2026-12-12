@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="favicon.svg" alt="根本卓哉" width="120">
+<img src="favicon.svg" alt="根本卓哉" width="168">
 
 # 根本卓哉 / Takuya Nemoto
 
