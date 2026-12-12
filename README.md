@@ -1,8 +1,22 @@
 <div align="center">
 
+<img src="favicon.svg" alt="根本卓哉" width="120">
+
 # 根本卓哉 / Takuya Nemoto
 
 種類：プロジェクト　状態：運営中
+
+<sub>コンピュータサイエンス・人工知能の学習記録</sub>
+
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1406--0547-A6CE39?style=for-the-badge)](https://orcid.org/0009-0000-1406-0547) [![Site](https://img.shields.io/badge/Site-cpsbvbng26--dotcom.vercel.app-24292F?style=for-the-badge)](https://cpsbvbng26-dotcom.vercel.app/)
+
+[![検査](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/actions/workflows/verify.yml/badge.svg)](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/actions/workflows/verify.yml)
+
+**日本語** ｜ [English](README.en.md)
+
+</div>
+
+---
 
 #### 政治的な立場の分析（Claude による推定）
 
@@ -74,18 +88,6 @@
 研究とは別に、自分で創った創作武術の頁を [tenki-kenri-ryu.vercel.app](https://tenki-kenri-ryu.vercel.app/) に置いています。暴力を推奨するものではなく、どの流派とも団体とも関係がありません。
 
 家系、学歴の経緯、日課、暮らし向き、モットー、暫定の IQ は、[来歴と暮らし](docs/personal.md)の頁に移しました。
-
-<sub>コンピュータサイエンス・人工知能の学習記録</sub>
-
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1406--0547-A6CE39?style=for-the-badge)](https://orcid.org/0009-0000-1406-0547) [![Site](https://img.shields.io/badge/Site-cpsbvbng26--dotcom.vercel.app-24292F?style=for-the-badge)](https://cpsbvbng26-dotcom.vercel.app/)
-
-[![検査](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/actions/workflows/verify.yml/badge.svg)](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/actions/workflows/verify.yml)
-
-**日本語** ｜ [English](README.en.md)
-
-</div>
-
----
 
 <details>
 <summary><b>自己紹介・経歴・修得した科目</b></summary>
@@ -595,17 +597,19 @@ img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'
 
 ✴︎Tools & Disclosure✴︎
 
-このリポジトリは [Claude Code](https://claude.com/claude-code) を使って書いています。監査には [Grok](https://grok.com) を使いました。
+このリポジトリは [Claude Code](https://claude.com/claude-code) を使って書いています。監査と法的リスクの管理には [Grok](https://grok.com) を使いました。GitHub内の意匠の整備には Muse を使いました。
 
 言語モデルの使い方を、全リポジトリで同じ形の表にしています。
 
 | 道具 | 使ったところ | 確かめた人 |
 | --- | --- | --- |
 | Claude Code（Anthropic） | サイトの実装、検査のスクリプト、記録と README の文 | 著者 |
-| Grok（xAI） | 監査、公開する文の言い回しの候補 | 著者 |
+| Grok（xAI） | 監査、公開する文の言い回しの候補、法的リスクの管理 | 著者 |
+| Muse（Meta） | GitHub内の意匠の整備 | 著者 |
 
 [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?style=for-the-badge)](https://claude.com/claude-code)
 [![Assisted by Grok](https://img.shields.io/badge/Assisted%20by-Grok-4B5563?style=for-the-badge)](https://grok.com)
+[![Styled by Muse](https://img.shields.io/badge/Styled%20by-Muse-0082FB?style=for-the-badge)](https://muse.ai)
 
 <details>
 <summary>制作過程の記録</summary>
