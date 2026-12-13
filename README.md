@@ -81,7 +81,7 @@
 
 独学で、言語モデル（LLM）の助けを借りながら、哲学とゲーム理論を研究しています。博士号を取得したあとは、実存哲学を専門にする計画です。現在、ZEN大学 知能情報社会学部 知能情報社会学科の学生です。2024 年 10 月頃から、個人事業主として働いています。SSRN と PhilArchive に査読前の論文を置き、OSS を公開し、[ROAR](https://roar.eprints.org/27422/)（サウサンプトン大学のオープンアクセス・リポジトリ登録簿）に掲載され、[CORE](https://core.ac.uk/data-providers/27777)（英国のオープン大学のオープンアクセス論文の索引）にデータ提供元として登録された [Sophaxis](https://sophaxis.vercel.app/) を運営しています。Claude 愛好家であり、Claude Code 愛好家です。
 
-主な活動の場は、GitHub・SSRN・PhilArchive・Figshare・OSF です。aiXiv.science では、公式審査を経た論文が 1 篇あります。aiXiv.science は、その審査を言語モデルの多数決と説明しています。この稿を誰が審査したかは、確かめていません。ここでは、この審査を査読とはみなしません。学術誌・学会の査読でもありません。
+主な活動の場は、GitHub・SSRN・PhilArchive・Figshare・OSF です。aiXiv.science では、場の公式審査を経た論文が 1 篇あります。場は、その審査を言語モデルの多数決と説明しています。この稿を誰が審査したかは、確かめていません。ここでは、この審査を査読ではないものとして数えます。学術誌・学会の査読でもありません。
 
 公開したものの誤りは、消さずに正誤表と[訂正の記録](https://github.com/cpsbvbng26-dotcom/self-correction)に残しています。
 
@@ -597,7 +597,7 @@ img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'
 
 ## Tools & Disclosure
 
-このリポジトリは [Claude Code](https://claude.com/claude-code) を使って書いています。監査と法的リスクの管理には [Grok](https://grok.com) を使いました。GitHub内の意匠の整備には Muse を使いました。
+このリポジトリは [Claude Code](https://claude.com/claude-code) を使って書いています。監査と法的リスクの管理には [Grok](https://grok.com) を使いました。GitHub 内の意匠の整備には Muse を使いました。
 
 言語モデルの使い方を、全リポジトリで同じ形の表にしています。
 
@@ -605,7 +605,7 @@ img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'
 | --- | --- | --- |
 | Claude Code（Anthropic） | サイトの実装、検査のスクリプト、記録と README の文 | 著者 |
 | Grok（xAI） | 監査、公開する文の言い回しの候補、法的リスクの管理 | 著者 |
-| Muse（Meta） | GitHub内の意匠の整備 | 著者 |
+| Muse（Meta） | GitHub 内の意匠の整備 | 著者 |
 
 [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?style=for-the-badge)](https://claude.com/claude-code)
 [![Assisted by Grok](https://img.shields.io/badge/Assisted%20by-Grok-4B5563?style=for-the-badge)](https://grok.com)
