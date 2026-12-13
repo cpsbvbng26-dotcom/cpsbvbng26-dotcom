@@ -6488,9 +6488,16 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
 {
   /* 二。マージの本文の二行。開示の無いマージを数える検査（5 の上）は Co-authored-by だけを見ていた。
    * Claude-Session の行の欠けも数え、十では欠けたマージが同じ 63 件であること、十の外の三つでは、
-   * Claude の二行の無いマージが、ラベル record でワークフローが記したもの（作者が github-actions[bot]）だけであることを見る。 */
+   * Claude の二行の無いマージが、ラベル record でワークフローが記したもの（作者が github-actions[bot]）だけであることを見る。
+   * 2026-12-12 に、Muse（Meta）が README の意匠を整え、cps に 4 件のマージが入った。本文は Styled-by: Muse と Co-Authored-By: Muse の二行で
+   * 開示している。Claude の作業ではないので Claude の二行は付かない。この二行の組を Muse の開示として数え、欠けには入れない。
+   * 片方だけでは開示として数えない。数えるのは、十の中の次の 4 件の hash だけに限る。組を持つ新しいマージや、十の外のマージは、
+   * これまでどおり Claude の二行（外では record のワークフローの印）を求める。 */
+  const MUSE_HASH = new Set(['ba20b93260467174b53b6f5d29a136a1f16734e8', 'cf6caf72206546c09e6d3606c3f697be21d60754',
+    '4f86dfc4c24da51fc6a66d95efda3082fa18a980', '17c7049c270ce85f38e8576e07f55a4e58d8d83a']);
   const BOT = 'github-actions[bot]';
-  const 欠け = (rows) => rows.filter((r) => !/^Co-authored-by: Claude /mi.test(r.body) || !/^Claude-Session: https:\/\/claude\.ai\/code\/session_/m.test(r.body));
+  const Muse = (r) => MUSE_HASH.has(r.h) && /^Styled-by: Muse$/m.test(r.body) && /^Co-authored-by: Muse$/mi.test(r.body);
+  const 欠け = (rows) => rows.filter((r) => !Muse(r) && (!/^Co-authored-by: Claude /mi.test(r.body) || !/^Claude-Session: https:\/\/claude\.ai\/code\/session_/m.test(r.body)));
   const 開示なし = (rows) => rows.filter((r) => !/^Co-authored-by: /mi.test(r.body));
   const 読む = (repo) => {
     try {
@@ -6517,6 +6524,10 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
   const 壊し = [
     ['十に Session の行の無いマージを足す', 足す(十, 'cpsbvbng26-dotcom', { h: 'f'.repeat(40), an: 'Claude', body: 'Merge pull request #1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n' }), 外],
     ['十の外に開示の無いマージを足す', 十, 足す(外, 'deposit-check', { h: 'e'.repeat(40), an: 'Claude', body: 'Merge pull request #1\n' })],
+    ['十に、Styled-by: Muse だけで Co-Authored-By の無いマージを足す', 足す(十, 'cpsbvbng26-dotcom', { h: 'c'.repeat(40), an: 'someone', body: 'Merge pull request #1\n\nStyled-by: Muse\n' }), 外],
+    ['十に、Muse の二行の組を持つ新しいマージ（4 件の外の hash）を足す', 足す(十, 'cpsbvbng26-dotcom', { h: 'a'.repeat(40), an: 'someone', body: 'Merge pull request #1\n\nStyled-by: Muse\nCo-Authored-By: Muse\n' }), 外],
+    ['十の外に、Muse の二行の組を持つマージを足す', 十, 足す(外, 'sophaxis', { h: '9'.repeat(40), an: 'someone', body: 'Merge pull request #1\n\nStyled-by: Muse\nCo-Authored-By: Muse\n' })],
+    ['十に、Co-Authored-By: Muse だけで Styled-by の無いマージを足す', 足す(十, 'cpsbvbng26-dotcom', { h: 'b'.repeat(40), an: 'someone', body: 'Merge pull request #1\n\nCo-Authored-By: Muse\n' }), 外],
     ['十の外に、人が bot の行だけで記したマージを足す', 十, 足す(外, 'sophaxis', { h: 'd'.repeat(40), an: 'someone', body: 'x (#1)\n\nRecorded at the operator\'s label `record`, after the checks below passed on the merged result.\n\nCo-authored-by: ' + BOT + ' <x>\n' })],
   ];
   const 通った = 壊し.filter(([, a, b]) => 問題(a, b).length === 0).map(([n]) => n);
@@ -6608,9 +6619,10 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
 }
 
 {
-  /* 六。README（日英）の修了証の節が名乗る件数（決めごと 5）。群ごとの見出しの数と合計を、その下に並ぶバッジの行から数える。 */
+  /* 六。README（日英）の修了証の節が名乗る件数（決めごと 5）。群ごとの見出しの数と合計を、その下に並ぶバッジの行から数える。
+   * 2026-12-12 に、Muse（Meta）が節の名を「✴︎Credentials✴︎」から見出し「## Credentials」に替えた。錨はその見出しの行にした。 */
   const 問題 = (t, en) => {
-    const i = t.indexOf('✴︎Credentials✴︎'), j = i < 0 ? -1 : t.indexOf('</details>', i);
+    const i = t.indexOf('\n## Credentials\n'), j = i < 0 ? -1 : t.indexOf('</details>', i);
     if (i < 0 || j < 0) return ['修了証の節が無い'];
     const sec = t.slice(i, j);
     const 見出し = en ? /^\*\*([^*]+)\*\* \((\d+)\)$/gm : /^\*\*([^*]+)\*\*（(\d+) 件）$/gm;
@@ -6639,6 +6651,7 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
     問題(en.replace('<summary>33 certificates and open badges', '<summary>32 certificates and open badges'), true),
     問題(en.replace('**edX** (5)', '**edX** (4)'), true),
     問題(ja.replace(/\n\[!\[ER22\.1x[^\n]*\n/, '\n'), false),
+    問題(ja.replace('\n## Credentials\n', '\n## Credential\n'), false),
   ];
   check('壊して確かめる：群の件数・合計・英語の群・バッジの行を動かすと落ちる（' + 壊し.filter((b) => b.length).length + ' / ' + 壊し.length + '）', 壊し.every((b) => b.length > 0), '');
 }
@@ -8079,8 +8092,8 @@ console.log('\n13p. 2026-12-05：名乗り「平和活動家」は、README（�
   };
   const ja = read('cpsbvbng26-dotcom', 'README.md') || '';
   const en = read('cpsbvbng26-dotcom', 'README.en.md') || '';
-  const 見ja = '#### 大谷恒（海軍少佐）の曾孫として';
-  const 見en = '#### As a great-grandson of Otani Tsune (Lieutenant Commander, Imperial Japanese Navy)';
+  const 見ja = '## 大谷恒（海軍少佐）の曾孫として';
+  const 見en = '## As a great-grandson of Otani Tsune (Lieutenant Commander, Imperial Japanese Navy)';
   const 合う = (t, 見) => { const r = 節の外(t, 見); return r.内 && !r.外; };
   check('README（日英）で、平和活動家の名乗りが曾孫の節の中にだけある', 合う(ja, 見ja) && 合う(en, 見en));
   const 自 = read('cpsbvbng26-dotcom', 'CLAUDE.md') || '';
