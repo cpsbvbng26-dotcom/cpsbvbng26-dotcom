@@ -6489,12 +6489,15 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
   /* 二。マージの本文の二行。開示の無いマージを数える検査（5 の上）は Co-authored-by だけを見ていた。
    * Claude-Session の行の欠けも数え、十では欠けたマージが同じ 63 件であること、十の外の三つでは、
    * Claude の二行の無いマージが、ラベル record でワークフローが記したもの（作者が github-actions[bot]）だけであることを見る。
-   * 2026-12-12 に、Muse（Meta）が README の意匠を整え、cps で 4 件をマージした。本文は Styled-by: Muse と Co-Authored-By: Muse の二行で
+   * 2026-12-12 に、Muse（Meta）が README の意匠を整え、cps に 4 件のマージが入った。本文は Styled-by: Muse と Co-Authored-By: Muse の二行で
    * 開示している。Claude の作業ではないので Claude の二行は付かない。この二行の組を Muse の開示として数え、欠けには入れない。
-   * 片方だけでは開示として数えない。 */
+   * 片方だけでは開示として数えない。数えるのは、十の中の次の 4 件の hash だけに限る。組を持つ新しいマージや、十の外のマージは、
+   * これまでどおり Claude の二行（外では record のワークフローの印）を求める。 */
+  const MUSE_HASH = new Set(['ba20b93260467174b53b6f5d29a136a1f16734e8', 'cf6caf72206546c09e6d3606c3f697be21d60754',
+    '4f86dfc4c24da51fc6a66d95efda3082fa18a980', '17c7049c270ce85f38e8576e07f55a4e58d8d83a']);
   const BOT = 'github-actions[bot]';
-  const Muse = (b) => /^Styled-by: Muse$/m.test(b) && /^Co-authored-by: Muse$/mi.test(b);
-  const 欠け = (rows) => rows.filter((r) => !Muse(r.body) && (!/^Co-authored-by: Claude /mi.test(r.body) || !/^Claude-Session: https:\/\/claude\.ai\/code\/session_/m.test(r.body)));
+  const Muse = (r) => MUSE_HASH.has(r.h) && /^Styled-by: Muse$/m.test(r.body) && /^Co-authored-by: Muse$/mi.test(r.body);
+  const 欠け = (rows) => rows.filter((r) => !Muse(r) && (!/^Co-authored-by: Claude /mi.test(r.body) || !/^Claude-Session: https:\/\/claude\.ai\/code\/session_/m.test(r.body)));
   const 開示なし = (rows) => rows.filter((r) => !/^Co-authored-by: /mi.test(r.body));
   const 読む = (repo) => {
     try {
@@ -6522,6 +6525,8 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
     ['十に Session の行の無いマージを足す', 足す(十, 'cpsbvbng26-dotcom', { h: 'f'.repeat(40), an: 'Claude', body: 'Merge pull request #1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n' }), 外],
     ['十の外に開示の無いマージを足す', 十, 足す(外, 'deposit-check', { h: 'e'.repeat(40), an: 'Claude', body: 'Merge pull request #1\n' })],
     ['十に、Styled-by: Muse だけで Co-Authored-By の無いマージを足す', 足す(十, 'cpsbvbng26-dotcom', { h: 'c'.repeat(40), an: 'someone', body: 'Merge pull request #1\n\nStyled-by: Muse\n' }), 外],
+    ['十に、Muse の二行の組を持つ新しいマージ（4 件の外の hash）を足す', 足す(十, 'cpsbvbng26-dotcom', { h: 'a'.repeat(40), an: 'someone', body: 'Merge pull request #1\n\nStyled-by: Muse\nCo-Authored-By: Muse\n' }), 外],
+    ['十の外に、Muse の二行の組を持つマージを足す', 十, 足す(外, 'sophaxis', { h: '9'.repeat(40), an: 'someone', body: 'Merge pull request #1\n\nStyled-by: Muse\nCo-Authored-By: Muse\n' })],
     ['十に、Co-Authored-By: Muse だけで Styled-by の無いマージを足す', 足す(十, 'cpsbvbng26-dotcom', { h: 'b'.repeat(40), an: 'someone', body: 'Merge pull request #1\n\nCo-Authored-By: Muse\n' }), 外],
     ['十の外に、人が bot の行だけで記したマージを足す', 十, 足す(外, 'sophaxis', { h: 'd'.repeat(40), an: 'someone', body: 'x (#1)\n\nRecorded at the operator\'s label `record`, after the checks below passed on the merged result.\n\nCo-authored-by: ' + BOT + ' <x>\n' })],
   ];
