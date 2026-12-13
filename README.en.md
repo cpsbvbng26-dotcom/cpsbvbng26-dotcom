@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="favicon.svg" alt="Takuya Nemoto" width="168">
+<img src="favicon.svg" alt="A crest of a dragon and a sword" width="168">
 
 # Takuya Nemoto / 根本卓哉
 

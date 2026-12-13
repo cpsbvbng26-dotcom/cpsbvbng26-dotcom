@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="favicon.svg" alt="根本卓哉" width="168">
+<img src="favicon.svg" alt="竜と剣の紋章" width="168">
 
 # 根本卓哉 / Takuya Nemoto
 
@@ -69,7 +69,7 @@
 対面では会いません。文書かオンラインの通話で行い、形式と日時は相談して決めます。
 対話は録音せず、公開もしません。
 申し込みは [GitHub の issue](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/issues/new/choose) で受けます。issue は公開されます。
-申し込みの issue に書くのは、呼び名と話したい題だけで十分です。家族や故人のことを書く必要はありません。日時の相談は、ORCID の記録にあるメールで行います。
+申し込みの issue に書くのは、呼び名と、話したい題だけで足ります。家族や故人のことは、issue には書かずに済みます。日時の相談は、ORCID の記録にあるメールで行います。
 
 #### 三行の要約
 
