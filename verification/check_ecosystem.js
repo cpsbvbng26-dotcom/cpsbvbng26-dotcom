@@ -4966,7 +4966,7 @@ console.log('\n12x. 運営理念・声明：頁と写しと README が同じ文�
     ['短い節の弁護士の確認の文から「現在」を外す（全部の README を同じに直しても）', Object.assign({}, x, { canon: x.canon.map((l) => l.replace('声明と免責事項は、現在、弁護士', '声明と免責事項は、弁護士')),
       rm: Object.fromEntries(Object.entries(x.rm).map(([r, v]) => [r, v === null ? v : v.replace('声明と免責事項は、現在、弁護士', '声明と免責事項は、弁護士')])) })],
     ['ドイツ語のトップの頁の在籍から時の印を外す', wf('index.de.html', 'Derzeit eingeschrieben an der', 'Eingeschrieben an der')],
-    ['README の紹介の在籍から「現在」を外す', wf('README.md', '計画です。現在、ZEN大学', '計画です。ZEN大学')],
+    ['README の紹介の在籍から「現在」を外す', wf('README.md', '研究しています。現在、ZEN大学', '研究しています。ZEN大学')],
     ['英語の README の自己紹介の在籍から currently を外す', wf('README.en.md', 'I am currently enrolled at ZEN University', 'I am enrolled at ZEN University')],
     ['名刺の頁の在籍から「現在」を外す', wf('card.html', '現在、ZEN大学', 'ZEN大学')],
     ['docs/collaboration.md の在籍から「現在」を外す', wf('docs/collaboration.md', '現在、ZEN大学', 'ZEN大学')],
