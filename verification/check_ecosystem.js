@@ -7450,7 +7450,7 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
         '私は、国民民主党の本部登録ファンです。', '党の名は、著者が公開すると決めて書いています。', '政治についての見解は、個人情報保護法でいう「信条」に当たりえます。',
         '党の政策に近い結論は、学術の形をとった政治的な支持に読めます。', 'ほかの党や今の制度への批判は、支持する党を守る議論に読めます。',
         'そうなった時点で、この利益相反は中程度になります。', '大学の名は、この記録には書きません。',
-        '私自身の道は、いまのオンラインの学習、その先のオンラインの博士課程（応用オントロジー）と、経営学修士（MBA）です。',
+        '私自身の道は、いまのオンラインの学習と、個人事業主としての仕事です。', '2026-12-14 に、オンラインの博士課程と経営学修士（MBA）の目標を外しました。',
         '褒めれば、単位・推薦・卒業を与える側へのへつらいに見えます。', '批判すれば、不利益を恐れて弱めたのではないかと疑われます。',
         '党と大学が重なると、弱いもの同士が中程度になります。', 'これらの主題を書くときは、開示を冒頭に置きます。', '事実と評価を分けます。',
         '在籍する大学やオンラインの学位についての一般的な評価を、研究としては書きません。', 'Sophaxis の除外は、氣の原理の主題にだけ掛かります。'],
@@ -7469,7 +7469,7 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
         "A political view can be a creed (「信条」) under Japan's Act on the Protection of Personal Information.",
         "A conclusion close to the party's policy can read as political endorsement in academic dress.", 'Criticism of other parties or of present institutions can read as a defence of the party I support.',
         'At that point this conflict of interest is of medium strength.', 'The name of the university is not written in this record.',
-        'My own path is online study now, then an online doctorate in Applied Ontology and a Master of Business Administration (MBA).',
+        'My own path is online study now and work as a sole proprietor.', 'On 2026-12-14 the aims of an online doctorate and of a Master of Business Administration (MBA) were dropped.',
         'Praise can look like flattery of those who grant credits, recommendations and graduation.', 'Criticism may be suspected of having been softened for fear of a disadvantage.',
         'Where the party and the university overlap, weak and weak become medium.', 'When I write on these subjects, the disclosure comes first.', 'Facts and evaluation are kept apart.',
         'No general evaluation of the university where I am enrolled, or of online degrees, is written as research.', 'The exclusion on Sophaxis applies only to the principle of ki.'],
@@ -7492,10 +7492,12 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
         /* 在籍する大学の名は書かない（大学は名を伏せて挙げる）。 */
         if (t.indexOf('ZEN') >= 0) bad.push(利[l] + ' に在籍する大学の名');
       }
-      /* 記録が書く道（オンラインの博士課程、経営学修士）は、README の目標の表にあるものだけである。2026-12-11 に OMSCS をやめ、経営学修士に替えた（利用者が決めた）。 */
-      if (x.rj.indexOf('| 経営学修士（MBA）を取得すること |') < 0
-          || x.rj.indexOf('University at Buffalo のオンライン博士課程') < 0
-          || x.re.indexOf('| To earn a Master of Business Administration (MBA) |') < 0 || x.re.indexOf('University at Buffalo’s online doctoral program') < 0) bad.push('記録が書く道が README の目標に無い');
+      /* 記録が書く道は、README の目標の表と合っていること。2026-12-11 に OMSCS をやめ、経営学修士に替えた（利用者が決めた）。
+       * 2026-12-14 に、博士課程と経営学修士の目標も外した（利用者が決めた）。目標は個人事業主の一つで、外した二つは表に戻っていないこと。 */
+      if (x.rj.indexOf('| 個人事業主として、質を重視した案件のみを受注して生計を立てること |') < 0
+          || x.rj.indexOf('| 経営学修士（MBA）を取得すること |') >= 0 || x.rj.indexOf('University at Buffalo') >= 0
+          || x.re.indexOf('| To earn a living as a sole proprietor, taking on only work chosen for its quality |') < 0
+          || x.re.indexOf('| To earn a Master of Business Administration (MBA) |') >= 0 || x.re.indexOf('University at Buffalo') >= 0) bad.push('記録が書く道が README の目標と合わない');
       if (x.通算 === null) bad.push('独我流の頁の通算の年数が読めない');
       if (['<p>心身統一合氣道 五級<span>', '<p>心身統一道 初級<span>', '氣の原理を日常で実践活用し得ることを認める'].some((s) => x.cv.indexOf(s) < 0)) bad.push('記録が指す CV の級が無い');
       if (x.rj.indexOf('(docs/conflicts-of-interest.md)') < 0 || x.re.indexOf('(docs/conflicts-of-interest.en.md)') < 0) bad.push('README から辿れない');
@@ -7592,7 +7594,7 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
       ['別の言語モデルの分析だという断りを外す', 利替('en', 'Its points come from an analysis by another language model (Muse) that the author passed on.', '')],
       ['支持の向きの片方を外す', 利替('ja', 'ほかの党や今の制度への批判は、支持する党を守る議論に読めます。', '')],
       ['Sophaxis の除外を広げる', 利替('en', 'The exclusion on Sophaxis applies only to the principle of ki.', 'The exclusion on Sophaxis applies to these subjects too.')],
-      ['README の目標から経営学修士が消える', 利替('rj', '| 経営学修士（MBA）を取得すること |', '| 修士号を取得すること |')],
+      ['README の目標に経営学修士が戻る', 利替('rj', '| 個人事業主として、質を重視した案件のみを受注して生計を立てること |', '| 経営学修士（MBA）を取得すること | 修士号が授与された時 | 未達成 |\n| 個人事業主として、質を重視した案件のみを受注して生計を立てること |')],
       ['2026-11-23 の節を外す（日）', 利替('ja', '\n## 2026-11-23 に検討したこと\n', '\n## 別の節\n')],
       ['2026-11-23 の節を眠っている利益相反のあとへ動かす（英）', 利替('en', /(\n## Considered on 2026-11-23\n[\s\S]*?)(\n## Dormant conflicts of interest[\s\S]*)$/, (m, a, b) => b + a)],
       ['「危ない」の引用を外す（英）', 利替('en', 'The author judged the legal risk to be too high (「危ない」).', 'The author judged the legal risk to be too high.')],
