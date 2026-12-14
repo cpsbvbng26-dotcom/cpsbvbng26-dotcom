@@ -195,8 +195,8 @@ I am not on the university's staff, and I have no role in promoting it.
 What I record about the university is fact: the credits earned, the requirements, and the preparation of applications.
 
 It wakes when I evaluate that university, or the value of online degrees in general.
-My own path is online study now and work as a sole proprietor.
-On 2026-12-14 the aims of an online doctorate and of a Master of Business Administration (MBA) were dropped.
+My own path is online study now, a Master of Business Administration (MBA) and work as a sole proprietor.
+On 2026-12-14 the aim of an online doctorate was dropped.
 
 The pull runs both ways.
 Praise can look like flattery of those who grant credits, recommendations and graduation.

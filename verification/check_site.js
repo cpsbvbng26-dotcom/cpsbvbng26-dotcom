@@ -1777,74 +1777,75 @@ section('10.59 自己紹介が名乗っていること');
        落ち.length === 0, 落ち.length ? 落ち.join(' / ') : '五言語と README 二つ');
   }
 
-  /* **眼中は一つ。**2026-12-14 に、利用者が博士号と経営学修士（MBA）の目標を外した。
+  /* **眼中は一つ。**2026-12-14 に、利用者が博士号の目標を外した。
+   * 同じ日に、経営学修士（MBA）もいったん外し、利用者が残すと決め直した。MBA は個人事業主への途上に置く。
    * それまでは、眼中を二つ（博士号の道と個人事業主）と書き、学会と賞と修士号を、その途上に置いていた
    *（2026-11-19 に OMSCS の修士号、2026-12-11 に経営学修士に替えた）。
-   * 新しい形は「眼中にあるのは一つ」と「外した日」の二つで、七つの面に一字一句で置く。
-   * 前の形（途上の一文・二つが三つに増えていないという一文・修士号の出願の準備）が一つの面にでも残れば落ちる。 */
+   * 新しい形は「眼中にあるのは一つ」「MBA は途上」「一つが二つに増えていない」「外した日」の四つで、七つの面に一字一句で置く。
+   * 前の形（二つ目への途上・二つが三つに増えていない・まず学士号・MBA ごと外したと読む文）が一つの面にでも残れば落ちる。
+   * **途上だと書いておかないと、眼中にないと言った一つが二つに増える。** */
   {
     const 一つ = {
-      'index.html': ['眼中にあるのは一つだけです。個人事業主として質を重視した案件のみを受注して生計を立てることです。', '2026-12-14 に、博士号と経営学修士（MBA）の目標を外しました。'],
-      'index.en.html': ['Only one thing is in view</b>: earning a living as a sole proprietor who takes on only work chosen for its quality.', 'On 2026-12-14 the aims of a doctorate and of a Master of Business Administration (MBA) were dropped.'],
-      'index.de.html': ['Nur ein Ziel zählt</b> — als Einzelunternehmer nur nach ihrer Qualität ausgewählte Aufträge anzunehmen und davon zu leben.', 'Am 2026-12-14 wurden die Ziele einer Promotion und eines Master of Business Administration (MBA) aufgegeben.'],
-      'index.fr.html': ['Un seul but est en vue</b> : vivre comme entrepreneur individuel en n’acceptant que des missions choisies pour leur qualité.', 'Le 2026-12-14, les buts d’un doctorat et d’un MBA (master en administration des affaires) ont été abandonnés.'],
-      'index.it.html': ['Un solo obiettivo è in vista</b>: vivere come imprenditore individuale accettando solo incarichi scelti per la loro qualità.', 'Il 2026-12-14 sono stati abbandonati gli obiettivi di un dottorato e di un MBA (master in amministrazione aziendale).'],
-      'README.md': ['眼中にあるのは一つだけです。個人事業主として質を重視した案件のみを受注して生計を立てることです。', '2026-12-14 に、博士号と経営学修士（MBA）の目標を外しました。'],
-      'README.en.md': ['Only one thing is in view: earning a living as a sole proprietor who takes on only work chosen for its quality.', 'On 2026-12-14 the aims of a doctorate and of a Master of Business Administration (MBA) were dropped.'],
+      'index.html': ['眼中にあるのは一つだけです。個人事業主として質を重視した案件のみを受注して生計を立てることです。', '経営学修士（MBA）は、そこに向かう途上にあります。', '修士号は目標の表に載せましたが、眼中の一つが二つに増えたのではありません。', '2026-12-14 に、博士号の目標を外しました。'],
+      'index.en.html': ['Only one thing is in view</b>: earning a living as a sole proprietor who takes on only work chosen for its quality.', 'A Master of Business Administration (MBA) lies on the way to it.', 'The master’s degree is in the table of aims, but only one thing is still in view.', 'On 2026-12-14 the aim of a doctorate was dropped.'],
+      'index.de.html': ['Nur ein Ziel zählt</b> — als Einzelunternehmer nur nach ihrer Qualität ausgewählte Aufträge anzunehmen und davon zu leben.', 'Ein Master of Business Administration (MBA) liegt auf dem Weg dorthin.', 'Der Masterabschluss steht in der Tabelle der Ziele, aber es bleibt bei dem einen Ziel.', 'Am 2026-12-14 wurde das Ziel einer Promotion aufgegeben.'],
+      'index.fr.html': ['Un seul but est en vue</b> : vivre comme entrepreneur individuel en n’acceptant que des missions choisies pour leur qualité.', 'Un MBA (master en administration des affaires) se situe sur le chemin de ce but.', 'Le master figure dans le tableau des buts, mais il n’y a toujours qu’un seul but en vue.', 'Le 2026-12-14, le but d’un doctorat a été abandonné.'],
+      'index.it.html': ['Un solo obiettivo è in vista</b>: vivere come imprenditore individuale accettando solo incarichi scelti per la loro qualità.', 'Un MBA (master in amministrazione aziendale) sta sulla via di quell’obiettivo.', 'Il master è nella tabella degli obiettivi, ma l’obiettivo in vista resta uno solo.', 'Il 2026-12-14 è stato abbandonato l’obiettivo di un dottorato.'],
+      'README.md': ['眼中にあるのは一つだけです。個人事業主として質を重視した案件のみを受注して生計を立てることです。', '経営学修士（MBA）は、そこに向かう途上にあります。', '修士号は目標の表に載せましたが、眼中の一つが二つに増えたのではありません。', '2026-12-14 に、博士号の目標を外しました。'],
+      'README.en.md': ['Only one thing is in view: earning a living as a sole proprietor who takes on only work chosen for its quality.', 'A Master of Business Administration (MBA) lies on the way to it.', 'The master’s degree is in the table of aims, but only one thing is still in view.', 'On 2026-12-14 the aim of a doctorate was dropped.'],
     };
-    const 前 = /向かう途上にあります|眼中の二つが三つに増えたのではありません|まず学士号です|on the way to the second|the two in view have not become three|beginning with a bachelor’s degree|auf dem Weg zum zweiten|nicht drei geworden|zuerst einen Bachelorabschluss|sur le chemin du second|ne sont pas passés à trois|à commencer par une licence|sulla via del secondo|non sono diventati tre|a cominciare da una laurea triennale/;
+    const 前 = /二つ目に向かう途上|眼中の二つが三つに増えた|まず学士号です|on the way to the second|the two in view have not become three|beginning with a bachelor’s degree|auf dem Weg zum zweiten|nicht drei geworden|zuerst einen Bachelorabschluss|sur le chemin du second|ne sont pas passés à trois|à commencer par une licence|sulla via del secondo|non sono diventati tre|a cominciare da una laurea triennale|博士号と経営学修士（MBA）の目標を外しました|aims of a doctorate and of a Master|Ziele einer Promotion und eines|les buts d’un doctorat et d’un MBA|gli obiettivi di un dottorato e di un MBA/;
     const 落ち = [];
     Object.keys(一つ).forEach((f) => {
       const h = read(f);
       一つ[f].forEach((w) => { if (h.indexOf(w) < 0) 落ち.push(f + ' に「' + w + '」'); });
       if (前.test(h)) 落ち.push(f + ' に前の形');
     });
-    ok('眼中は一つ（個人事業主）で、博士号と経営学修士を外した日が七つの面にあり、途上の前の形が無い', 落ち.length === 0,
+    ok('眼中は一つ（個人事業主）で、MBA はその途上、博士号を外した日が七つの面にあり、前の形が無い', 落ち.length === 0,
        落ち.length ? 落ち.join(' / ') : '五言語と README 二つ');
   }
 
-  /* **目標の表は、個人事業主の一行だけ。**2026-12-14 に、博士号（University at Buffalo のオンライン博士課程）と
-   * 経営学修士の行を外した。表の行を数え、残る一行を一字一句で照らす。博士号や修士号の目標が一つの面にでも戻れば落ちる。
+  /* **目標の表は、経営学修士と個人事業主の二行。**2026-12-14 に、博士号（University at Buffalo のオンライン博士課程）の行を外した。
+   * 経営学修士の行は、同じ日にいったん外して戻した。表の行を数え、二行を一字一句で照らす。博士号の目標が一つの面にでも戻れば落ちる。
    * 死後の頁も、目標の博士号を指さず、外したと書く。学位を「博士（学術）」と呼ばない。 */
   {
     const 行 = {
-      ja: ['個人事業主として、質を重視した案件のみを受注して生計を立てること', 'その仕事だけで生計が立った時'],
-      en: ['To earn a living as a sole proprietor, taking on only work chosen for its quality', 'When that work alone pays a living'],
-      de: ['Als Einzelunternehmer nur nach ihrer Qualität ausgewählte Aufträge annehmen und davon leben', 'Wenn allein diese Arbeit den Lebensunterhalt trägt'],
-      fr: ['Vivre comme entrepreneur individuel en n’acceptant que des missions choisies pour leur qualité', 'Quand ce travail seul fait vivre'],
-      it: ['Vivere come imprenditore individuale accettando solo incarichi scelti per la loro qualità', 'Quando quel lavoro da solo basta a vivere'],
+      ja: [['経営学修士（MBA）を取得すること', '修士号が授与された時'], ['個人事業主として、質を重視した案件のみを受注して生計を立てること', 'その仕事だけで生計が立った時']],
+      en: [['To earn a Master of Business Administration (MBA)', 'When the master’s degree is awarded'], ['To earn a living as a sole proprietor, taking on only work chosen for its quality', 'When that work alone pays a living']],
+      de: [['Einen Master of Business Administration (MBA) erwerben', 'Wenn der Masterabschluss verliehen ist'], ['Als Einzelunternehmer nur nach ihrer Qualität ausgewählte Aufträge annehmen und davon leben', 'Wenn allein diese Arbeit den Lebensunterhalt trägt']],
+      fr: [['Obtenir un MBA (master en administration des affaires)', 'Quand le master est délivré'], ['Vivre comme entrepreneur individuel en n’acceptant que des missions choisies pour leur qualité', 'Quand ce travail seul fait vivre']],
+      it: [['Conseguire un MBA (master in amministrazione aziendale)', 'Quando il master è conferito'], ['Vivere come imprenditore individuale accettando solo incarichi scelti per la loro qualità', 'Quando quel lavoro da solo basta a vivere']],
     };
     const 面 = [['index.html', 'ja', 'td'], ['index.en.html', 'en', 'td'], ['index.de.html', 'de', 'td'],
                 ['index.fr.html', 'fr', 'td'], ['index.it.html', 'it', 'td'], ['README.md', 'ja', 'md'], ['README.en.md', 'en', 'md']];
-    const 戻り = /University at Buffalo|Applied Ontology|応用オントロジー|経営学修士（MBA）を取得すること|To earn a Master of Business Administration|博士号が授与された時|When a doctorate is awarded/;
+    const 戻り = /University at Buffalo|Applied Ontology|応用オントロジー|博士号が授与された時|When a doctorate is awarded|Wenn der Doktorgrad verliehen ist|Quand le doctorat est délivré|Quando il dottorato è conferito/;
     const 落ち = [];
     面.forEach(([f, l, k]) => {
       const h = read(f);
-      const [文, 時] = 行[l];
       let 数 = -1;
       if (k === 'td') {
         const i = h.indexOf('<table class="aims-table">'), j = i < 0 ? -1 : h.indexOf('</table>', i);
         数 = i < 0 || j < 0 ? -1 : (h.slice(i, j).match(/<tr><td>/g) || []).length;
-        if (h.indexOf('<td>' + 文 + '</td><td>' + 時 + '</td>') < 0) 落ち.push(f + ' に目標の行');
+        行[l].forEach(([文, 時]) => { if (h.indexOf('<td>' + 文 + '</td><td>' + 時 + '</td>') < 0) 落ち.push(f + ' に目標の行「' + 文.slice(0, 12) + '」'); });
       } else {
         const 見 = l === 'ja' ? '| 目標 | 達成とする時 | 状態 |' : '| Aim | Achieved when | Status |';
         const i = h.indexOf(見);
         if (i >= 0) { const ls = h.slice(i).split('\n'); 数 = 0; for (let k2 = 2; k2 < ls.length && ls[k2].startsWith('|'); k2++) 数++; }
-        if (h.indexOf('| ' + 文 + ' | ' + 時 + ' |') < 0) 落ち.push(f + ' に目標の行');
+        行[l].forEach(([文, 時]) => { if (h.indexOf('| ' + 文 + ' | ' + 時 + ' |') < 0) 落ち.push(f + ' に目標の行「' + 文.slice(0, 12) + '」'); });
       }
-      if (数 !== 1) 落ち.push(f + ' の目標の行が ' + 数);
-      if (戻り.test(h)) 落ち.push(f + ' に博士号か修士号の目標');
+      if (数 !== 2) 落ち.push(f + ' の目標の行が ' + 数);
+      if (戻り.test(h)) 落ち.push(f + ' に博士号の目標');
     });
-    const 死後 = [['notes/afterlife.html', '2026-12-14 に、博士号と経営学修士の目標を外した。'],
-                  ['notes/afterlife.en.html', 'On 2026-12-14 the aims of a doctorate and of a master\'s degree were dropped.']];
+    const 死後 = [['notes/afterlife.html', '2026-12-14 に、博士号の目標を外した。'],
+                  ['notes/afterlife.en.html', 'On 2026-12-14 the aim of a doctorate was dropped.']];
     死後.forEach(([f, w]) => {
       const h = read(f);
       if (h.indexOf(w) < 0) 落ち.push(f + ' に外した日');
       if (/University at Buffalo|応用オントロジー|Applied Ontology/.test(h)) 落ち.push(f + ' に目標の博士号');
       if (h.indexOf('博士（学術）') >= 0) 落ち.push(f + ' に「博士（学術）」');
     });
-    ok('目標の表が個人事業主の一行だけで七つの面にあり、博士号と修士号の目標が無く、死後の頁も外したと書く',
-       落ち.length === 0, 落ち.length ? 落ち.join(' / ') : (面.length + ' 面 × 一行、死後の頁 ' + 死後.length + ' 言語'));
+    ok('目標の表が経営学修士と個人事業主の二行で七つの面にあり、博士号の目標が無く、死後の頁も外したと書く',
+       落ち.length === 0, 落ち.length ? 落ち.join(' / ') : (面.length + ' 面 × 二行、死後の頁 ' + 死後.length + ' 言語'));
   }
 
   /* **「まだ一件もない」は、頁の中だけで完結してしまう。**現状評価の表に同じ
