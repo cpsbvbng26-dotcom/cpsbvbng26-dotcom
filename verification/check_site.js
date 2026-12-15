@@ -1808,18 +1808,20 @@ section('10.59 自己紹介が名乗っていること');
 
   /* **目標の表は、経営学修士と個人事業主の二行。**2026-12-14 に、博士号（University at Buffalo のオンライン博士課程）の行を外した。
    * 経営学修士の行は、同じ日にいったん外して戻した。表の行を数え、二行を一字一句で照らす。博士号の目標が一つの面にでも戻れば落ちる。
-   * 死後の頁も、目標の博士号を指さず、外したと書く。学位を「博士（学術）」と呼ばない。 */
+   * 死後の頁も、目標の博士号を指さず、外したと書く。学位を「博士（学術）」と呼ばない。
+   * 2026-12-16 に、利用者が、経営学修士のあとに時間をかけて取る経営学博士（DBA）を目標に足した。表は三行になる。
+   * DBA の行も一字一句で照らす。外した博士課程（University at Buffalo の応用オントロジー）が戻れば、行の数か名で落ちる。 */
   {
     const 行 = {
-      ja: [['経営学修士（MBA）を取得すること', '修士号が授与された時'], ['個人事業主として、質を重視した案件のみを受注して生計を立てること', 'その仕事だけで生計が立った時']],
-      en: [['To earn a Master of Business Administration (MBA)', 'When the master’s degree is awarded'], ['To earn a living as a sole proprietor, taking on only work chosen for its quality', 'When that work alone pays a living']],
-      de: [['Einen Master of Business Administration (MBA) erwerben', 'Wenn der Masterabschluss verliehen ist'], ['Als Einzelunternehmer nur nach ihrer Qualität ausgewählte Aufträge annehmen und davon leben', 'Wenn allein diese Arbeit den Lebensunterhalt trägt']],
-      fr: [['Obtenir un MBA (master en administration des affaires)', 'Quand le master est délivré'], ['Vivre comme entrepreneur individuel en n’acceptant que des missions choisies pour leur qualité', 'Quand ce travail seul fait vivre']],
-      it: [['Conseguire un MBA (master in amministrazione aziendale)', 'Quando il master è conferito'], ['Vivere come imprenditore individuale accettando solo incarichi scelti per la loro qualità', 'Quando quel lavoro da solo basta a vivere']],
+      ja: [['経営学修士（MBA）を取得すること', '修士号が授与された時'], ['経営学博士（DBA）を、MBA のあと、時間をかけて取得すること', '博士号が授与された時'], ['個人事業主として、質を重視した案件のみを受注して生計を立てること', 'その仕事だけで生計が立った時']],
+      en: [['To earn a Master of Business Administration (MBA)', 'When the master’s degree is awarded'], ['To earn a Doctor of Business Administration (DBA) after the MBA, taking time over it', 'When the doctorate is conferred'], ['To earn a living as a sole proprietor, taking on only work chosen for its quality', 'When that work alone pays a living']],
+      de: [['Einen Master of Business Administration (MBA) erwerben', 'Wenn der Masterabschluss verliehen ist'], ['Nach dem MBA, ohne Eile, einen Doctor of Business Administration (DBA) erwerben', 'Wenn der Doktorgrad verliehen ist'], ['Als Einzelunternehmer nur nach ihrer Qualität ausgewählte Aufträge annehmen und davon leben', 'Wenn allein diese Arbeit den Lebensunterhalt trägt']],
+      fr: [['Obtenir un MBA (master en administration des affaires)', 'Quand le master est délivré'], ['Obtenir, après le MBA et en prenant le temps, un doctorat en administration des affaires (DBA)', 'Quand le doctorat est délivré'], ['Vivre comme entrepreneur individuel en n’acceptant que des missions choisies pour leur qualité', 'Quand ce travail seul fait vivre']],
+      it: [['Conseguire un MBA (master in amministrazione aziendale)', 'Quando il master è conferito'], ['Conseguire, dopo l’MBA e senza fretta, un dottorato in amministrazione aziendale (DBA)', 'Quando il dottorato è conferito'], ['Vivere come imprenditore individuale accettando solo incarichi scelti per la loro qualità', 'Quando quel lavoro da solo basta a vivere']],
     };
     const 面 = [['index.html', 'ja', 'td'], ['index.en.html', 'en', 'td'], ['index.de.html', 'de', 'td'],
                 ['index.fr.html', 'fr', 'td'], ['index.it.html', 'it', 'td'], ['README.md', 'ja', 'md'], ['README.en.md', 'en', 'md']];
-    const 戻り = /University at Buffalo|Applied Ontology|応用オントロジー|博士号が授与された時|When a doctorate is awarded|Wenn der Doktorgrad verliehen ist|Quand le doctorat est délivré|Quando il dottorato è conferito/;
+    const 戻り = /University at Buffalo|Applied Ontology|応用オントロジー|When a doctorate is awarded/;
     const 落ち = [];
     面.forEach(([f, l, k]) => {
       const h = read(f);
@@ -1834,7 +1836,7 @@ section('10.59 自己紹介が名乗っていること');
         if (i >= 0) { const ls = h.slice(i).split('\n'); 数 = 0; for (let k2 = 2; k2 < ls.length && ls[k2].startsWith('|'); k2++) 数++; }
         行[l].forEach(([文, 時]) => { if (h.indexOf('| ' + 文 + ' | ' + 時 + ' |') < 0) 落ち.push(f + ' に目標の行「' + 文.slice(0, 12) + '」'); });
       }
-      if (数 !== 2) 落ち.push(f + ' の目標の行が ' + 数);
+      if (数 !== 3) 落ち.push(f + ' の目標の行が ' + 数);
       if (戻り.test(h)) 落ち.push(f + ' に博士号の目標');
     });
     const 死後 = [['notes/afterlife.html', '2026-12-14 に、博士号の目標を外した。'],
@@ -1845,8 +1847,8 @@ section('10.59 自己紹介が名乗っていること');
       if (/University at Buffalo|応用オントロジー|Applied Ontology/.test(h)) 落ち.push(f + ' に目標の博士号');
       if (h.indexOf('博士（学術）') >= 0) 落ち.push(f + ' に「博士（学術）」');
     });
-    ok('目標の表が経営学修士と個人事業主の二行で七つの面にあり、博士号の目標が無く、死後の頁も外したと書く',
-       落ち.length === 0, 落ち.length ? 落ち.join(' / ') : (面.length + ' 面 × 二行、死後の頁 ' + 死後.length + ' 言語'));
+    ok('目標の表が経営学修士・経営学博士（DBA）・個人事業主の三行で七つの面にあり、外した博士課程の目標が無く、死後の頁も外したと書く',
+       落ち.length === 0, 落ち.length ? 落ち.join(' / ') : (面.length + ' 面 × 三行、死後の頁 ' + 死後.length + ' 言語'));
   }
 
   /* **「まだ一件もない」は、頁の中だけで完結してしまう。**現状評価の表に同じ
