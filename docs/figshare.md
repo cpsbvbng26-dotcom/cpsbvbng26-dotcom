@@ -49,7 +49,7 @@ Figshare で公開された日と、番号が指す記録の中身は、確か�
 
 | 稿 | DOI | 出した日 |
 | --- | --- | --- |
-| A Lean 4 Formalisation of the New Results in the Resolution of the Golden-Window Conjecture: Scope, Assumed Results and Audit | `10.6084/m9.figshare.35335351` | 確かめていない（番号は 2026-12-16 に受け取った） |
+| Lean 4 formalisation of the resolution of the golden-window conjecture (Theorem 3.2(3) and Theorems A–D) | `10.6084/m9.figshare.35335351` | 2026-12-16 |
 
 解決の稿の新しい部分を Lean 4 で形式化したものについて、範囲・axiom・監査・限界を書いた短い技術報告です。
 Lean の束（`lean/` と根の Lean の設定）を添えます。
@@ -63,6 +63,14 @@ DOI を書く段で気づき、2026-12-16 に利用者が、短い稿にして�
 本文は CC BY 4.0、添えるコードは MIT です。
 黄金比の窓の予想の続きにあたります。
 新しい数学の結果は持たないので、篇の数には入れません。
+表の題は、Figshare の記録の題です。
+稿の PDF の題は「A Lean 4 Formalisation of the New Results in the Resolution of the Golden-Window Conjecture: Scope, Assumed Results and Audit」で、記録の題と違います。
+記録の題は、束だけを出す手順のときに用意した題のままです。
+記録の題を直すことは、利用者のアカウントでしかできず、Claude には触れられません。
+公開は 2026-12-16（日本時間。記録の時刻は 2026-12-15T19:31:52Z）です。
+Figshare の API と DataCite で、公開されていること（DataCite の状態は findable）を確かめました。
+上げた二つのファイルは、こちらで作ったものと MD5 まで同じです。
+記録の分類（Categories）の欄は空です。
 
 ## 稿ではない品（2026-11-24）
 
