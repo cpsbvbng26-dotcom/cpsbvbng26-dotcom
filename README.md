@@ -8,7 +8,7 @@
 
 <sub>コンピュータサイエンス・人工知能の学習記録</sub>
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1406--0547-A6CE39?style=for-the-badge)](https://orcid.org/0009-0000-1406-0547) [![Site](https://img.shields.io/badge/Site-cpsbvbng26--dotcom.vercel.app-24292F?style=for-the-badge)](https://cpsbvbng26-dotcom.vercel.app/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1406--0547-24292F?style=for-the-badge)](https://orcid.org/0009-0000-1406-0547) [![Site](https://img.shields.io/badge/Site-cpsbvbng26--dotcom.vercel.app-24292F?style=for-the-badge)](https://cpsbvbng26-dotcom.vercel.app/) [![researchmap](https://img.shields.io/badge/researchmap-takuyanemoto-24292F?style=for-the-badge)](https://researchmap.jp/takuyanemoto) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-profile-24292F?style=for-the-badge)](https://scholar.google.com/citations?user=_HEl3dYAAAAJ&hl=ja) [![SSRN](https://img.shields.io/badge/SSRN-author%20page-24292F?style=for-the-badge)](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=8730280) [![PhilPeople](https://img.shields.io/badge/PhilPeople-profile-24292F?style=for-the-badge)](https://philpeople.org/profiles/takuyanemoto) [![Figshare](https://img.shields.io/badge/Figshare-author-24292F?style=for-the-badge)](https://figshare.com/authors/Takuya_Nemoto/25693617) [![OSF](https://img.shields.io/badge/OSF-profile-24292F?style=for-the-badge)](https://osf.io/phtr4/)
 
 [![検査](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/actions/workflows/verify.yml/badge.svg)](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/actions/workflows/verify.yml)
 
