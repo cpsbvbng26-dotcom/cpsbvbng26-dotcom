@@ -62,6 +62,15 @@
 | `10.5281/zenodo.22335691` | researcher-profile の概念 DOI | 版の DOI は `10.5281/zenodo.22335692`（v1.0.0） |
 | `10.5281/zenodo.22765695` | solitary-school の版の DOI（v1.0.0） | 概念 DOI は `10.5281/zenodo.22765694` |
 | `10.5281/zenodo.23114131` | 「30歳魔法使い」の版の DOI | 概念 DOI は `10.5281/zenodo.23114130` |
+| `10.5281/zenodo.18262622` | Fragmentarian Spiritual Individualism の概念 DOI | 版の DOI は `10.5281/zenodo.22064241` ほか |
+| `10.5281/zenodo.19497268` | Trinity-Infinity Series II の概念 DOI | 版の DOI は `10.5281/zenodo.22058777`（改訂版）ほか |
+| `10.5281/zenodo.19512869` | Trinity-Infinity Series III の概念 DOI | 版の DOI は `10.5281/zenodo.22058964` ほか |
+| `10.5281/zenodo.22335675` | 正義論とアルゴリズムの概念 DOI | 版の DOI は `10.5281/zenodo.22335676` |
+| `10.5281/zenodo.22649053` | errata-check の概念 DOI | 版の DOI は `10.5281/zenodo.22649054`、`10.5281/zenodo.22649899`、`10.5281/zenodo.22685687` |
+
+表の `10.5281/zenodo.18262622` から下の行は、2026-12-16 に足しました。
+OpenAlex がこの概念 DOI で作品を立てており、名寄せの記録（`name-disambiguation.md`）がその番号を挙げるためです。
+同じ日に、DataCite の記録で版の関係（HasVersion）と、作成者の ORCID iD を確かめました。
 
 `10.5281/zenodo.22335691` は、`researcher-profile/README.md` の Software Heritage
 リンクの中に一度だけ出ます。他の六箇所は `22335692` です。
