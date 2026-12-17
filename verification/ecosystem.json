@@ -5874,7 +5874,7 @@
     }
   },
   "十一度目の見落とし": {
-    "_": "2026-11-12 の続き。読むだけの点検を、十一度目に別の手で行い、見落としを直した（直したのは日本時間の 2026-11-13）。一、PhilArchive の NEMFSI（断章論。2026-09-26 に削除を依頼。いまの状態は作業環境から確かめていない）のリンクは、13 のリポジトリのどのファイルでも、削除の依頼の日と語を伴い、構造化データの sameAs にも .zenodo.json・codemeta.json にも入らない。生成もとの papers.json の所在は deletionRequested に依頼の日を持つ。二、三篇がそろって SSRN にあると書く文を置かない。断章論は SSRN に弾かれている。三、Zenodo の史料ノートの四つの記録の作成者の所属の欄は、使わないと決めた語の英訳と同じ値である。欄は作業環境から触れない。記録は語を書き写さず、欄の所在と値の SHA-256 を引く。語は、凍結した紙面の写し（翻刻の著者の行、Sophaxis の要旨の版の注）と記録と検査の表のほかに書かない。2026-12-17 に利用者が求めて、JOSS に出す三つの稿（errata-check、deposit-check、sophaxis）の所属の行だけはこの語の英訳に日本を添えた形とし、許すのはその行と errata-check の検査の表の句だけである。四、直したリポジトリの記録に十一度目の節がそろうこと。",
+    "_": "2026-11-12 の続き。読むだけの点検を、十一度目に別の手で行い、見落としを直した（直したのは日本時間の 2026-11-13）。一、PhilArchive の NEMFSI（断章論。2026-09-26 に削除を依頼。いまの状態は作業環境から確かめていない）のリンクは、13 のリポジトリのどのファイルでも、削除の依頼の日と語を伴い、構造化データの sameAs にも .zenodo.json・codemeta.json にも入らない。生成もとの papers.json の所在は deletionRequested に依頼の日を持つ。二、三篇がそろって SSRN にあると書く文を置かない。断章論は SSRN に弾かれている。三、Zenodo の史料ノートの四つの記録の作成者の所属の欄は、使わないと決めた語の英訳と同じ値である。欄は作業環境から触れない。記録は語を書き写さず、欄の所在と値の SHA-256 を引く。語は、凍結した紙面の写し（翻刻の著者の行、Sophaxis の要旨の版の注）と記録と検査の表のほかに書かない。四、直したリポジトリの記録に十一度目の節がそろうこと。",
     "節": "## 2026-11-12 の続き：十一度目の見落とし",
     "記録": [
       "autonomy-and-self-cultivation",
@@ -5955,36 +5955,6 @@
           "repo": "autonomy-and-self-cultivation",
           "file": "^papers/[^/]+\\.md$",
           "行": "^Takuya Nemoto — {語}$"
-        },
-        {
-          "repo": "errata-check",
-          "file": "^paper\\.md$",
-          "行": "^  - name: {語}, Japan$"
-        },
-        {
-          "repo": "deposit-check",
-          "file": "^paper/paper\\.md$",
-          "行": "^  - name: {語}, Japan$"
-        },
-        {
-          "repo": "sophaxis",
-          "file": "^paper/paper\\.md$",
-          "行": "^  - name: {語}, Japan$"
-        },
-        {
-          "repo": "errata-check",
-          "file": "^tests/check_tool\\.py$",
-          "句": "所属を {語}, Japan の一つ"
-        },
-        {
-          "repo": "errata-check",
-          "file": "^tests/check_tool\\.py$",
-          "句": "- name: {語}, Japan"
-        },
-        {
-          "repo": "errata-check",
-          "file": "^tests/check_tool\\.py$",
-          "句": "所属は {語}, Japan の一つ"
         }
       ],
       "記録": [
