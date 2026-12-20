@@ -358,6 +358,22 @@ PhilPapers は削除を依頼として受け付けるので、まだ消えてい
 Figshare の API と DataCite で、公開されていることを確かめました。
 中身は、golden-window-resolution の `lean/` にあります。
 
+## 審査中の道具の記録（Harvard Dataverse）
+
+errata-check と deposit-check を、Harvard Dataverse に登録しました。
+2026-12-19 に利用者が登録して公開を申請し、番号を渡しました。
+
+| 道具 | DOI | 状態 |
+| --- | --- | --- |
+| errata-check | `10.7910/DVN/B8H39I` | 下書き。審査中で、公開されていない |
+| deposit-check | `10.7910/DVN/OE8SFN` | 下書き。審査中で、公開されていない |
+
+2026-12-21 に、Dataverse の API にどちらも尋ねました。
+どちらも 401 で、鍵なしには読めない下書きのままでした。
+公開されるまでは、番号が解決するかを確かめられません。
+引用には使わず、各リポジトリの README と CITATION.cff にも書きません。
+公開を確かめた日に、ここに書き足します。
+
 ## 研究の系列の外の記録（Zenodo）
 
 研究の系列の外にある、創作のサイトの記録です。
