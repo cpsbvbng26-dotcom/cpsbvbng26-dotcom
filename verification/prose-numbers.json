@@ -3296,6 +3296,18 @@
         "trinity-operator: verification/check_docs.py"
       ]
     ],
+    "trinity-operator/games/g3/README.md": [
+      [
+        " certificate in ",
+        "ways",
+        "trinity-operator: games/g3/check.py"
+      ],
+      [
+        " certificate in ",
+        "ways",
+        "trinity-operator: games/g3/check.py"
+      ]
+    ],
     "trinity-operator/games/README.md": [
       [
         "s at # of the ",
