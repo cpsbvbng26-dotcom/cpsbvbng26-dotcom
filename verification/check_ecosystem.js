@@ -7500,14 +7500,18 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
           || x.re.indexOf('| To earn a living as a sole proprietor, taking on only work chosen for its quality |') < 0
           || x.re.indexOf('| To earn a Master of Business Administration (MBA) |') < 0 || x.re.indexOf('University at Buffalo') >= 0) bad.push('記録が書く道が README の目標と合わない');
       if (x.通算 === null) bad.push('独我流の頁の通算の年数が読めない');
-      if (['<p>心身統一合氣道 五級<span>', '<p>心身統一道 初級<span>', '氣の原理を日常で実践活用し得ることを認める'].some((s) => x.cv.indexOf(s) < 0)) bad.push('記録が指す CV の級が無い');
+      /* 2026-12-21 に、決めごと 19 に従って CV から「武道」の欄を外した（利用者が求めた）。級は、この記録だけが書く。
+       * 記録が級と外した事実を日英で書き、CV に武道の欄も級も戻っていないこと。 */
+      if (['級は、本人の申告で、心身統一合氣道 五級と心身統一道 初級です。', '2026-12-21 に、決めごと 19 に従って、CV から「武道」の欄を外しました。', '級を書くのは、この記録だけです。', '心身統一道 初級は、氣の原理を日常で実践活用し得ることを認める級です。'].some((s) => (x.ja || '').indexOf(s) < 0)
+        || ['As self-reported, my grades are fifth kyu of Shinshin Toitsu Aikido and the first grade (初級) of Shinshin Toitsu Dō (心身統一道).', 'On 2026-12-21 the section 「武道」 was removed from the CV under rule 19.', 'This record is the only place that gives the grades.'].some((s) => (x.en || '').indexOf(s) < 0)) bad.push('記録が級と、CV から武道の欄を外したことを書いていない');
+      if (/id="budo"|>武道<|心身統一合氣道|心身統一道/.test(x.cv)) bad.push('CV に武道の欄か級が戻っている');
       if (x.rj.indexOf('(docs/conflicts-of-interest.md)') < 0 || x.re.indexOf('(docs/conflicts-of-interest.en.md)') < 0) bad.push('README から辿れない');
       /* 2026-11-23 の節。著者は、強い利益相反を開示して氣の原理を客観的な研究の対象にすることを考え（理由は「勿体無い」、
        * 成果は読む側からも書く側からも金を取らないプレプリントサーバーにだけ置く考え）、Claude が団体の会員規約とサイトポリシーを読み、
        * 同じ日に著者が「危ない」として進めないと決めた。2026-11-20 の立場は変わらない。
        * 固めるもの：節が日英にあり、2026-11-20 の節のあと・眠っている利益相反の前にあること。著者の言葉。規約の所在と SHA-256。
        * 会員規約の条（第 13 条の 1・2・3・5 項、第 14 条の（5）、第 17 条）の一字一句。確かめていないという断り。
-       * 指導資格は記録に無いこと（CV の「武道」の欄に指導資格が無いことと突き合わせる）。2026-11-20 の立場が続くこと。
+       * 指導資格は記録に無いこと（記録が挙げる級に指導資格が無く、CV にも指導資格が無いことと突き合わせる）。2026-11-20 の立場が続くこと。
        * 始めていない研究の手立て（事前登録・倫理審査・学術誌・公開の経路）を節に書かないこと。特定のプレプリントサーバーの名を書かないこと。
        * 2026-11-20 の文は改めていないので、その横に「改めました」の注を置かないこと。 */
       const 検の条 = ['> 第１３条 権利帰属',
@@ -7527,7 +7531,7 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
             '著者の求めで、Claude は 2026-11-23（日本時間）に、心身統一合氣道会の規約を読みました。', '附則：2011-04-01 発効、2026-04-01 改定',
             'この定めが元の会員をどこまで縛るかは、確かめていません。', 'この定めが著作権法とどう関わるかも、確かめていません。', '弁護士の確認も受けていません。',
             '著者がいま会員かどうかは、この記録には書きません。', '第 17 条の除名は、会員についての定めです。', 'これは、指導資格者に掛かる規約です。',
-            'CV の「武道」の欄が挙げるのは、心身統一合氣道 五級と心身統一道 初級だけです。', '指導資格は、記録のどこにも書いてありません。',
+            'この記録が挙げる級は、心身統一合氣道 五級と心身統一道 初級だけです。', '指導資格は、記録のどこにも書いてありません。',
             '同じ 2026-11-23 に、この研究を進めないと著者が決めました。', '著者の言葉は「いやぁでもやっぱり危ないね辞めておく」です。',
             '著者は、法の面の危うさを「危ない」と判断しました。', '研究は始めていません。', 'したがって、2026-11-20 の立場はそのまま続きます。',
             '氣の原理は、扱うとしても当事者記録の形に限ります。', '独学の系列にも足しません。', 'Sophaxis にも載せません。'],
@@ -7540,7 +7544,7 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
             'Supplementary provisions: in force from 2011-04-01, revised 2026-04-01',
             'Whether, and how far, this binds a former member was not checked.', 'How it relates to copyright law was not checked either.', 'No lawyer has reviewed it.',
             'Whether the author is a member now is not recorded here.', 'Expulsion under Article 17 concerns members.', 'These rules apply to qualified instructors.',
-            'The section 「武道」 of the CV lists only fifth kyu of Shinshin Toitsu Aikido and the first grade of Shinshin Toitsu Dō.',
+            'The grades given in this record are only fifth kyu of Shinshin Toitsu Aikido and the first grade of Shinshin Toitsu Dō.',
             'No instructor qualification is written anywhere in the records.',
             'On the same day, 2026-11-23, the author decided not to proceed with this research.', "In the author's words: 「いやぁでもやっぱり危ないね辞めておく」.",
             'The author judged the legal risk to be too high (「危ない」).', 'No research has been started.', 'The position of 2026-11-20 therefore continues as it was.',
@@ -7589,7 +7593,9 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
       ['否定の向きを外す', 利替('en', 'A conclusion that denies it would be subject to deference to, or pressure from, the relationship between teacher and student.', '')],
       ['続柄の一語を越える', 利替('ja', '私は、心身統一合氣道を', '父が勧めて、私は心身統一合氣道を')],
       ['README から外す', 利替('re', '(docs/conflicts-of-interest.en.md)', '(docs/governance.md)')],
-      ['CV の級が消える', 利替('cv', '<p>心身統一道 初級<span>', '<p>初級<span>')],
+      ['CV に武道の欄が戻る', 利替('cv', /$/, '\n<section id="budo"><p>心身統一合氣道 五級<span>本人の申告</span></p></section>\n')],
+      ['記録から級の文を外す（日）', 利替('ja', '級は、本人の申告で、心身統一合氣道 五級と心身統一道 初級です。', '')],
+      ['記録から欄を外した事実を外す（英）', 利替('en', 'On 2026-12-21 the section 「武道」 was removed from the CV under rule 19.', '')],
       ['在籍する大学の名を書く', 利替('ja', 'いまは弱いものです。\n私は大学の職員ではなく', 'いまは弱いものです。\n私は ZEN大学の職員ではなく')],
       ['党の名を外す', 利替('ja', '私は、国民民主党の本部登録ファンです。', '私は、ある党の本部登録ファンです。')],
       ['別の言語モデルの分析だという断りを外す', 利替('en', 'Its points come from an analysis by another language model (Muse) that the author passed on.', '')],
@@ -7612,7 +7618,7 @@ console.log('\n13j. 2026-11-20 と 2026-11-23：利益相反の記録（日英�
       ['特定のサーバーの名を書く（英）', 利替('en', 'No research has been started.', 'No research has been started.\nThe server considered was arXiv.')],
       ['2026-11-20 の文の横に「改めました」の注を置く（日）', 利替('ja', 'どれかを欠く形では扱いません。\n', 'どれかを欠く形では扱いません。\n\nこの節の一文目は、2026-11-23 に改めました。\n')],
       ['2026-11-20 の立場が続くという文を外す（英）', 利替('en', 'The position of 2026-11-20 therefore continues as it was.', '')],
-      ['指導資格が CV に載る', 利替('cv', '<p>心身統一道 初級<span>', '<p>心身統一合氣道 指導資格<span>2024 年</span></p>\n      <p>心身統一道 初級<span>')],
+      ['指導資格が CV に載る', 利替('cv', /$/, '\n<p>指導資格<span>2024 年</span></p>\n')],
       ['README の行から 2026-11-23 を外す', 利替('rj', '進めないと決めたこと（2026-11-23）', '')],
     ];
     const 利通った = 利壊.filter(([, x]) => 利の問題(x).length === 0).map(([n]) => n);
