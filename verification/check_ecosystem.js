@@ -8243,6 +8243,7 @@ console.log('\n13s. 2026-12-21：研究と道具のリポジトリの行動規�
     if (!原.ja || !原.en) bad.push('原文が無いか、形が違う');
     else {
       for (const [l, a, b] of 置換) { if (原[l].split(a).length !== 2) bad.push('原文に置き換える箇所が一つだけない（' + l + '）'); 原[l] = 原[l].split(a).join(b); }
+      for (const l of ['ja', 'en']) 原[l] = 原[l].replace(/^(#{1,5}) /gm, '#$1 ');
       const 尾 = 原.ja.replace(/\n+$/, '') + '\n\n---\n\n' + 原.en.replace(/\n+$/, '') + '\n';
       if (!coc.endsWith(尾)) bad.push('行動規範の本文が、原文から組み立て直したものと違う');
       const 表 = { 'code_of_conduct.md': m.en, 'code_of_conduct.ja.md': m.ja };
@@ -8275,6 +8276,7 @@ console.log('\n13s. 2026-12-21：研究と道具のリポジトリの行動規�
     ['帰属のライセンスを外す', 替('cpsbvbng26-dotcom:CODE_OF_CONDUCT.md', 'ライセンスは CC BY-SA 4.0 です', 'ライセンスは CC BY 4.0 です')],
     ['窓口を別の連絡先にする', 替('cpsbvbng26-dotcom:CODE_OF_CONDUCT.md', "**email the address on the operator's [ORCID record](" + ORCID + ').**', '**email you@example.com.**')],
     ['報告先の欄を埋めずに戻す', 替('cpsbvbng26-dotcom:CODE_OF_CONDUCT.md', '**運営者の [ORCID の記録](' + ORCID + ')にあるメールアドレス**で報告を受けます。', '**[※ 報告先をここに記入してください。]**に報告してください。')],
+    ['本文の大見出しを戻す', 替('cpsbvbng26-dotcom:CODE_OF_CONDUCT.md', '\n## コントリビューター行動規範 3.0\n', '\n# コントリビューター行動規範 3.0\n')],
     ['依頼の形の文を戻す', 替('cpsbvbng26-dotcom:CODE_OF_CONDUCT.md', 'このライセンスの詳細は、次の URL にあります。', 'このライセンスの詳細は、次の URL を参照してください。')],
     ['PR の雛形に同意の欄を足す', 替('cpsbvbng26-dotcom:' + path.join('.github', 'pull_request_template.md'), '## 言語モデルの利用', '- [ ] 言語モデルに渡すことに同意する / I consent\n\n## 言語モデルの利用')],
     ['SUPPORT.md から言語モデルに渡さない文を外す', 替('cpsbvbng26-dotcom:SUPPORT.md', '運営者のほかの人が書いた issue・コメント・メールは、Claude を含むどの言語モデルにも渡しません。', '')],
