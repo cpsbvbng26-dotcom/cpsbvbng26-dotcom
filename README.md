@@ -279,6 +279,7 @@ Trinity-Infinity の三篇は、論文ではなく、数学的な試みとして
 | [self-correction](https://github.com/cpsbvbng26-dotcom/self-correction) | **自分が公開した主張のうち、誤っていたもの・撤回したもの・直せないものを、一件ずつ消さずに記録する**。いま 114 件。いま立っている主張には覆し方を、直せない項目には理由を書くことを検査で強制する。**識別子は永久に消せない** —— git の履歴を遡り、過去に一度でも載った項目が消えていれば落ちる | MIT | [10.5281/zenodo.24033597](https://doi.org/10.5281/zenodo.24033597) |
 | [naval-gazette-notes](https://github.com/cpsbvbng26-dotcom/naval-gazette-notes) | 史料ノートの翻刻を機械可読にしたデータ。「同」で繰り返された階級を、書かれていたものと引き継いだもので区別している | CC BY 4.0 | [10.5281/zenodo.24034131](https://doi.org/10.5281/zenodo.24034131) |
 | [lean-all-papers](https://github.com/cpsbvbng26-dotcom/lean-all-papers) | 論文の定義と論理の骨組みと、道具の仕様を Lean 4 で形式化したもの。`sorry`・`admit`・独自の axiom は使っていない。示したのは、置いた前提から結論が出ることと反例の模型があることで、主張そのものが正しいことではない | MIT（コード）、CC BY 4.0（文書） | — |
+| [golden-window-resolution](https://github.com/cpsbvbng26-dotcom/golden-window-resolution) | 黄金比の窓の予想を解いた稿の原稿・PDF・検査の台本。改訂版が Hexagon に公開された（[hexagon:2612.04870v1](https://hexagonmath.org/2612.04870v1)、2026-12-21）。モデレーションを通った稿で、査読ではない。凍結した Figshare 版とは本文が同じではない | CC BY 4.0（実装は MIT） | [10.6084/m9.figshare.35050300](https://doi.org/10.6084/m9.figshare.35050300) |
 | [golden-window-palomar](https://github.com/cpsbvbng26-dotcom/golden-window-palomar) | 黄金比の窓の稿の Theorem 3.2(3) を、Mathlib を使って Lean 4 で形式化したもの。Lu–Steiner–Zou の次元の式を明示の仮定に置いている。Palomar Registry に登録した（PALOMAR-2026-12-19-000318）。登録は証明の再生であり、査読ではない | MIT | — |
 
 ---
