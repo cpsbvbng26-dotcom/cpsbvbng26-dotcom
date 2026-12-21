@@ -22,7 +22,9 @@ Having been rated highly inside the school is itself a source of bias.
 
 The same experience is written on other pages.
 [The page on the solitary school](../notes/solitary-school.html) says 7 years in all, in Tochigi.
-The section 「武道」 of [the CV](../cv.html) lists fifth kyu of Shinshin Toitsu Aikido and the first grade (初級) of Shinshin Toitsu Dō (心身統一道), as self-reported.
+As self-reported, my grades are fifth kyu of Shinshin Toitsu Aikido and the first grade (初級) of Shinshin Toitsu Dō (心身統一道).
+On 2026-12-21 the section 「武道」 was removed from the CV under rule 19.
+This record is the only place that gives the grades.
 Fifth kyu was my last promotion in Shinshin Toitsu Aikido.
 The first grade of Shinshin Toitsu Dō is the grade that recognises being able to put the principle of ki into practice in daily life.
 
@@ -141,7 +143,7 @@ Expulsion under Article 17 concerns members.
 
 Claude also read the Rules for Qualified Instructors (指導資格者規約; supplementary provisions: in force from 2016-04-01, revised 2022-04-01).
 These rules apply to qualified instructors.
-The section 「武道」 of the CV lists only fifth kyu of Shinshin Toitsu Aikido and the first grade of Shinshin Toitsu Dō.
+The grades given in this record are only fifth kyu of Shinshin Toitsu Aikido and the first grade of Shinshin Toitsu Dō.
 No instructor qualification is written anywhere in the records.
 
 ### The decision not to proceed
