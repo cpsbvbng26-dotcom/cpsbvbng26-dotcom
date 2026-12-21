@@ -358,6 +358,25 @@ PhilPapers は削除を依頼として受け付けるので、まだ消えてい
 Figshare の API と DataCite で、公開されていることを確かめました。
 中身は、golden-window-resolution の `lean/` にあります。
 
+## 解決の稿の改訂版（Hexagon）
+
+解決の稿を改めた版が、Hexagon に公開されました。
+識別子は `hexagon:2612.04870v1` で、DOI は付いていません。
+
+| 稿 | 所在 |
+| --- | --- |
+| Resolution of the Golden-Window Conjecture and Related Results on β-Transformations with a Hole and on the Trinity-Infinity Series II Game | Hexagon [`hexagon:2612.04870v1`](https://hexagonmath.org/2612.04870v1) |
+
+公開は 2026-12-21 です。
+2026-12-22 に、Hexagon の公開の頁で読みました。
+モデレーションを通った稿で、査読は受けていません。
+モデレーターの求めた直しを入れた、2026 年 12 月の改訂版です。
+上の「別の所在にある同一本文」には入れません。
+Figshare の稿（`10.6084/m9.figshare.35050300`）と、本文が同じではないためです。
+Figshare の稿は凍結したままで、PDF には手を入れていません。
+Hexagon の頁は、文の出どころを「主に言語モデルが書き、一部を人が確かめて理解した」と示しています。
+使った道具として、Claude Code と Lean 4 を挙げています。
+
 ## 削除された道具の記録（Harvard Dataverse）
 
 errata-check と deposit-check を、Harvard Dataverse に登録していました。
