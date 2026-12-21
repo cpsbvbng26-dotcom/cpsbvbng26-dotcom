@@ -8198,6 +8198,95 @@ console.log('\n13r. 2026-12-10：すべてのサイトの点検の節が、判�
   check('壊して確かめる：判定の数・表の判定・残した危険・弁護士の一文・節の題のどれを崩しても落ちる（' + 壊.length + ' 通り）', 合う(全) && 壊.every(Boolean));
 }
 
+console.log('\n13s. 2026-12-21：研究と道具のリポジトリの行動規範・PR の雛形・問い合わせの窓口が、ここの正本と一字一句同じで、行動規範が Contributor Covenant 3.0 の原文どおりで、帰属・窓口・同意の欄の決めを守る');
+{
+  /* 2026-12-21 に利用者が求め、外から関わるための一式をそろえた（docs/community-files.md）。
+   * 一。正本（CODE_OF_CONDUCT.md・SUPPORT.md・.github/pull_request_template.md）があり、置くリポジトリのすべてに一字一句同じ写しがある。
+   * 二。行動規範の本文は、verification/contributor-covenant/ の原文から、決めた置き換えだけで組み立て直したものと同じ。
+   *     原文の SHA-256 は、docs/community-files.md の表と同じ。報告先の欄と書き換えを促す注は残っていない。
+   * 三。帰属（CC BY-SA 4.0・原文の所在・Organization for Ethical Source）と、原文から変えたところを書く。
+   * 四。窓口は SECURITY.md と同じ ORCID の記録で、メールアドレスそのものは書かない（決めごと 9）。
+   * 五。届いた報告・issue を言語モデルに渡さないと書き、PR の雛形に同意の欄が無い（決めごと 17）。 */
+  const 置く = ['cpsbvbng26-dotcom', 'researcher-profile', 'sophaxis', 'errata-check', 'deposit-check', 'self-correction',
+    'autonomy-and-self-cultivation', 'justice-and-algorithms', 'trinity-operator', 'trinity-infinity', 'golden-window-resolution',
+    'golden-window-palomar', 'lean-all-papers', 'site-legal-risk', 'boys-school-philosophy', 'naval-gazette-notes',
+    'research-collaboration', 'verification-hub', 'trinity-ii-game', 'submission-templates', 'legal-and-governance',
+    'reading-ledger', 'social-data-experiments'];
+  const F = ['CODE_OF_CONDUCT.md', 'SUPPORT.md', path.join('.github', 'pull_request_template.md')];
+  const CV = path.join('verification', 'contributor-covenant');
+  const 今 = { ja: read('cpsbvbng26-dotcom', path.join(CV, 'code_of_conduct.ja.md.txt')), en: read('cpsbvbng26-dotcom', path.join(CV, 'code_of_conduct.md.txt')),
+    doc: read('cpsbvbng26-dotcom', path.join('docs', 'community-files.md')), sec: read('cpsbvbng26-dotcom', 'SECURITY.md') };
+  置く.forEach((r) => F.forEach((f) => { 今[r + ':' + f] = read(r, f); }));
+  const ORCID = 'https://orcid.org/0009-0000-1406-0547';
+  const 本文 = (t) => { if (typeof t !== 'string' || !t.startsWith('+++\n')) return null; const i = t.indexOf('+++\n', 4); return i < 0 ? null : t.slice(i + 4).replace(/^\n+/, ''); };
+  const 置換 = [
+    ['ja', '**[※ 報告先をここに記入してください。]**に報告してください。', '**運営者の [ORCID の記録](' + ORCID + ')にあるメールアドレス**で報告を受けます。'],
+    ['ja', 'このライセンスの詳細は、次の URL を参照してください。', 'このライセンスの詳細は、次の URL にあります。'],
+    ['ja', 'Contributor Covenant に関するよくある質問については、次の FAQ を参照してください。', 'Contributor Covenant に関するよくある質問への答えは、次の FAQ にあります。'],
+    ['ja', '**[※ 問題への対処と修復の例は、本行動規範の運営上の措置に関するベストプラクティスに基づいた提案です。コミュニティに独自の対応方法がある場合は、実際の運用にあわせて本セクションを書き換えてください。]**\n\n', ''],
+    ['en', '**[NOTE: describe your means of reporting here.]**', "**email the address on the operator's [ORCID record](" + ORCID + ').**'],
+    ['en', '**[NOTE: The remedies and repairs outlined below are suggestions based on best practices in code of conduct enforcement. If your community has its own established enforcement process, be sure to edit this section to describe your own policies.]**\n\n', ''],
+  ];
+  const sha = (t) => require('crypto').createHash('sha256').update(t, 'utf8').digest('hex');
+  const 問題 = (m) => {
+    const bad = [];
+    const 正 = (f) => m['cpsbvbng26-dotcom:' + f];
+    F.forEach((f) => { if (正(f) === null || 正(f) === undefined) bad.push('正本 ' + f + ' が無い'); });
+    if (bad.length) return bad;
+    置く.slice(1).forEach((r) => F.forEach((f) => {
+      const t = m[r + ':' + f];
+      if (t === null || t === undefined) bad.push(r + '/' + f + ' が無い');
+      else if (t !== 正(f)) bad.push(r + '/' + f + ' が正本と違う');
+    }));
+    const coc = 正('CODE_OF_CONDUCT.md'), sup = 正('SUPPORT.md'), pr = 正(path.join('.github', 'pull_request_template.md'));
+    const 原 = { ja: 本文(m.ja), en: 本文(m.en) };
+    if (!原.ja || !原.en) bad.push('原文が無いか、形が違う');
+    else {
+      for (const [l, a, b] of 置換) { if (原[l].split(a).length !== 2) bad.push('原文に置き換える箇所が一つだけない（' + l + '）'); 原[l] = 原[l].split(a).join(b); }
+      for (const l of ['ja', 'en']) 原[l] = 原[l].replace(/^(#{1,5}) /gm, '#$1 ');
+      const 尾 = 原.ja.replace(/\n+$/, '') + '\n\n---\n\n' + 原.en.replace(/\n+$/, '') + '\n';
+      if (!coc.endsWith(尾)) bad.push('行動規範の本文が、原文から組み立て直したものと違う');
+      const 表 = { 'code_of_conduct.md': m.en, 'code_of_conduct.ja.md': m.ja };
+      for (const [f, t] of Object.entries(表)) if (!m.doc || m.doc.indexOf('| `' + f + '` | `' + sha(t) + '` |') < 0) bad.push('docs/community-files.md の ' + f + ' の SHA-256 が原文と違う');
+    }
+    ['Contributor Covenant 3.0', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/', 'https://www.contributor-covenant.org/version/3/0/',
+      'Organization for Ethical Source', '原文から変えたところは、次のとおりです。', 'The changes from the originals are these:',
+      '届いた報告は、Claude を含むどの言語モデルにも渡しません。', 'Reports are not passed to any language model, Claude included.']
+      .forEach((s) => { if (coc.indexOf(s) < 0) bad.push('行動規範に「' + s.slice(0, 30) + '」が無い'); });
+    if (/\[※ 報告先|\[NOTE: |\[INSERT/.test(coc)) bad.push('行動規範に、埋めていない欄が残っている');
+    if (!m.sec || m.sec.indexOf(ORCID) < 0 || coc.split(ORCID).length < 3) bad.push('行動規範の窓口が、SECURITY.md の ORCID の記録と同じでない');
+    const メール = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z0-9.-]+/;
+    [['CODE_OF_CONDUCT.md', coc], ['SUPPORT.md', sup], ['pull_request_template.md', pr]].forEach(([f, t]) => { if (メール.test(t) || /mailto:/i.test(t)) bad.push(f + ' にメールアドレスを書いている'); });
+    ['運営者のほかの人が書いた issue・コメント・メールは、Claude を含むどの言語モデルにも渡しません。',
+      'Issues, comments and emails written by anyone other than the operator are not passed to any language model, Claude included.']
+      .forEach((s) => { if (sup.indexOf(s) < 0) bad.push('SUPPORT.md に、言語モデルに渡さない文が無い'); });
+    if (/同意|consent/i.test(pr)) bad.push('PR の雛形に同意の欄がある');
+    if (!/## 言語モデルの利用 \/ Use of language models/.test(pr)) bad.push('PR の雛形に、言語モデルの利用を書く欄が無い');
+    return bad;
+  };
+  const now = 問題(今);
+  check('外から関わるための一式：正本と ' + (置く.length - 1) + ' の写し、行動規範が原文どおり、帰属・窓口・メールアドレスを書かないこと・言語モデルに渡さないこと・同意の欄が無いこと',
+    now.length === 0, now.slice(0, 4).join(' / '));
+  const 替 = (k, a, b) => Object.assign({}, 今, { [k]: String(今[k] || '').replace(a, b) });
+  const 壊し = [
+    ['写しの SUPPORT.md を一字変える', 替('lean-all-papers:SUPPORT.md', '7 日以内', '8 日以内')],
+    ['写しを一つ消す', Object.assign({}, 今, { ['verification-hub:' + path.join('.github', 'pull_request_template.md')]: null })],
+    ['行動規範の本文を一字変える', 替('cpsbvbng26-dotcom:CODE_OF_CONDUCT.md', '私たちは、すべての人にとって歓迎され', '私たちは、すべての人にとって歓迎され、')],
+    ['原文を一字変える', 替('ja', '私たちの誓い', '私たちの約束')],
+    ['帰属のライセンスを外す', 替('cpsbvbng26-dotcom:CODE_OF_CONDUCT.md', 'ライセンスは CC BY-SA 4.0 です', 'ライセンスは CC BY 4.0 です')],
+    ['窓口を別の連絡先にする', 替('cpsbvbng26-dotcom:CODE_OF_CONDUCT.md', "**email the address on the operator's [ORCID record](" + ORCID + ').**', '**email you@example.com.**')],
+    ['報告先の欄を埋めずに戻す', 替('cpsbvbng26-dotcom:CODE_OF_CONDUCT.md', '**運営者の [ORCID の記録](' + ORCID + ')にあるメールアドレス**で報告を受けます。', '**[※ 報告先をここに記入してください。]**に報告してください。')],
+    ['本文の大見出しを戻す', 替('cpsbvbng26-dotcom:CODE_OF_CONDUCT.md', '\n## コントリビューター行動規範 3.0\n', '\n# コントリビューター行動規範 3.0\n')],
+    ['依頼の形の文を戻す', 替('cpsbvbng26-dotcom:CODE_OF_CONDUCT.md', 'このライセンスの詳細は、次の URL にあります。', 'このライセンスの詳細は、次の URL を参照してください。')],
+    ['PR の雛形に同意の欄を足す', 替('cpsbvbng26-dotcom:' + path.join('.github', 'pull_request_template.md'), '## 言語モデルの利用', '- [ ] 言語モデルに渡すことに同意する / I consent\n\n## 言語モデルの利用')],
+    ['SUPPORT.md から言語モデルに渡さない文を外す', 替('cpsbvbng26-dotcom:SUPPORT.md', '運営者のほかの人が書いた issue・コメント・メールは、Claude を含むどの言語モデルにも渡しません。', '')],
+    ['記録の SHA-256 を一字変える', 替('doc', '3ed76835', '3ed76836')],
+  ];
+  const 通った = 壊し.filter(([, c]) => 問題(c).length === 0).map(([n]) => n);
+  check('壊して確かめる：写し・正本・原文・帰属・窓口・埋めていない欄・同意の欄・言語モデルの文・記録の SHA-256 のどれか一つで落ちる（'
+    + (壊し.length - 通った.length) + ' / ' + 壊し.length + '）', 通った.length === 0, 通った.join(', '));
+}
+
 console.log('\n14. この検査が名乗る件数');
 
 {

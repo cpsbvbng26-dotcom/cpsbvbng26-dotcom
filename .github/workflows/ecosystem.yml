@@ -74,6 +74,23 @@ jobs:
         with: { repository: cpsbvbng26-dotcom/boys-school-philosophy, path: repos/boys-school-philosophy, persist-credentials: false }
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: { repository: cpsbvbng26-dotcom/site-legal-risk, path: repos/site-legal-risk, persist-credentials: false }
+      # 外から関わるための一式（2026-12-21、十の外）。13s が、行動規範・PR の雛形・問い合わせの窓口の写しを読む。読むだけ。
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { repository: cpsbvbng26-dotcom/golden-window-palomar, path: repos/golden-window-palomar, persist-credentials: false }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { repository: cpsbvbng26-dotcom/lean-all-papers, path: repos/lean-all-papers, persist-credentials: false }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { repository: cpsbvbng26-dotcom/verification-hub, path: repos/verification-hub, persist-credentials: false }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { repository: cpsbvbng26-dotcom/trinity-ii-game, path: repos/trinity-ii-game, persist-credentials: false }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { repository: cpsbvbng26-dotcom/submission-templates, path: repos/submission-templates, persist-credentials: false }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { repository: cpsbvbng26-dotcom/legal-and-governance, path: repos/legal-and-governance, persist-credentials: false }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { repository: cpsbvbng26-dotcom/reading-ledger, path: repos/reading-ledger, persist-credentials: false }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { repository: cpsbvbng26-dotcom/social-data-experiments, path: repos/social-data-experiments, persist-credentials: false }
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
