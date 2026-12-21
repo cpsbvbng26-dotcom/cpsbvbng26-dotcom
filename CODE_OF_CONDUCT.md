@@ -13,6 +13,7 @@
 - 「問題への対処と修復」の節の初めにある、書き換えを促す注を外しました。段階的な対応基準は、原文のまま用います。
 - 日本語訳のうち、依頼の形で終わる三つの文を、意味を変えずに言い換えました。このリポジトリ群は、依頼の形の文を検査で止めているためです。
 - 日本語と英語を、一つのファイルにまとめました。
+- 一つの頁に大見出しが一つになるよう、本文の見出しをそれぞれ一段下げました。
 
 運用は次のとおりです。
 
@@ -34,6 +35,7 @@ The changes from the originals are these:
 - The note at the start of "Addressing and Repairing Harm", which asks for the section to be rewritten, was removed. The enforcement ladder is used as written.
 - In the Japanese translation, the three sentences ending in a request form were reworded without changing their meaning, because the checks of these repositories stop that form.
 - The Japanese and English texts were put in one file.
+- Every heading in the texts was moved one level down, so that the page has a single top-level heading.
 
 How it is run:
 
@@ -44,16 +46,16 @@ How it is run:
 
 ---
 
-# コントリビューター行動規範 3.0
+## コントリビューター行動規範 3.0
 
-## 私たちの誓い
+### 私たちの誓い
 
 私たちは、すべての人にとって歓迎され、安全で、公平なコミュニティを築くことを誓います。
 
 私たちは、人種、民族、カースト、肌の色、年齢、身体的特徴、神経多様性、障害、性別又はジェンダー、ジェンダー・アイデンティティ又は表現、性的指向、言語、信条又は宗教、国籍又は社会的出自、社会経済的地位、教育の程度、その他の地位などの特性にかかわらず、すべての個人の尊厳、権利、貢献を尊重し重んじる環境を育むことに取り組みます。誠実にかつ本行動規範に従って参加するすべての人に対し、同等の参加機会が保障されます。
 
 
-## 望ましい行動
+### 望ましい行動
 
 社会的規範は一様ではないことを理解したうえで、私たちは皆、コミュニティが求める前向きな行動を心がけます。また、文化・背景・母語の違いにより、自分の言葉や行動が意図とは違った形で受け取られる可能性があることも理解しています。
 
@@ -68,7 +70,7 @@ How it is run:
 7. その他、**コミュニティの健全性**の維持と発展に努める。
 
 
-## 制限される行動
+### 制限される行動
 
 私たちは、コミュニティにおける次のような行動を認めません。これらの行動に及ぶこと、そのような行動を行うと脅すこと及び助長することは、本行動規範の違反に該当します。
 
@@ -80,7 +82,7 @@ How it is run:
 6. **害を及ぼす行為** 個人又はグループに対して、暴力又はその他の害を加えたり、助長したり、脅したりすること。
 7. その他、コミュニティの**健全性を損なう行為**を行うこと。
 
-### その他の制限
+#### その他の制限
 
 1. **身元詐称** 理由を問わず他人になりすますこと又は運営上の措置を逃れるために身元を偽ること。
 2. **出典の未記載** 提供するコンテンツの出典を適切に明記しないこと。
@@ -88,7 +90,7 @@ How it is run:
 4. **無責任な情報発信** その他、本行動規範で制限される行動を含むコンテンツの共有、それらへのリンク及び紹介を無責任に行うこと。
 
 
-## 問題の報告
+### 問題の報告
 
 コミュニティのメンバー同士が協力しようと最善を尽くしても、意見の対立や行き違いが生じることがあります。すべての対立が本行動規範の違反になるわけではありません。本行動規範は、対立を避け、問題の深刻化を防ぐ助けとなる望ましい行動や規範を再確認するものです。
 
@@ -97,7 +99,7 @@ How it is run:
 コミュニティモデレーターは、違反の報告に真摯に対応し、可能な限り迅速に対応するように努めます。本行動規範の違反の報告は、メッセージ、ログ、録音・録画の確認や、目撃者、その他参加者への聞き取りを通じて事実確認を行います。コミュニティモデレーターは、安全と秘密保持を最優先のうえで、調査と運営上の措置について、できる限り透明性を確保して対応します。そのため、対応については関係者間で非公開に行われますが、関係者間で合意された解決の一環として、コミュニティ全体に説明する場合もあります。
 
 
-## 問題への対処と修復
+### 問題への対処と修復
 
 コミュニティモデレーターによる事実確認において本行動規範の違反が認められた場合、当該事案が関係者及びコミュニティ全体に与える影響を考慮し、適切に対処するため、次の対応基準に沿って段階的な措置を講じることがあります。違反の重大性によっては、初期の段階を省略し、即座に上位の措置を講じる場合があります。
 
@@ -121,12 +123,12 @@ How it is run:
 この段階的な対応基準は、あくまで指針として示すものです。コミュニティマネージャーは、コミュニティにとって最善となるよう、必要に応じて裁量をもって対応することができます。
 
 
-## 適用範囲
+### 適用範囲
 
 本行動規範は、すべてのコミュニティの場に適用されます。また、個人が公の場又はその他の場で、公式にコミュニティを代表する場合にも適用されます。コミュニティを代表する例としては、公式メールアドレスの使用、公式ソーシャルメディアアカウントでの投稿、オンライン・オフラインのイベントにおいて指名された代表者として活動することなどが含まれます。
 
 
-## 帰属
+### 帰属
 
 本行動規範は、Contributor Covenant バージョン 3.0 を基に作成されたものです。原文は、次の URL からいつでも確認することができます。
 [https://www.contributor-covenant.org/version/3/0/](https://www.contributor-covenant.org/version/3/0/)
@@ -145,16 +147,16 @@ Contributor Covenant に関するよくある質問への答えは、次の FAQ 
 
 ---
 
-# Contributor Covenant 3.0 Code of Conduct
+## Contributor Covenant 3.0 Code of Conduct
 
-## Our Pledge
+### Our Pledge
 
 We pledge to make our community welcoming, safe, and equitable for all.
 
 We are committed to fostering an environment that respects and promotes the dignity, rights, and contributions of all individuals, regardless of characteristics including race, ethnicity, caste, color, age, physical characteristics, neurodiversity, disability, sex or gender, gender identity or expression, sexual orientation, language, philosophy or religion, national or social origin, socio-economic position, level of education, or other status. The same privileges of participation are extended to everyone who participates in good faith and in accordance with this Covenant.
 
 
-## Encouraged Behaviors
+### Encouraged Behaviors
 
 While acknowledging differences in social norms, we all strive to meet our community's expectations for positive behavior. We also understand that our words and actions may be interpreted differently than we intend based on culture, background, or native language.
 
@@ -169,7 +171,7 @@ With these considerations in mind, we agree to behave mindfully toward each othe
 7. Behaving in other ways that promote and sustain the **well-being of our community**.
 
 
-## Restricted Behaviors
+### Restricted Behaviors
 
 We agree to restrict the following behaviors in our community. Instances, threats, and promotion of these behaviors are violations of this Code of Conduct.
 
@@ -181,7 +183,7 @@ We agree to restrict the following behaviors in our community. Instances, threat
 6. **Endangerment.** Causing, encouraging, or threatening violence or other harm toward any person or group.
 7. Behaving in other ways that **threaten the well-being** of our community.
 
-### Other Restrictions
+#### Other Restrictions
 
 1. **Misleading identity.** Impersonating someone else for any reason, or pretending to be someone else to evade enforcement actions.
 2. **Failing to credit sources.** Not properly crediting the sources of content you contribute.
@@ -189,7 +191,7 @@ We agree to restrict the following behaviors in our community. Instances, threat
 4. **Irresponsible communication.** Failing to responsibly present content which includes, links or describes any other restricted behaviors.
 
 
-## Reporting an Issue
+### Reporting an Issue
 
 Tensions can occur between community members even when they are trying their best to collaborate. Not every conflict represents a code of conduct violation, and this Code of Conduct reinforces encouraged behaviors and norms that can help avoid conflicts and minimize harm.
 
@@ -198,7 +200,7 @@ When an incident does occur, it is important to report it promptly. To report a 
 Community Moderators take reports of violations seriously and will make every effort to respond in a timely manner. They will investigate all reports of code of conduct violations, reviewing messages, logs, and recordings, or interviewing witnesses and other participants. Community Moderators will keep investigation and enforcement actions as transparent as possible while prioritizing safety and confidentiality. In order to honor these values, enforcement actions are carried out in private with the involved parties, but communicating to the whole community may be part of a mutually agreed upon resolution.
 
 
-## Addressing and Repairing Harm
+### Addressing and Repairing Harm
 
 If an investigation by the Community Moderators finds that this Code of Conduct has been violated, the following enforcement ladder may be used to determine how best to repair harm, based on the incident's impact on the individuals involved and the community as a whole. Depending on the severity of a violation, lower rungs on the ladder may be skipped.
 
@@ -222,12 +224,12 @@ If an investigation by the Community Moderators finds that this Code of Conduct 
 This enforcement ladder is intended as a guideline. It does not limit the ability of Community Managers to use their discretion and judgment, in keeping with the best interests of our community.
 
 
-## Scope
+### Scope
 
 This Code of Conduct applies within all community spaces, and also applies when an individual is officially representing the community in public or other spaces. Examples of representing our community include using an official email address, posting via an official social media account, or acting as an appointed representative at an online or offline event.
 
 
-## Attribution
+### Attribution
 
 This Code of Conduct is adapted from the Contributor Covenant, version 3.0, permanently available at [https://www.contributor-covenant.org/version/3/0/](https://www.contributor-covenant.org/version/3/0/).
 
