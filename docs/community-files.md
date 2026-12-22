@@ -7,7 +7,7 @@
 
 ## 置くリポジトリ
 
-cpsbvbng26-dotcom、researcher-profile、sophaxis、errata-check、deposit-check、self-correction、autonomy-and-self-cultivation、justice-and-algorithms、trinity-operator、trinity-infinity、golden-window-resolution、golden-window-palomar、lean-all-papers、site-legal-risk、boys-school-philosophy、naval-gazette-notes、research-collaboration、verification-hub、trinity-ii-game、submission-templates、legal-and-governance、reading-ledger、social-data-experiments。
+cpsbvbng26-dotcom、researcher-profile、sophaxis、errata-check、deposit-check、self-correction、autonomy-and-self-cultivation、justice-and-algorithms、trinity-operator、trinity-infinity、golden-window-resolution、golden-window-palomar、g3-face-palomar、lean-all-papers、site-legal-risk、boys-school-philosophy、naval-gazette-notes、research-collaboration、verification-hub、trinity-ii-game、submission-templates、legal-and-governance、reading-ledger、social-data-experiments。
 
 創作の系列のリポジトリと、個人の記録のリポジトリには置きません。
 利用者がそう決めました。

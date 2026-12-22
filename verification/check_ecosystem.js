@@ -8209,7 +8209,7 @@ console.log('\n13s. 2026-12-21：研究と道具のリポジトリの行動規�
    * 五。届いた報告・issue を言語モデルに渡さないと書き、PR の雛形に同意の欄が無い（決めごと 17）。 */
   const 置く = ['cpsbvbng26-dotcom', 'researcher-profile', 'sophaxis', 'errata-check', 'deposit-check', 'self-correction',
     'autonomy-and-self-cultivation', 'justice-and-algorithms', 'trinity-operator', 'trinity-infinity', 'golden-window-resolution',
-    'golden-window-palomar', 'lean-all-papers', 'site-legal-risk', 'boys-school-philosophy', 'naval-gazette-notes',
+    'golden-window-palomar', 'g3-face-palomar', 'lean-all-papers', 'site-legal-risk', 'boys-school-philosophy', 'naval-gazette-notes',
     'research-collaboration', 'verification-hub', 'trinity-ii-game', 'submission-templates', 'legal-and-governance',
     'reading-ledger', 'social-data-experiments'];
   const F = ['CODE_OF_CONDUCT.md', 'SUPPORT.md', path.join('.github', 'pull_request_template.md')];

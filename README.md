@@ -281,6 +281,7 @@ Trinity-Infinity の三篇は、論文ではなく、数学的な試みとして
 | [lean-all-papers](https://github.com/cpsbvbng26-dotcom/lean-all-papers) | 論文の定義と論理の骨組みと、道具の仕様を Lean 4 で形式化したもの。`sorry`・`admit`・独自の axiom は使っていない。示したのは、置いた前提から結論が出ることと反例の模型があることで、主張そのものが正しいことではない | MIT（コード）、CC BY 4.0（文書） | — |
 | [golden-window-resolution](https://github.com/cpsbvbng26-dotcom/golden-window-resolution) | 黄金比の窓の予想を解いた稿の原稿・PDF・検査の台本。改訂版が Hexagon に公開された（[hexagon:2612.04870v1](https://hexagonmath.org/2612.04870v1)、2026-12-21）。モデレーションを通った稿で、査読ではない。凍結した Figshare 版とは本文が同じではない | CC BY 4.0（実装は MIT） | [10.6084/m9.figshare.35050300](https://doi.org/10.6084/m9.figshare.35050300) |
 | [golden-window-palomar](https://github.com/cpsbvbng26-dotcom/golden-window-palomar) | 黄金比の窓の稿の Theorem 3.2(3) を、Mathlib を使って Lean 4 で形式化したもの。Lu–Steiner–Zou の次元の式を明示の仮定に置いている。Palomar Registry に登録した（PALOMAR-2026-12-19-000318）。登録は証明の再生であり、査読ではない | MIT | — |
+| [g3-face-palomar](https://github.com/cpsbvbng26-dotcom/g3-face-palomar) | 三人のゲーム G3 の面 x₁ = 1 の純戦略の集合についての結果を、Mathlib を使って Lean 4 で形式化したもの。集合は自己生成の作用素の最大の不動点として定義に置き、均衡との対応は証明していない。窓の中の射影は golden-window-palomar の生存集合をそのまま使う。Palomar Registry にはまだ登録していない | MIT | — |
 
 ---
 
