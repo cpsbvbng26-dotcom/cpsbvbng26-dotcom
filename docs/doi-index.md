@@ -375,7 +375,41 @@ Figshare の API と DataCite で、公開されていることを確かめま�
 Figshare の稿（`10.6084/m9.figshare.35050300`）と、本文が同じではないためです。
 Figshare の稿は凍結したままで、PDF には手を入れていません。
 Hexagon の頁は、文の出どころを「主に言語モデルが書き、一部を人が確かめて理解した」と示しています。
-使った道具として、Claude Code と Lean 4 を挙げています。
+v1 は、使った道具として Claude Code と Lean 4 だけを挙げていました。
+2 回目の直しには Muse（Meta）も使っていましたが、v1 の開示はそれを書いていませんでした。
+
+この開示を直した v2 が、Hexagon に公開されました。
+
+| 稿 | 所在 |
+| --- | --- |
+| Resolution of the Golden-Window Conjecture and Related Results on β-Transformations with a Hole and on the Trinity-Infinity Series II Game | Hexagon [`hexagon:2612.04870v2`](https://hexagonmath.org/2612.04870v2) |
+
+頁が示す版の日付は 2026-12-21 です。
+公開の知らせは 2026-12-22 に届き、同じ日に Hexagon の公開の頁で読みました。
+著者の注記は、開示を直したこと（2026-12-21 の改訂の 2 回目に Muse も使ったこと）と、クロスリストを一つに減らしたことです。
+クロスリストは math.CO だけになりました。投稿の画面が一つしか受け付けなかったためです。主の分類 math.DS は変わりません。
+注記は、ほかに変えたところは無いと書いています。
+使った道具として、Claude Code、Lean 4、Muse を挙げています。
+v1 は、版の履歴に置き換えられた版として残っています。
+DOI は付いていません。
+
+## G3 の証書の稿（Hexagon）
+
+三人のゲーム G3 の均衡集合の証書の稿が、Hexagon に公開されました。
+新しい稿で、上の稿の新しい版ではありません。
+
+| 稿 | 所在 |
+| --- | --- |
+| Exact Rational Certificates for the Equilibrium Payoff Set of the Trinity-Infinity Series II Game G3: A Generator--Checker Pipeline | Hexagon [`hexagon:2612.05764v1`](https://hexagonmath.org/2612.05764v1) |
+
+公開は 2026-12-22 で、同じ日に Hexagon の公開の頁で読みました。
+モデレーションを通った稿で、査読は受けていません。
+主の分類は math.OC、クロスリストは cs.GT です。
+証書と、生成器と、独立の検査器は、trinity-operator の `games/g3/` にあります（PR #102）。
+頁は、文の出どころを「主に言語モデルが書き、一部を人が確かめて理解した」と示し、使った道具として Claude Code と Muse を挙げています。
+要旨の中に、証書の Dataset の DOI を入れる場所が「[DOI to be inserted at publication]」のまま残っています。
+Dataset はまだ出ておらず、DOI もありません。
+DOI は付いていません。
 
 ## 削除された道具の記録（Harvard Dataverse）
 
