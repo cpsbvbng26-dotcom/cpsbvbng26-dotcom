@@ -148,7 +148,7 @@ What is to remain after death (the gravestone and posthumous name, the degree, O
 | --- | --- | --- |
 | Tochigi Prefectural Tochigi High School (120th cohort) | left partway through |  |
 | Sundai Preparatory School, Omiya, course for high-school graduates | attended |  |
-| ZEN University, Faculty of Social Informatics (1st cohort) | enrolled (autumn entry) | 17 courses, 34 credits — 14 required, 16 required elective, 4 elective (as of 17 September 2026) |
+| ZEN University, Faculty of Social Informatics (1st cohort) | enrolled (autumn entry) | 21 courses, 42 credits — 16 required, 18 required elective, 8 elective (as of 23 December 2026) |
 
 ### Courses I have credit for
 
@@ -165,6 +165,7 @@ What is to remain after death (the gravestone and posthumous name, the degree, O
 | Multilingual IT Communication | required | 2 | B |
 | Applied Practice in Artificial Intelligence | required | 2 | C |
 | Introduction to Economics | required | 2 | C |
+| Mathematics in Contemporary Society | required | 2 | C |
 | Introduction to Information Security | required elective | 2 | C |
 | History of Mathematics | required elective | 2 | B |
 | Introduction to Publishing on the Internet | elective | 2 | A |
@@ -175,8 +176,11 @@ What is to remain after death (the gravestone and posthumous name, the degree, O
 | Psychology | required elective | 2 | D |
 | Applied Machine Translation (Informatics) | required elective | 2 | D |
 | Applied Machine Translation (Law) | required elective | 2 | D |
+| Applied Machine Translation (English Reading and Writing) | required elective | 2 | C |
+| Editing Skills That Change the World | elective | 2 | C |
+| Philosophy of Science | elective | 2 | D |
 
-**17 courses, 34 credits — 14 required, 16 required elective, 4 elective (as of 17 September 2026)**
+**21 courses, 42 credits — 16 required, 18 required elective, 8 elective (as of 23 December 2026)**
 
 <!-- 自己紹介:ここまで -->
 
