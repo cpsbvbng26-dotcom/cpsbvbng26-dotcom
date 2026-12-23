@@ -7912,16 +7912,17 @@ console.log('\n13l. 2026-11-26：削除した HAL の ID のうち、OpenAlex �
     壊.every((x) => 問題(x).length > 0));
 }
 
-console.log('\n13m. 2026-12-01：名乗り「天機剣理流理主」は、天機剣理流のサイト（tenki-kenri-ryu）の中だけにあり、独我流の頁は流派ではないと言い続ける');
+console.log('\n13m. 2026-12-01：名乗り（2026-12-23 から「天機剣士」、それまでは「天機剣理流理主」）は、天機剣理流のサイト（tenki-kenri-ryu）の中だけにあり、独我流の頁は流派ではないと言い続ける');
 
-/* 利用者が「天機剣理流理主」を名乗ると決め、独自のサイトにすると決めた（決めごと 6 の狭い例外、2026-12-01）。
+/* 利用者が「天機剣理流理主」を名乗ると決め、独自のサイトにすると決めた（決めごと 6 の狭い例外、2026-12-01）。2026-12-23 に利用者が呼び名を「天機剣士」に改めた。
+ * 「天機剣士」は「天機剣理流」の字を含まないので、語の並びに足して見る。
  * 名乗りと流派の名は、tenki-kenri-ryu のリポジトリの中だけで使う。経歴・論文・ほかの頁には書かない。
  * 例外の文は CLAUDE.md に、語は検査のコードに出てよい。solitary-school の CLAUDE.md は 2026-09-15 から
  * 「天機剣理流格闘術」と書いており、CLAUDE.md なのでこの検査の外にある。budo-first-person-notes の README（日英）は、
  * サイトへの一行の案内だけを持ってよく、その検査のコード（verification/check.py）は案内の文を持つ。独我流の頁（notes/solitary-school.html）は「これは流派ではない。」のまま。
  * 見るのは、ROOT に並んだディレクトリのうち、origin がこのアカウントの同じ名のリポジトリであるものだけ。 */
 {
-  const 語 = ['天機剣理流', 'Tenki Kenri'];
+  const 語 = ['天機剣理流', 'Tenki Kenri', '天機剣士', 'Tenki Kenshi'];
   const 許す = (r, f) => path.basename(f) === 'CLAUDE.md' || r === 'tenki-kenri-ryu'
     || (r === 'budo-first-person-notes' && (f === 'README.md' || f === 'README.en.md' || f === 'verification/check.py'))
     || (r === 'cpsbvbng26-dotcom' && (f === 'verification/check_ecosystem.js' || f === '.github/workflows/ecosystem.yml'));
@@ -7935,18 +7936,18 @@ console.log('\n13m. 2026-12-01：名乗り「天機剣理流理主」は、天�
   const 出 = {};
   for (const r of 並び) {
     let out = '';
-    try { out = execFileSync('git', ['grep', '-I', '-l', '-F', '-e', 語[0], '-e', 語[1]], { cwd: path.join(ROOT, r), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch (e) { out = ''; }
+    try { out = execFileSync('git', ['grep', '-I', '-l', '-F', ...語.flatMap((w) => ['-e', w])], { cwd: path.join(ROOT, r), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch (e) { out = ''; }
     出[r] = out.split('\n').filter(Boolean);
   }
   const 外 = (x) => Object.entries(x).flatMap(([r, fs_]) => fs_.filter((f) => !許す(r, f)).map((f) => r + '/' + f));
   const a = 外(出);
-  check('「天機剣理流」「Tenki Kenri」が、天機剣理流のサイト・CLAUDE.md・検査のコード・武道の案内の外に無い（' + 並び.length + ' のリポジトリ）',
+  check('「天機剣理流」「Tenki Kenri」「天機剣士」「Tenki Kenshi」が、天機剣理流のサイト・CLAUDE.md・検査のコード・武道の案内の外に無い（' + 並び.length + ' のリポジトリ）',
     a.length === 0 && 並び.includes('cpsbvbng26-dotcom'), a.slice(0, 5).join(' / '));
   const 独 = read('cpsbvbng26-dotcom', path.join('notes', 'solitary-school.html'));
   const 独我 = (t) => (t || '').indexOf('これは流派ではない。') >= 0;
   check('独我流の頁が、天機剣理流に包まれても「これは流派ではない。」のまま', 独我(独));
   const 自 = read('cpsbvbng26-dotcom', 'CLAUDE.md');
-  const 例外 = (t) => { const x = t || ''; const i = x.indexOf('名乗り「天機剣理流理主」は、tenki-kenri-ryu のサイトの中と、ニコニコ大百科の「根本卓哉」の記事でだけ使う。'); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->'); };
+  const 例外 = (t) => { const x = t || ''; const i = x.indexOf('名乗り「天機剣士」は、tenki-kenri-ryu のサイトの中と、ニコニコ大百科の「根本卓哉」の記事でだけ使う。'); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->'); };
   const 天 = 並び.includes('tenki-kenri-ryu') ? read('tenki-kenri-ryu', 'src/index.md') : null;
   const 暴力 = (t) => t === null || (t || '').indexOf('天機剣理流は、暴力を推奨するものではありません。') >= 0;
   check('決めごと 6 の例外が CLAUDE.md の共通の区間の後にあり、天機剣理流のサイト（置いてあれば）のはじめの頁が暴力を推奨しない旨を持つ', 例外(自) && 暴力(天),
@@ -7956,7 +7957,9 @@ console.log('\n13m. 2026-12-01：名乗り「天機剣理流理主」は、天�
     外(Object.assign({}, 出, { 'solitary-school': (出['solitary-school'] || []).concat(['notes/index.md']) })).length > 0,
     外(Object.assign({}, 出, { 'budo-first-person-notes': ['ryuha/tenki-kenri-ryu.md'] })).length > 0,
     !独我((独 || '').replace('これは流派ではない。', 'これは流派である。')),
-    !例外((自 || '').replace('名乗り「天機剣理流理主」は、tenki-kenri-ryu のサイトの中と、ニコニコ大百科の「根本卓哉」の記事でだけ使う。', '名乗りは使う。')),
+    !例外((自 || '').replace('名乗り「天機剣士」は、tenki-kenri-ryu のサイトの中と、ニコニコ大百科の「根本卓哉」の記事でだけ使う。', '名乗りは使う。')),
+    !例外((自 || '').replace('名乗り「天機剣士」は、', '名乗り「天機剣理流理主」は、')),
+    外(Object.assign({}, 出, { 'researcher-profile': (出['researcher-profile'] || []).concat(['site.json']) })).length > 0,
     !例外((自 || '').replace('<!-- 共通ここまで -->', '')),
     !暴力('天機剣理流は、暴力を推奨します。'),
   ];
