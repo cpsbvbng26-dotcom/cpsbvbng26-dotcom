@@ -420,6 +420,7 @@ Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 
 - OSF — [研究者プロフィール（Sophaxis のプロジェクト）](https://osf.io/phtr4/)
 - Kudos — [公開した成果物の紹介](https://www.growkudos.com/profile/%E5%8D%93%E5%93%89_%E6%A0%B9%E6%9C%AC)
 - ORKG — [論文の主張を構造化した知識グラフ](https://orkg.org/u/82a7b4bb-37c0-4aaf-a6fd-13165a894046)
+- MathOverflow — [研究の水準の数学の質問と回答の場](https://mathoverflow.net/users/606715)
 - Medium — [記事一覧](https://medium.com/@heaven_livid_frog_333/lists)
 - DEV Community — [記事一覧](https://dev.to/cpsbvbng26dotcom)
 - ニコニコ大百科 — [単語記事（初版は本人が作成）](https://dic.nicovideo.jp/t/a/%E6%A0%B9%E6%9C%AC%E5%8D%93%E5%93%89)
