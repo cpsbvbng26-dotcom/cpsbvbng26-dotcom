@@ -50,6 +50,7 @@ Figshare で公開された日と、番号が指す記録の中身は、確か�
 | 稿 | DOI | 出した日 |
 | --- | --- | --- |
 | Lean 4 formalisation of the resolution of the golden-window conjecture (Theorem 3.2(3) and Theorems A–D) | `10.6084/m9.figshare.35335351` | 2026-12-16 |
+| A Lean 4 Formalisation of the Pure-Strategy Set on the Face x1 = 1 of the Three-Player Game G3: Scope, Assumptions and Checks | `10.6084/m9.figshare.35476471` | 2026-12-23 |
 
 解決の稿の新しい部分を Lean 4 で形式化したものについて、範囲・axiom・監査・限界を書いた短い技術報告です。
 Lean の束（`lean/` と根の Lean の設定）を添えます。
@@ -71,6 +72,13 @@ DOI を書く段で気づき、2026-12-16 に利用者が、短い稿にして�
 Figshare の API と DataCite で、公開されていること（DataCite の状態は findable）を確かめました。
 上げた二つのファイルは、こちらで作ったものと MD5 まで同じです。
 記録の分類（Categories）の欄は空です。
+
+2026-12-23 の稿は、コードの DOI の置き場の決め（下の節）に沿って出した最初のものです。
+g3-face-palomar の形式化について、範囲・仮定・確かめ方・限界を書いた短い報告に、Palomar に登録したコミットの束を添えました。
+稿の源は g3-face-palomar の `report/` にあります。
+題は、記録の題と稿の題を、出す前に一字一句そろえました。前回の食い違いを繰り返さないためです。
+種類は Preprint で、前回と同じです。
+分類（Categories）と関連資料の欄は空です。直すことは利用者のアカウントでしかできず、Claude には触れられません。
 
 ## 稿ではない品（2026-11-24）
 
