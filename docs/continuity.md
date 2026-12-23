@@ -45,6 +45,25 @@ Software Heritage が持っているリポジトリと、最後に訪れた日�
 sophaxis、tenki-kenri-ryu、quiet-wizard、writings、golden-window-resolution、deposit-check、self-correction、where-the-proof-stands、solitary-school、boys-school-philosophy、site-legal-risk、research-collaboration、naval-gazette-notes です。
 justice-and-algorithms は、取得の途中で通信が切れ、読めませんでした。
 
+### 2026-12-23 の保存
+
+2026-12-23 に、利用者が Software Heritage の Save code now で、次のリポジトリの保存を頼みました。
+ログインも費用もいらない手続きです。
+手順の 6 で外したのは、ワークフローが自動で頼む仕事です。今回の保存は利用者が頼んだもので、それとは別です。
+同じ日に、Claude が Software Heritage の API を取得の道具を通して読みました（作業環境からは直に届きません）。
+値は、Muse が同じ日に API で読んだものと一致しました。
+
+| リポジトリ | 保存の日時（協定世界時） | スナップショット | そのときの main |
+| --- | --- | --- | --- |
+| golden-window-palomar | 2026-12-23 02:52 | `swh:1:snp:bec5faf25a14f2d9dc7f6af331287fcb2f8c3bc0` | `swh:1:rev:345abc66773174983003db7726556238573c60a4` |
+| g3-face-palomar | 2026-12-23 02:52 | `swh:1:snp:ab950da2a7690fab99fbe7378839a81d22df5a8c` | `swh:1:rev:595dac7edbeb400b94a4201760399ad8cd08c8c0` |
+| lean-all-papers | 2026-12-23 02:53 | `swh:1:snp:0f52e5311353f23720933a49ccf9831005cb71a6` | `swh:1:rev:6f381f8d930371a17b0f03a1a782f3bd452c88e4` |
+| trinity-operator | 2026-12-23 02:54 | `swh:1:snp:1d5535bdac7ae557b8535662340e34fc9a2a59c3` | `swh:1:rev:2e04c342e93cadd02179428a0ffe4187a8d4016a` |
+
+どの main も、保存の時点の各リポジトリの main のマージコミットと同じでした。手元の git で確かめました。
+上の 2026-12-08 の表は、その日の値として残しています。
+保存はコードを残すもので、査読でも索引でもありません。
+
 Wayback Machine に写しのあるサイトと、いちばん新しい写しの日です。
 創作の系列のサイトは、この頁には並べません。
 
