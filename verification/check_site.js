@@ -2054,27 +2054,27 @@ section('10.59 自己紹介が名乗っていること');
       'index.html': ['載ったものをどの枠で数えるかも決めてあります',
                      'ほかは全部、ワーキングペーパー・プレプリント・MISC として扱います',
                      'いま論文の枠に入るものは一つもありません',
-                     'その枠に入れる下限は、SSRN・PhilPapers・arXiv のどれかに載っていることです',
+                     'その枠に入れる下限は、SSRN・PhilPapers・arXiv・Hexagon のどれかに載っていることです',
                      'Zenodo にしか無いものは、どちらの枠にも入れません'],
       'index.en.html': ['How published work is counted is fixed as well',
                         'Everything else is treated as a working paper, a preprint, or MISC',
                         'Nothing qualifies at present',
-                        'The floor for that is appearing on SSRN, PhilPapers, or arXiv',
+                        'The floor for that is appearing on SSRN, PhilPapers, arXiv, or Hexagon',
                         'Work that exists only on Zenodo goes into neither section'],
       'index.de.html': ['Auch die Einordnung ist festgelegt',
                         'Alles andere gilt als Working Paper, Preprint oder MISC',
                         'Derzeit erfüllt nichts diese Bedingung',
-                        'Die Untergrenze dafür ist ein Eintrag bei SSRN, PhilPapers oder arXiv',
+                        'Die Untergrenze dafür ist ein Eintrag bei SSRN, PhilPapers, arXiv oder Hexagon',
                         'Was nur auf Zenodo liegt, kommt in keine der beiden Rubriken'],
       'index.fr.html': ['Le classement est fixé lui aussi',
                         'Tout le reste est traité comme document de travail, préprint ou MISC',
                         'Rien n’y entre pour l’instant',
-                        'Le seuil pour cela est d’être présent sur SSRN, PhilPapers ou arXiv',
+                        'Le seuil pour cela est d’être présent sur SSRN, PhilPapers, arXiv ou Hexagon',
                         'Ce qui n’existe que sur Zenodo n’entre dans aucune des deux rubriques'],
       'index.it.html': ['È stabilita anche la classificazione',
                         'Tutto il resto è trattato come working paper, preprint o MISC',
                         'Al momento nulla vi rientra',
-                        'La soglia per questo è la presenza su SSRN, PhilPapers o arXiv',
+                        'La soglia per questo è la presenza su SSRN, PhilPapers, arXiv o Hexagon',
                         'Ciò che esiste solo su Zenodo non entra in nessuna delle due sezioni'],
       'README.md': ['載ったものをどの枠で数えるかも決めてあります',
                     'ほかは全部、ワーキングペーパー・プレプリント・MISC として扱います',
@@ -2119,9 +2119,9 @@ section('10.59 自己紹介が名乗っていること');
        + '　査読 ' + (査読 ? 査読[1] + ' 篇' : '取れない') + '・学位 ' + (学位なし ? 'なし' : 'あり'));
   }
 
-  /* **論文以外の枠の件数は、置き場の表から数え直す。**下限は SSRN・PhilPapers・arXiv の
-   * どれかに載っていることで、Zenodo だけのものは数えない。doi-index.md の「別の所在」の表で、
-   * SSRN か PhilArchive（PhilPapers の側の置き場）か arXiv を持つ行を数え、現状評価の行と合わせる。
+  /* **論文以外の枠の件数は、置き場の表から数え直す。**下限は SSRN・PhilPapers・arXiv・Hexagon の
+   * どれかに載っていることで、Zenodo だけのものは数えない（Hexagon は 2026-12-23 に利用者が足した）。
+   * doi-index.md の「別の所在」の表で、SSRN か PhilArchive（PhilPapers の側の置き場）か arXiv か Hexagon を持つ行を数え、現状評価の行と合わせる。
    * **置き場が一つ消えれば、表から消えて数が動く。**散文の数だけが据え置きになる形を止める。 */
   {
     const di = read('docs/doi-index.md');
@@ -2130,12 +2130,12 @@ section('10.59 自己紹介が名乗っていること');
     const 表 = (i >= 0 && j > i) ? di.slice(i, j) : '';
     const 行 = 表.split('\n').filter((l) => /^\| [^-|]/.test(l) && l.indexOf('`10.5281/zenodo.') >= 0);
     /* **Zenodo に無い本文も数える。**正の列が無いので、所在は二列目にある。
-     * Zenodo を持たないことは、下限（SSRN・PhilPapers・arXiv）の外に出る理由にならない。 */
+     * Zenodo を持たないことは、下限（SSRN・PhilPapers・arXiv・Hexagon）の外に出る理由にならない。 */
     const k = 表.indexOf('### Zenodo に無い本文');
     const 無い = (k >= 0 ? 表.slice(k) : '').split('\n')
       .filter((l) => /^\| [^-|]/.test(l) && l.indexOf('| 論文 |') !== 0);
-    const 数 = 行.filter((l) => /SSRN `|PhilArchive `|arXiv `/.test(l.split('|')[3] || '')).length
-      + 無い.filter((l) => /SSRN `|PhilArchive `|arXiv `/.test(l.split('|')[2] || '')).length;
+    const 数 = 行.filter((l) => /SSRN `|PhilArchive `|arXiv `|Hexagon `/.test(l.split('|')[3] || '')).length
+      + 無い.filter((l) => /SSRN `|PhilArchive `|arXiv `|Hexagon `/.test(l.split('|')[2] || '')).length;
     const m = /^\| 論文以外の枠 \|[^|]*\| \*\*(\d+) 件\*\*/m.exec(read('docs/self-assessment.md'));
     ok('論文以外の枠の件数が、置き場の表から数え直したものと合う',
        m !== null && 行.length > 0 && Number(m[1]) === 数,
