@@ -182,6 +182,19 @@ What is to remain after death (the gravestone and posthumous name, the degree, O
 
 **21 courses, 42 credits — 16 required, 18 required elective, 8 elective (as of 23 December 2026)**
 
+**Credits left by division**
+
+| Division | Needed | Earned | Left |
+| --- | --- | --- | --- |
+| introductory | 14 | 14 | 0 |
+| basic | 12 | 12 | 0 |
+| advanced | 74 | 16 | 58 |
+| basic or advanced, either | 20 | 0 | 20 |
+| graduation project | 4 | 0 | 4 |
+| Total | 124 | 42 | 82 |
+
+The breakdown of the 124 credits needed to graduate is from ZEN University's admissions guide and its admissions FAQ. Each course's division (introductory, basic, advanced) is from the course list of ZENTO, an unofficial course planner (2026-12-23). The &quot;Category&quot; column above is the course attribute (required, required elective, elective), a different classification from the division.
+
 <!-- 自己紹介:ここまで -->
 
 </details>
