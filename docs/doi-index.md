@@ -191,6 +191,7 @@ budo-first-person-notes、family-history-archive、social-data-experiments の�
 | Fragmentarian Spiritual Individualism | `10.5281/zenodo.22064241` | PhilArchive `NEMFSI` |
 | 自己実験としての名乗り（英語版 Naming as Self-Experiment） | `10.5281/zenodo.22765695` | PhilArchive `NEMNAS` |
 | Trinity-Infinity Series II 改訂版 | `10.5281/zenodo.22058777` | SSRN `10.2139/ssrn.7446961` |
+| Resolution of the Golden-Window Conjecture and Related Results on β-Transformations with a Hole and on the Trinity-Infinity Series II Game（v2） | `10.5281/zenodo.25528468` | Hexagon `hexagon:2612.04870v2` |
 | A Naval Gazette Entry for Lieutenant Otani Tsune | `10.5281/zenodo.22055709` | SSRN `10.2139/ssrn.7449338`、Knowledge Commons `q36z2-98e12`、国立国会図書館 `info:ndljp/pid/15017939`、全国書誌（電子書籍編） [`R100000039-I15017939`](https://ndlsearch.ndl.go.jp/books/R100000039-I15017939) |
 
 PhilArchive の `NEMNAS` は、2026-12-07 に置きました。記号は利用者から受け取りました。
@@ -226,6 +227,7 @@ Zenodo に置いていないものです。いまの正本は下の所在です�
 | Celibacy, Attachment, and the Non-Reproducing Individual: A Psychiatric and Biological Re-examination of “The Nobility and Exemplarity of the Celibate Individual” | SSRN `10.2139/ssrn.7726682`、PhilArchive `NEMCAA-2` |
 | Legal Risk Management by Domain for Website Operation in the Age of AI: A Case Study of a Single Operator's Sites | SSRN `10.2139/ssrn.7744398` |
 | The Value of Public Boys' Schools: A Social-Scientific Perspective | SSRN `10.2139/ssrn.7744599`、PhilArchive `NEMTVO-3` |
+| Exact Rational Certificates for the Equilibrium Payoff Set of the Trinity-Infinity Series II Game G3: A Generator--Checker Pipeline | Hexagon `hexagon:2612.05764v1` |
 
 2026-10-13 の Figshare の稿は凍結しており、黄金比の窓の予想の (a) と (b) を予想のまま載せています。
 二つは、2026-11-18 に trinity-operator のノートの命題 8 と命題 9 で証明しました。(a) と (b) の式は既知の定理の特別な場合です。
