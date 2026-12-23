@@ -442,6 +442,22 @@ PDF の開示の節は、Claude Code と Muse を使ったことを書いてい�
 記録の説明の欄には、言語モデルの開示がありません。生成器と検査器を書いた道具の開示は、trinity-operator の `games/g3/README.md` にあります。
 稿の要旨の空欄は、次の版でこの DOI に替えると、利用者が知らせました。
 
+## G3 の面の形式化の技術報告（Figshare）
+
+三人のゲーム G3 の面 x1 = 1 の集合についての Lean 4 の形式化（g3-face-palomar）を、短い技術報告とコードの束にして Figshare に出しました。
+
+| 稿 | 所在 |
+| --- | --- |
+| A Lean 4 Formalisation of the Pure-Strategy Set on the Face x1 = 1 of the Three-Player Game G3: Scope, Assumptions and Checks | Figshare `10.6084/m9.figshare.35476471` |
+
+公開は 2026-12-23（07:56Z）です。番号は、利用者が予約して受け取り、知らせました。
+同じ日に、DataCite（状態は findable、種類は Preprint）と Figshare の API で確かめました。
+上げた二つのファイル（報告の PDF と、コミット `617598c` の束の zip）は、こちらの手元のものと MD5 まで同じです。
+束のコミットは、Palomar に PALOMAR-2026-12-23-000098 の版 1 として登録されたものです。番号は提出の頁で見たもので、2026-12-23 の時点では Palomar の公開データにまだ出ていません。
+報告の本文は Claude Code が書き、紙面と説明の欄で開示しています。Lean の形式化は Muse が書きました。どちらも著者ではありません。
+報告は CC BY 4.0、コードは MIT です。査読は受けていません。
+記録の頁の URL は、題を付ける前に番号を予約したため、`Untitled_Item` を含む形になっています。DOI からは正しく開きます。
+
 ## 削除された道具の記録（Harvard Dataverse）
 
 errata-check と deposit-check を、Harvard Dataverse に登録していました。
