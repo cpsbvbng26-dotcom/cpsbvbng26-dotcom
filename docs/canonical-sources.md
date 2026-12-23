@@ -265,7 +265,7 @@ Hexagon は、人のモデレーターが一本ずつ見て公開する場です
 
 | 作品 | 種類 | 所在 |
 | --- | --- | --- |
-| Sophaxis | 登録簿に載った自作運営サイト | ROAR `27422`、FAIRsharing `9430` |
+| Sophaxis | 登録簿に載った自作運営サイト | ROAR `27422`（FAIRsharing `9430` は記録が公開、キュレーターの審査待ち） |
 | 黄金比の窓の予想 定理 3.2(3) の条件付き Lean 4 形式化 | Palomar | `PALOMAR-2026-12-19-000318` |
 | Trinity-Infinity 第 4 論文 面 x1 = 1 上の純粋戦略の集合の Lean 4 形式化 | Palomar | `PALOMAR-2026-12-23-000098` |
 | 符号付きグラフの構造的均衡 | Lean Pool | `LeanPool/SignedGraphBalance` |
