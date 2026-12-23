@@ -2834,11 +2834,6 @@
         "sophaxis: verification/check.js"
       ],
       [
-        " に記録しています。収録が #,",
-        "件",
-        "sophaxis: verification/check.js"
-      ],
-      [
         "ぞれ学術誌の論文・本の章・本を ",
         "件",
         "sophaxis: verification/check.js"
@@ -4269,6 +4264,13 @@
       "語": "件",
       "文": "を置くことに改めました。狭める点はないので公開の日から効きます。王の正誤表の第 55 件に前の文を残しました。二つの規程が同じこ",
       "理由": "番号（王の正誤表の第 N 件）。数ではなく、行を指す"
+    },
+    {
+      "ファイル": "sophaxis/CHANGELOG.md",
+      "前": "is's own once #,",
+      "語": "works",
+      "文": "onsider a domain of Sophaxis's own once 1,000 works are listed. The op",
+      "理由": "直す前の文の中身を述べたもの。#309 で README から外した「収録が 1,000 件に達したら独自のドメインを検討する」文の数で、いまの数ではない"
     }
   ]
 }
