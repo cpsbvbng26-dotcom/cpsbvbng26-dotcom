@@ -393,6 +393,20 @@ v1 は、使った道具として Claude Code と Lean 4 だけを挙げてい�
 v1 は、版の履歴に置き換えられた版として残っています。
 DOI は付いていません。
 
+v2 の写しが、Zenodo に置かれました。
+利用者のアカウントで、Muse が登録しました。2026-12-23 に利用者が知らせました。
+
+| 稿 | 所在 |
+| --- | --- |
+| v2 の写し（Preprint） | Zenodo `10.5281/zenodo.25528468`（全版用 `10.5281/zenodo.25528467`） |
+
+2026-12-23 に、Zenodo の API と DataCite で、公開されていることを確かめました。
+記録は版の欄に「Hexagon 2612.04870v2 (identical copy)」と書き、Hexagon の v2 と同一（IsIdenticalTo）と結んでいます。
+Hexagon の PDF とのバイトの照合はしていません。ここから Hexagon に届かないためです。
+Figshare の稿（`10.6084/m9.figshare.35050300`）の新しい版（IsNewVersionOf）としても結んでいます。
+PDF の開示の節は、Claude Code と Muse を使ったことを書いています。
+記録の説明の欄は空で、言語モデルの開示は PDF の中にだけあります。
+
 ## G3 の証書の稿（Hexagon）
 
 三人のゲーム G3 の均衡集合の証書の稿が、Hexagon に公開されました。
@@ -408,8 +422,23 @@ DOI は付いていません。
 証書と、生成器と、独立の検査器は、trinity-operator の `games/g3/` にあります（PR #102）。
 頁は、文の出どころを「主に言語モデルが書き、一部を人が確かめて理解した」と示し、使った道具として Claude Code と Muse を挙げています。
 要旨の中に、証書の Dataset の DOI を入れる場所が「[DOI to be inserted at publication]」のまま残っています。
-Dataset はまだ出ておらず、DOI もありません。
-DOI は付いていません。
+稿そのものに DOI は付いていません。
+
+証書の Dataset が、Zenodo に出ました。
+利用者のアカウントで、Muse が登録しました。2026-12-23 に利用者が知らせました。
+
+| 稿 | 所在 |
+| --- | --- |
+| G3 の証書（Dataset） | Zenodo `10.5281/zenodo.25547586`（全版用 `10.5281/zenodo.25547585`） |
+
+2026-12-23 に、Zenodo の API と DataCite で、公開されていることを確かめました。
+版は 1.0.0、公開日は 2026-12-22、ライセンスは CC BY 4.0 です。
+中身は、証書の JSON と、検査の結果の表（CSV）です。
+証書の JSON はすべて、trinity-operator のコミット `98f1b2b` の `games/g3/certificates/` と、md5 と大きさが一致しました。
+稿（IsDocumentedBy）と、解決の稿の v2（IsDerivedFrom）に結んでいます。
+生成器と検査器は、この記録に入っていません。GitHub にだけあります。
+記録の説明の欄には、言語モデルの開示がありません。生成器と検査器を書いた道具の開示は、trinity-operator の `games/g3/README.md` にあります。
+稿の要旨の空欄は、次の版でこの DOI に替えると、利用者が知らせました。
 
 ## 削除された道具の記録（Harvard Dataverse）
 
