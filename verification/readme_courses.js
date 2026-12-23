@@ -121,11 +121,26 @@ function readPath(html) {
     if (list && !items.length) {
       throw new Error('path-courses を読めませんでした。属性の並びが変わった疑いがあります。');
     }
+    /* 科目区分ごとの残り。**頁に表があるなら README にも出す。**数は頁が数えたものを写すだけ。 */
+    const remLabel = /<p class="path-remaining-label">([\s\S]*?)<\/p>/.exec(row);
+    const remTable = /<table class="aims-table path-remaining">([\s\S]*?)<\/table>/.exec(row);
+    const remNote = /<p class="path-remaining-note">([\s\S]*?)<\/p>/.exec(row);
+    const cells = (re, t) => [...t.matchAll(re)].map((m) => strip(m[1]));
+    const remaining = remTable ? {
+      label: strip(remLabel ? remLabel[1] : ''),
+      head: cells(/<th[^>]*>([\s\S]*?)<\/th>/g, remTable[1]),
+      rows: [...remTable[1].matchAll(/<tr data-need[^>]*>([\s\S]*?)<\/tr>/g)].map((r) => cells(/<td>([\s\S]*?)<\/td>/g, r[1])),
+      note: strip(remNote ? remNote[1] : ''),
+    } : null;
+    if (remTable && (!remaining.rows.length || remaining.rows.some((r) => r.length !== remaining.head.length))) {
+      throw new Error('path-remaining を読めませんでした。表の形が変わった疑いがあります。');
+    }
     return {
       name: strip(name ? name[1] : ''),
       state: strip(state ? state[1] : ''),
       total: strip(note ? note[1] : ''),
       items,
+      remaining,
     };
   });
 }
@@ -170,6 +185,13 @@ function blockFor(page, lang) {
     r.items.forEach((c) => out.push(
       `| ${c.name} | ${c.category} | ${c.credits} | ${c.grade || ''} |`));
     out.push('', `**${r.total}**`, '');
+    if (r.remaining) {
+      const m = r.remaining;
+      out.push(`**${m.label}**`, '', '| ' + m.head.join(' | ') + ' |', '|' + m.head.map(() => ' --- |').join(''));
+      m.rows.forEach((x) => out.push('| ' + x.join(' | ') + ' |'));
+      out.push('');
+      if (m.note) out.push(m.note, '');
+    }
   });
   out.push(MARK[1]);
   return out.join('\n');
