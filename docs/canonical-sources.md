@@ -257,6 +257,25 @@ Hexagon は、人のモデレーターが一本ずつ見て公開する場です
 通らなかったものを研究の透明性のために置いておく場として扱います。
 引用に使う正の DOI が Zenodo であることは変わりません。
 
+**作品の枠に入れるものも限っています**。
+リポジトリの登録簿に載った自作運営サイト、Palomar の登録、Lean Pool への取り込み、aiXiv.science の稿のどれかです。
+2026-12-23 に利用者が決めました。
+リポジトリの登録簿は、ROAR や FAIRsharing のように、リポジトリを登録する場を指します。大学の機関リポジトリそのものではありません。
+どの場も査読をしていません。載ったことは、場の基準を満たしたことだけを示します。
+
+| 作品 | 種類 | 所在 |
+| --- | --- | --- |
+| Sophaxis | 登録簿に載った自作運営サイト | ROAR `27422`、FAIRsharing `9430` |
+| 黄金比の窓の予想 定理 3.2(3) の条件付き Lean 4 形式化 | Palomar | `PALOMAR-2026-12-19-000318` |
+| 符号付きグラフの構造的均衡 | Lean Pool | `LeanPool/SignedGraphBalance` |
+| Machine-mediated Rediscovery | aiXiv.science | `aixiv.261024.000001` |
+
+Machine-mediated Rediscovery は、SSRN と PhilArchive にも載っているので、論文以外の枠にも数えています。
+
+**researchmap の公開範囲は、研究者のみを基本にしています**。
+一般に公開するのは、数学の項目と平和活動の項目だけです。
+2026-12-23 に利用者が決めました。
+
 HAL は 2001年に École normale supérieure で始まり、のちに CCSD へ移っています。
 PhilPapers Foundation は David Bourget（Western）と David Chalmers（NYU・ANU）が
 共同で運営しています。どちらも同じ等級です。
