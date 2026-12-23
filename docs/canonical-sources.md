@@ -250,7 +250,9 @@ researchmap と PhilPeople と Kudos は、面と置き場が同じ一つです�
 プレプリント・MISC として扱います（[submission-disclosure.md](submission-disclosure.md) の
 2026-09-26 の節）。
 
-**論文以外の枠の下限は、SSRN・PhilPapers・arXiv のどれかに載っていることです**。
+**論文以外の枠の下限は、SSRN・PhilPapers・arXiv・Hexagon のどれかに載っていることです**。
+Hexagon は 2026-12-23 に足しました。利用者が決めました。
+Hexagon は、人のモデレーターが一本ずつ見て公開する場です。arXiv と同じく、査読ではなくモデレーションを通っています。
 **Zenodo にしか無いものは、業績の枠に入れません**。Zenodo は、それらのスクリーニングを
 通らなかったものを研究の透明性のために置いておく場として扱います。
 引用に使う正の DOI が Zenodo であることは変わりません。
