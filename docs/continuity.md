@@ -61,6 +61,24 @@ justice-and-algorithms は、取得の途中で通信が切れ、読めません
 | trinity-operator | 2026-12-23 02:54 | `swh:1:snp:1d5535bdac7ae557b8535662340e34fc9a2a59c3` | `swh:1:rev:2e04c342e93cadd02179428a0ffe4187a8d4016a` |
 
 どの main も、保存の時点の各リポジトリの main のマージコミットと同じでした。手元の git で確かめました。
+
+同じ日の 14:21〜14:23（協定世界時）に、Muse が Save code now で、次のリポジトリの保存を頼みました。
+どれを頼むかは、Claude が決めました。研究と道具のリポジトリに限っています。
+sophaxis は頼んでいません。削除の規程で消すと約束した記録が、保存に残るためです。
+値は、Muse が 2026-12-24（日本時間）に visits の頁で読んだものです。どの保存も full でした。
+Claude は、この保存の値を Software Heritage から読んでいません。
+main の完全な hash は、Muse が読んだ短い形から、手元の git で引きました。
+
+| リポジトリ | 保存の日時（協定世界時） | スナップショット | そのときの main |
+| --- | --- | --- | --- |
+| trinity-ii-game | 2026-12-23 14:21 | `swh:1:snp:789aac1992a4efc48527c0d835723170f739ec39` | `swh:1:rev:5f3766f6436065acb9e781fef72e97009e0c4286` |
+| golden-window-resolution | 2026-12-23 14:22 | `swh:1:snp:e619329d68c6fb5261ed5d6b1f6bc4522ddc3ba9` | `swh:1:rev:2c30add935dde6beea4dd4466038c64fcdf12be9` |
+| trinity-infinity | 2026-12-23 14:22 | `swh:1:snp:d4f221032a65eaed48f97fa8bb56624626d8a178` | `swh:1:rev:5ef44998c72ea9715a7cc0d2ae11aaf8fdaf1843` |
+| errata-check | 2026-12-23 14:22 | `swh:1:snp:c366ff6527f672291d65d651165540ebbf616498` | `swh:1:rev:d76e4cb2a90735ee440057ae5e361d23dc629292` |
+| deposit-check | 2026-12-23 14:23 | `swh:1:snp:98da49cdb1891cfab61bb98d90b38e2942dd3978` | `swh:1:rev:2c29e57cafab57e86d119d6533c8fa28f690abe0` |
+| verification-hub | 2026-12-23 14:23 | `swh:1:snp:9794c334f3d453ba942df5ae000597960d5250f8` | `swh:1:rev:34bccacf4d1e8188db47b8844eb837be1ed4f09c` |
+
+この表の main も、保存の時点の各リポジトリの main の先端と同じでした。手元の git で確かめました。
 上の 2026-12-08 の表は、その日の値として残しています。
 保存はコードを残すもので、査読でも索引でもありません。
 
