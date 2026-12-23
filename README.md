@@ -431,7 +431,7 @@ Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 
 
 ## Verification
 
-このリポジトリは、push のたびに 2452 項目の検査を通します。依存パッケージはありません。
+このリポジトリは、push のたびに 2453 項目の検査を通します。依存パッケージはありません。
 
 <details>
 <summary>検査の内訳</summary>
@@ -439,7 +439,7 @@ Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 
 ```
 node verification/check_text.js      # 誤変換とバッジ記法
 node verification/check_contrast.js  # 配色の読みやすさ 1329 項目
-node verification/check_site.js      # サイトの構造 1033 項目
+node verification/check_site.js      # サイトの構造 1034 項目
 node verification/check_trinity.js   # 作用素の数値 90 項目
 ```
 

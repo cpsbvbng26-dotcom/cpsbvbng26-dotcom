@@ -426,7 +426,7 @@ Completion badges from Anthropic's Claude Academy, earned in December 2026, in t
 
 ## Verification
 
-**Every push runs 2452 checks.** There are no dependencies to install.
+**Every push runs 2453 checks.** There are no dependencies to install.
 
 <details>
 <summary>What the checks cover</summary>
@@ -434,7 +434,7 @@ Completion badges from Anthropic's Claude Academy, earned in December 2026, in t
 ```
 node verification/check_text.js      # miscoversions and badge markup
 node verification/check_contrast.js  # colour contrast, 1329 checks
-node verification/check_site.js      # site structure, 1033 checks
+node verification/check_site.js      # site structure, 1034 checks
 node verification/check_trinity.js   # operator numerics, 90 checks
 ```
 
