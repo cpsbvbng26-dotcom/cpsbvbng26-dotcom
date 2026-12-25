@@ -4,7 +4,7 @@ On 2026-11-08 the background and daily life that opened the README were moved to
 On 2026-11-21, aiki taiso was added to the daily routine.
 On 2026-11-23, the tokushin course of Utsunomiya Junior College Attached High School (宇短附特進) was added to the schools that admitted me.
 On 2026-12-05, the "In one phrase" line and the sentence on the Wantedly scouting offers were moved here from the top of the README.
-On 2026-12-25, a sentence on table tennis in junior high was added.
+On 2026-12-25, a sentence on table tennis in junior high was added, with a paragraph that links table tennis and aikido through classical mechanics.
 
 Japanese: [来歴と暮らし](personal.md)
 
@@ -22,6 +22,8 @@ In junior high I was on the table tennis team. My best results were the last 32 
 
 Each morning begins with a breakfast set and coffee at a café inside the station; each evening closes with a drink at home.
 Aiki taiso (合氣体操), the exercises of aikido, is also part of each day.
+
+I think that table tennis and aikido both lean strongly on applications of classical mechanics. Table tennis deals with the spin and trajectory of the ball; aikido deals with the body's centre of gravity and moments. Including the half year I spent at a school designated as a Super Science High School, most of my interests and experience lie on the science side. At university, though, I mainly study philosophy and practice, so not all of it is science.
 
 Since coming of age I have lived on my own, going home only at New Year. I hold net financial assets, and have paid all my tuition and hobby expenses since adulthood myself.
 
