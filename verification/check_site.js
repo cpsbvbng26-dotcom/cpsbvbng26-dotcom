@@ -495,33 +495,17 @@ ENTRIES.forEach((page) => {
   ok(page + ' の核の節に、核でないものが混ざっていない', leaked.length === 0, leaked.join(', '));
 });
 
-/* 資格・バッジは /cv にある。入口にも notes にも無いこと。 */
-ok('cv.html に修了証 8 件がある',
-   (read('cv.html').match(/openbadge-global|courses\.edx\.org\/certificates/g) || []).length >= 8);
-
-/* Claude Academy の修了バッジ（2026-12-01 に 3 件）。学部二年次に得たので、上の学部一年時の八件には入れない。
- * 説明が名乗る合計と、注記が名乗る Claude Academy の件数を、並ぶカードから数え直す（決めごと 5）。
- * 最後のクイズで言語モデルの補助を使ったことの断り（決めごと 8）が、cv.html と README の日英にあること。 */
+/* MOOC の修了証は載せない。2026-12-25 に、本人が求めて、edX・東北大学 MOOC・Claude Academy の修了証を
+ * CV と README と生成元から外した。それまでここは、cv.html の修了証 8 件と、Claude Academy の件数と断りを数えていた。
+ * 数える相手が無くなったので、外したものが戻っていないことを見る。入口とノートは、下の確かめが見る。 */
 {
-  const cv = read('cv.html');
-  const カード = (cv.match(/class="cert reveal"/g) || []).length;
-  const academy = [...new Set(cv.match(/https:\/\/academy\.claude\.com\/verify\/[0-9a-f]{32}/g) || [])];
-  const 合計 = /修了証・オープンバッジ (\d+) 件と/.exec(cv);
-  const 名乗る = /Claude Academy の (\d+) 件は、学部二年次/.exec(cv);
-  ok('cv.html の説明が名乗る修了証の合計が、並ぶカードの数と合う',
-     !!合計 && Number(合計[1]) === カード, (合計 ? 合計[1] : '無し') + ' / ' + カード);
-  ok('cv.html の注記が名乗る Claude Academy の件数が、確認ページへのリンクの数と合う',
-     !!名乗る && Number(名乗る[1]) === academy.length, (名乗る ? 名乗る[1] : '無し') + ' / ' + academy.length);
-  const 断り = { 'cv.html': '最後のクイズに答えるときに、言語モデルの補助を使っています',
-    'README.md': '最後のクイズに答えるときに、言語モデルの補助を使っています',
-    'README.en.md': 'a language model helped with the answers to the final quizzes' };
-  const 無い = Object.keys(断り).filter((f) => read(f).indexOf(断り[f]) < 0);
-  ok('Claude Academy の修了バッジに、クイズで言語モデルの補助を使った断りがある', 無い.length === 0, 無い.join(', '));
-  ['README.md', 'README.en.md'].forEach((f) => {
-    const md = read(f);
-    const miss = academy.filter((u) => md.indexOf(u) < 0);
-    ok(f + ' に cv.html の Claude Academy のバッジが全部ある', academy.length > 0 && miss.length === 0, miss.join(', '));
+  const MOOC = /openbadge-global|courses\.edx\.org\/certificates|academy\.claude\.com\/verify|CS50|HarvardX|EPFLx|\bedX\b|東北大学 MOOC|Tohoku University MOOC|Claude Academy|オープンバッジ|[Oo]pen [Bb]adge/;
+  ['cv.html', 'README.md', 'README.en.md'].forEach((f) => {
+    const m = MOOC.exec(read(f));
+    ok(f + ' に MOOC の修了証が無い', !m, m ? m[0] : '');
   });
+  ok('壊して確かめる：cv.html に edX の検証ページへのリンクを戻すと、上の確かめが落ちる',
+     MOOC.test(read('cv.html') + '<a href="https://courses.edx.org/certificates/0">'));
 }
 ok('cv.html から核へ戻れる', /href="\.\/index\.html"/.test(read('cv.html')));
 ENTRIES.concat(['notes/index.html', 'notes/index.en.html']).forEach((f) => {
@@ -1872,42 +1856,30 @@ section('10.59 自己紹介が名乗っていること');
 
   /* **「学部一年時の実績」は、時が経つほど大きく読める。**学年が上がっても
    * 同じ量のままなら、書いた側が黙って得をする。**だから量のほうを機械で数える。**
-   * 修了証も同じ段に入れている。**八件という数は、cv.html から数え直す。**（2026-12-01 に EPFLx の線形代数を足して七件から八件にした） */
+   * 2026-12-25 に、本人が求めて MOOC の修了証をこの段から外し、並べるものを四つから三つにした。 */
   {
     const 一年 = {
-      'index.html': ['edX と東北大学 MOOC の修了証も、学部一年の前半で得ています',
-                     'そして、次の四つは学部一年時の実績です',
+      'index.html': ['次の三つは、学部一年時の実績です',
                      'Sophaxis と deposit-check は、学部二年次に始めたものです',
-                     '日付そのものは突き合わせていません', '在籍の開始日も、ここには書きません'],
-      'index.en.html': ['finished in the first half of the first undergraduate year',
-                        'these four are the work of that first undergraduate year',
+                     '在籍の開始日は、ここには書きません'],
+      'index.en.html': ['These three are the work of the first undergraduate year',
                         'Sophaxis and deposit-check were begun in the second undergraduate year',
-                        'The dates themselves have been checked against nothing',
-                        'The enrolment date is not printed here either'],
-      'index.de.html': ['in der ersten Hälfte des ersten Studienjahres abgeschlossen',
-                        'Und diese vier sind die Arbeit dieses ersten Studienjahres',
+                        'The enrolment date is not printed here.'],
+      'index.de.html': ['Diese drei sind die Arbeit des ersten Studienjahres',
                         'Sophaxis und deposit-check wurden im zweiten Studienjahr begonnen',
-                        'Die Daten selbst sind mit nichts abgeglichen',
-                        'Das Datum der Einschreibung steht hier ebenfalls nicht'],
-      'index.fr.html': ['achevées dans la première moitié de la première année de licence',
-                        'ces quatre-là sont le travail de cette première année',
+                        'Das Datum der Einschreibung steht hier nicht.'],
+      'index.fr.html': ['Ces trois-là sont le travail de la première année de licence',
                         'Sophaxis et deposit-check ont été commencés en deuxième année de licence',
-                        'Les dates elles-mêmes n’ont été confrontées à rien',
-                        'La date d’inscription n’est pas imprimée ici non plus'],
-      'index.it.html': ['conclusi nella prima metà del primo anno del corso di laurea',
-                        'questi quattro sono il lavoro di quel primo anno',
+                        'La date d’inscription n’est pas imprimée ici.'],
+      'index.it.html': ['Questi tre sono il lavoro del primo anno del corso di laurea',
                         'Sophaxis e deposit-check sono stati avviati nel secondo anno',
-                        'Le date stesse non sono state confrontate con nulla',
-                        'Anche la data di immatricolazione non è stampata qui'],
-      'README.md': ['edX と東北大学 MOOC の修了証も、学部一年の前半で得ています',
-                    'そして、次の四つは学部一年時の実績です',
+                        'La data di immatricolazione non è stampata qui.'],
+      'README.md': ['次の三つは、学部一年時の実績です',
                     'Sophaxis と deposit-check は、学部二年次に始めたものです',
-                    '日付そのものは突き合わせていません', '在籍の開始日も、ここには書きません'],
-      'README.en.md': ['finished in the first half of the first undergraduate year',
-                       'these four are the work of that first undergraduate year',
+                    '在籍の開始日は、ここには書きません'],
+      'README.en.md': ['These three are the work of the first undergraduate year',
                        'Sophaxis and deposit-check were begun in the second undergraduate year',
-                       'The dates themselves have been checked against nothing',
-                       'The enrolment date is not printed here either'],
+                       'The enrolment date is not printed here.'],
     };
     const 落ち = [];
     Object.keys(一年).forEach((f) => {
@@ -1937,7 +1909,7 @@ section('10.59 自己紹介が名乗っていること');
     const 続きDOI = 目録.works.filter((w) => w.begun && w.begun.period === 'first'
       && /^学部一年次の成果（.*）の続き$/.test(w.begun.ja || '')).map((w) => w.doi).filter(Boolean);
     /* **並べた四つの数を、それぞれの出どころから数え直す。**篇は論文の頁、
-     * DOI は doi-index.md の表、リポジトリは joss.md の表、修了証は cv.html である。
+     * DOI は doi-index.md の表、リポジトリは joss.md の表である。
      * **一つ増えて散文が据え置きになる形を止める。** */
     const di = read('docs/doi-index.md');
     /* 論文の頁を持つ篇に、Zenodo に無い本文の表の行を足す。頁はまだ無いが、プレプリントではある。 */
@@ -1956,15 +1928,12 @@ section('10.59 自己紹介が名乗っていること');
     const jo = read('docs/joss.md');
     const 十 = jo.slice(jo.indexOf('## 十の状態'), jo.indexOf('## 門 1'));
     const リポジトリ = (十.match(/^\| [a-z][a-z0-9-]* \| /gm) || []).length;
-    const 修了証 = new Set((read('cv.html')
-      .match(/https:\/\/(?:courses\.edx\.org\/certificates|www\.openbadge-global\.com)\/[^"]+/g) || [])).size;
     const ずれ = [];
     if (篇 !== 8) ずれ.push('篇 ' + 篇);
     if (DOI !== 15) ずれ.push('Zenodo の DOI ' + DOI);
     if (!二年DOI.includes('10.5281/zenodo.23114131')) ずれ.push('「30歳魔法使い」を目録が学部二年次としていない');
     if (リポジトリ !== 10) ずれ.push('リポジトリ ' + リポジトリ);
-    if (修了証 !== 8) ずれ.push('修了証 ' + 修了証);
-    const 散文 = ja.indexOf('八篇のプレプリント、Zenodo の 15 件、十のリポジトリ、修了証とオープンバッジの八件') >= 0;
+    const 散文 = ja.indexOf('八篇のプレプリント、Zenodo の 15 件、十のリポジトリ。') >= 0;
     /* 五言語とも、同じ数と、二年次に置いた一篇の断りを書く。 */
     const 五言語 = {
       'index.html': ['八篇のプレプリント、Zenodo の 15 件', '「30歳魔法使い」都市伝説の構造分析（2026-10-03 公開）は、学部二年次のものです'],
@@ -1977,24 +1946,24 @@ section('10.59 自己紹介が名乗っていること');
       /* 現状評価は全部を含む 16 件を置く。一年時の 15 件がどちらの数かを、同じ欄で言い分ける。 */
       'docs/self-assessment.md': ['「Zenodo の 15 件」は、この一篇を除いた数'],
       /* 2026-11-18（決めごと 5）。開示の頁の内訳の表も、同じ数え直しの数を書く。 */
-      'docs/submission-disclosure.md': ['| Zenodo の DOI | 15 件 | `doi-index.md` の表 |', '| 修了証とオープンバッジ | 8 件 | `cv.html` の検証リンク |'],
+      'docs/submission-disclosure.md': ['| Zenodo の DOI | 15 件 | `doi-index.md` の表 |'],
     };
     Object.entries(五言語).forEach(([f, xs]) => xs.forEach((x) => { if (read(f).indexOf(x) < 0) ずれ.push(f + ' に「' + x.slice(0, 20) + '」が無い'); }));
-    /* 「次の四つ」は、すぐ後ろに並べた項目の数である。**語で書いた数も数える。**（決めごと 5） */
+    /* 「次の三つ」は、すぐ後ろに並べた項目の数である。**語で書いた数も数える。**（決めごと 5） */
     const 並び = {
-      'index.html': ['次の四つ', '八篇のプレプリント、Zenodo の 15 件、十のリポジトリ、修了証とオープンバッジの八件。', '、'],
-      'index.en.html': ['these four', 'Eight preprints, 15 Zenodo DOIs, ten repositories, eight certificates and open badges.', ', '],
+      'index.html': ['次の三つ', '八篇のプレプリント、Zenodo の 15 件、十のリポジトリ。', '、'],
+      'index.en.html': ['These three', 'Eight preprints, 15 Zenodo DOIs, ten repositories.', ', '],
     };
-    const 四ずれ = Object.keys(並び).filter((f) => {
+    const 三ずれ = Object.keys(並び).filter((f) => {
       const [語, 列, 区切り] = 並び[f];
       const h = read(f);
       const n = 列.replace(/\.$|。$/, '').split(区切り).length;
-      return h.indexOf(語) < 0 || h.indexOf(列) < 0 || n !== 4;
+      return h.indexOf(語) < 0 || h.indexOf(列) < 0 || n !== 3;
     });
-    ok('「次の四つ」が、すぐ後ろに並べた項目の数と合う', 四ずれ.length === 0, 四ずれ.join(', ') || '日英とも 4');
-    ok('学部一年時の実績として並べた四つの数が、数え直したものと合う',
+    ok('「次の三つ」が、すぐ後ろに並べた項目の数と合う', 三ずれ.length === 0, 三ずれ.join(', ') || '日英とも 3');
+    ok('学部一年時の実績として並べた三つの数が、数え直したものと合う',
        ずれ.length === 0 && 散文,
-       ずれ.length ? ずれ.join(', ') : (散文 ? '8 / 15 / 10 / 8（二年次の一篇を除く）' : '散文の並びが無い'));
+       ずれ.length ? ずれ.join(', ') : (散文 ? '8 / 15 / 10（二年次の一篇を除く）' : '散文の並びが無い'));
   }
 
   /* **暫定の IQ は、数と一緒に条件と断りを置く。**数だけが残ると、監督付きの検査の結果に読める。
@@ -2584,13 +2553,12 @@ const entryOf = (md) => {
   ok(f + ' の入口に複数ブランドの並列が無い', found.length === 0, found.join(', '));
 });
 
-/* 資格と外部プロフィールは消していない。折りたたんで下に置いてある。 */
+/* 外部プロフィールは消していない。折りたたんで下に置いてある。
+ * MOOC の修了証は 2026-12-25 に外した（本人が求めた）。戻っていないことは上の確かめが見る。 */
 ['README.md', 'README.en.md'].forEach((f) => {
   const md = read(f);
-  ok(f + ' が修了証 8 件を残している',
-     (md.match(/openbadge-global|courses\.edx\.org\/certificates/g) || []).length >= 8);
-  ok(f + ' が修了証と外部プロフィールを折りたたんでいる',
-     (md.match(/<details>/g) || []).length >= 2);
+  ok(f + ' が外部プロフィールを折りたたんでいる',
+     (md.match(/<details>/g) || []).length >= 1);
 });
 
 /* 外部プロフィールの一覧は 4 か所にある。README 二つ、cv.html、そして
@@ -2677,13 +2645,9 @@ LD_PAGES.forEach((page) => {
   ok(page + ' の JSON-LD が、本文に無い資料を主張していない',
      orphan.length === 0, orphan.join(', '));
 
-  /* 修了証は cv.html にだけある。他のページの JSON-LD が持っていないこと。 */
+  /* 修了証は、どの頁の JSON-LD も持たない。cv.html の分は、2026-12-25 に MOOC の修了証と一緒に外した。 */
   const hasCred = graph.some((n) => n.hasCredential);
-  if (page === 'cv.html') {
-    ok('cv.html の JSON-LD が修了証を持っている', hasCred);
-  } else {
-    ok(page + ' の JSON-LD が修了証を持っていない', !hasCred);
-  }
+  ok(page + ' の JSON-LD が修了証を持っていない', !hasCred);
 });
 
 /* 核から外した資料は、notes の JSON-LD が引き継いでいること。

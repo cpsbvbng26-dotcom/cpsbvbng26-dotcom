@@ -71,8 +71,6 @@
 
 ## 自己紹介
 
-edX の修了証を、技術の目安として先に書きます。線形代数のほかは、どれも入門の課程です。CS50x（HarvardX）は計算機科学の入門です。C・Python・SQL・Web の課題を全部出し、最終課題を作って修了しました。プログラムを一から書いて動かせる、という目安です。CS50AI（HarvardX）は Python による人工知能の入門です。探索・論理推論・確率・最適化・機械学習・ニューラルネットワーク・言語処理を、課題として実装しました。古典的な手法を自分で組める、という目安です。CC0201EN（IBM）は、コンテナ・Kubernetes・OpenShift の入門です。コンテナを作って動かす演習を含みます。ER22.1x（HarvardX）は政治哲学の講義 Justice で、技術の修了証ではありません。Algebre3X（EPFLx）は、ローザンヌ連邦工科大学のオンライン講座 EPFLx の、線形代数の第 3 部です。受講の規約も書いておきます。CS50 の二講座は、答えやコードを示したり補ったりする外部の生成系の道具（ChatGPT・Claude・Copilot・Gemini など）を使うことを、学業上の不正として禁じています。認められているのは、CS50 自身の道具（CS50 Duck）だけです。edX の Honor Code は、協働が明示的に認められていない限り、試験と課題を自分で仕上げることを求めています。規約を守ったことを、こちらから証明する手段はありません。ただし規約の上では、守ったものとして上の修了証が発行されています。
-
 現在、ZEN大学 知能情報社会学部 知能情報社会学科に在籍しています（秋入学一期生）。文理を横断する課程です。あわせて、2024 年 10 月頃から、個人事業主として働いています。大学を卒業したあとも個人事業主として働き、そののちウェールズ大学トリニティ・セント・デイヴィッド（UWTSD）の MBA プログラムに進むのが、暫定の計画です。日本ではヒューマンアカデミーが運営している課程です。
 
 大学では主に**哲学**と**実務**を学んでいます。**数学**の科目も取ることができます。修得した科目は [CV](https://cpsbvbng26-dotcom.vercel.app/cv.html) に並べてあります。一方、この場所に置いているのは、コンピュータサイエンスと人工知能の学習のほうです。
@@ -93,7 +91,7 @@ edX の修了証を、技術の目安として先に書きます。線形代数�
 
 ここまでのプレプリントは、趣味として書いたものです。どれも査読を受けていません。これは謙遜ではありません。上に並べたことからの帰結です —— 受け付けの門は通りましたが、論証を見た者はいません。数学の三篇は既知の模型の特殊例で、分野への寄与はゼロです。趣味の研究は、学部一年で卒業しました。これからのものは、趣味と呼ばずに済む形で書きます。
 
-edX と東北大学 MOOC の修了証も、学部一年の前半で得ています。八件あります。そして、次の四つは学部一年時の実績です。八篇のプレプリント、Zenodo の 15 件、十のリポジトリ、修了証とオープンバッジの八件。「30歳魔法使い」都市伝説の構造分析（2026-10-03 公開）は、学部二年次のものです。独身論の続き（貞潔の話の延長）にあたり、この四つには数えていません。Sophaxis と deposit-check は、学部二年次に始めたものです。最初のコミットは、協定世界時（UTC）で 2026-10-30 と 2026-11-02 です。新しい主題は JOSS などの経路で進めると決めてあり、二つとも道具として JOSS に出します。日付そのものは突き合わせていません。修了証に印字されてはいますが、この作業環境から edX にも発行機関にも届きません。在籍の開始日も、ここには書きません。書けば、確かめていない日付を印字することになります。
+次の三つは、学部一年時の実績です。八篇のプレプリント、Zenodo の 15 件、十のリポジトリ。「30歳魔法使い」都市伝説の構造分析（2026-10-03 公開）は、学部二年次のものです。独身論の続き（貞潔の話の延長）にあたり、この三つには数えていません。Sophaxis と deposit-check は、学部二年次に始めたものです。最初のコミットは、協定世界時（UTC）で 2026-10-30 と 2026-11-02 です。新しい主題は JOSS などの経路で進めると決めてあり、二つとも道具として JOSS に出します。在籍の開始日は、ここには書きません。書けば、確かめていない日付を印字することになります。
 
 出す先も決めてあります。独学で進めたものは、ダイヤモンド・オープンアクセスの場か、分野の区分で Q1 の誌にしか出しません —— ダイヤモンド・オープンアクセスは、読む側からも書く側からも金を取らない場です。Q1 は、Scimago（SJR）の、その分野の区分で、出した年の最新の版で Q1 であることとします。誌に出すために払うお金は、名目を問わず払いません。そして、無償を謳う勧誘にも応じません —— 費用が掛かる時点で、通ったのは選別ではなく支払いです。この規則は、すでに一度使っています。出版社から書籍化の勧誘が届き、返信していません（受けた勧誘）。相手を評価したのではありません —— 実在も実績も査読の有無も確かめていません。決めたのは、自分の側の規則です。
 
@@ -217,7 +215,7 @@ edX と東北大学 MOOC の修了証も、学部一年の前半で得ていま�
 
 > 公開しているものは、すべて査読を受けていない。 学術誌にも会議にも通していない。DOI があることは、査読を受けたことを意味しない。
 
-このサイトのトップも、この核だけが見えるようにしてあります。哲学の三篇・史料ノートは消さずに [ノート](https://cpsbvbng26-dotcom.vercel.app/notes/index.html) に、修了証・外部プロフィールは [CV](https://cpsbvbng26-dotcom.vercel.app/cv.html) に移してあります。
+このサイトのトップも、この核だけが見えるようにしてあります。哲学の三篇・史料ノートは消さずに [ノート](https://cpsbvbng26-dotcom.vercel.app/notes/index.html) に、修得した科目・外部プロフィールは [CV](https://cpsbvbng26-dotcom.vercel.app/cv.html) に移してあります。
 
 トップ（`index.html` / `index.en.html`）と `cv.html` は、自作の生成器 [researcher-profile](https://github.com/cpsbvbng26-dotcom/researcher-profile) の出力です。手では編集せず、あちらの `site.json` / `site.en.json` / `cv.json` を直して `node build.js` を回します。
 
@@ -297,92 +295,6 @@ Trinity-Infinity の三篇は、論文ではなく、数学的な試みとして
 
 ---
 
-## Credentials
-
-<details>
-<summary>修了証・オープンバッジ 計 33 件（各バッジは発行機関の検証ページに繋がる）</summary>
-
-**edX**（5 件）
-
-[![Algebre3X: Algèbre Linéaire (Partie 3)](https://img.shields.io/badge/edX-Algebre3X%20Alg%C3%A8bre%20Lin%C3%A9aire%20%28Partie%203%29-02262B?style=for-the-badge)](https://courses.edx.org/certificates/1f599a00524f4474a6c8d490f3ee1fcb)
-
-[![CC0201EN: Introduction to Containers, Kubernetes and OpenShift](https://img.shields.io/badge/edX-CC0201EN%20Containers%2C%20Kubernetes%20%26%20OpenShift-02262B?style=for-the-badge)](https://courses.edx.org/certificates/09bd51313ed94fdd8b694164f6745316)
-
-[![CS50AI: Introduction to Artificial Intelligence with Python](https://img.shields.io/badge/edX-CS50AI%20Artificial%20Intelligence%20with%20Python-02262B?style=for-the-badge)](https://courses.edx.org/certificates/a746620b6d7d45b583cb41b125e5f807)
-
-[![CS50x: Introduction to Computer Science](https://img.shields.io/badge/edX-CS50x%20Introduction%20to%20Computer%20Science-02262B?style=for-the-badge)](https://courses.edx.org/certificates/eac0a01d3d424a32a00114c487288fbc)
-
-[![ER22.1x: Justice](https://img.shields.io/badge/edX-ER22.1x%20Justice-02262B?style=for-the-badge)](https://courses.edx.org/certificates/7584800e9d0048fd94d5d6b1720256b3)
-
-**東北大学 MOOC / オープンバッジ**（3 件）
-
-[![Tohoku University MOOC: Radiation Safety](https://img.shields.io/badge/Tohoku%20University%20MOOC-Radiation%20Safety-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/N3dGdVhFTUFNaDd5Z1ZhT2VxYWVaZz09)
-
-[![Tohoku University MOOC: Disaster Science](https://img.shields.io/badge/Tohoku%20University%20MOOC-Disaster%20Science-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/NElCQ3c1Nng0L0JZYlNNSFZ2aVNPUT09)
-
-[![Tohoku University MOOC: Mystery of Aurora](https://img.shields.io/badge/Tohoku%20University%20MOOC-Mystery%20of%20Aurora-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/cDB4elE1ejd1UDBLZGx6d1NWV2Y5Zz09)
-
-**Claude Academy**（25 件）
-
-Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 年 12 月に得ました。どれも、最後のクイズに答えるときに、言語モデルの補助を使っています。
-
-[![Claude Academy: Claude 101](https://img.shields.io/badge/Claude%20Academy-Claude%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/249194a7e64202ce619e86d26a02ba77)
-
-[![Claude Academy: AI Fluency: Framework and foundations](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%3A%20Framework%20and%20foundations-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/b5a2db1fc432d3e922a73df35decefa2)
-
-[![Claude Academy: AI capabilities and limitations](https://img.shields.io/badge/Claude%20Academy-AI%20capabilities%20and%20limitations-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/9fd2ff005939386d6ebf485ab55fae23)
-
-[![Claude Academy: Building effective human-agent teams (beta)](https://img.shields.io/badge/Claude%20Academy-Building%20effective%20human--agent%20teams%20%28beta%29-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/57ce5ddaca059eff1f0bc7cd7b258617)
-
-[![Claude Academy: Claude Code 101](https://img.shields.io/badge/Claude%20Academy-Claude%20Code%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/fc3732b5daeec7d23339b5f3cf6c6a3f)
-
-[![Claude Academy: Claude Platform 101](https://img.shields.io/badge/Claude%20Academy-Claude%20Platform%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/5bb6cdf36def33155be9bda1cbf17b44)
-
-[![Claude Academy: Introduction to Claude Cowork](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20Claude%20Cowork-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/0665b5cdaff31e93196a6136f04b5bf8)
-
-[![Claude Academy: Introduction to Claude Tag](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20Claude%20Tag-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/bd8e89248a1c6724becef94d621d999f)
-
-[![Claude Academy: Claude Code in action](https://img.shields.io/badge/Claude%20Academy-Claude%20Code%20in%20action-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/6032303d681736b5670bbbf7922257c3)
-
-[![Claude Academy: Introduction to Model Context Protocol](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20Model%20Context%20Protocol-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/ae3d9f748943066fd5b60a1320636530)
-
-[![Claude Academy: Model Context Protocol: Advanced topics](https://img.shields.io/badge/Claude%20Academy-Model%20Context%20Protocol%3A%20Advanced%20topics-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/2d6f68b6ca38ab3e40160d443f31d195)
-
-[![Claude Academy: Deploying Claude Enterprise with confidence: The five decisions that shape your rollout](https://img.shields.io/badge/Claude%20Academy-Deploying%20Claude%20Enterprise%20with%20confidence%3A%20The%20five%20decisions%20that%20shape%20your%20rollout-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/7b730b5026d896aff5b425cfa05a6f0d)
-
-[![Claude Academy: AI Fluency for builders](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20builders-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/0d0513abcf2e4d46a44d909d73b72d80)
-
-[![Claude Academy: AI Fluency for creative work](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20creative%20work-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/d654b0bceb069255b7d841968dd89a11)
-
-[![Claude Academy: AI Fluency for educators](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20educators-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/8493e0016a5a2ed14c39dcc6041e5f8b)
-
-[![Claude Academy: AI Fluency for pK–12 educators](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20pK%E2%80%9312%20educators-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/839d73d5883dc779f4c41d9dcc3bd470)
-
-[![Claude Academy: Teaching AI Fluency](https://img.shields.io/badge/Claude%20Academy-Teaching%20AI%20Fluency-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/f68799a339114b67c465582915348ba8)
-
-[![Claude Academy: AI Fluency for nonprofits](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20nonprofits-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/1ef17c9e246434a8302639900ffe807b)
-
-[![Claude Academy: AI Fluency for small businesses](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20small%20businesses-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/e189633211edc0929694d48cce2f4cf5)
-
-[![Claude Academy: AI Fluency for students](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20students-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/6a46c9ad8c10e2b668a83084b8213ea8)
-
-[![Claude Academy: Building with the Claude API](https://img.shields.io/badge/Claude%20Academy-Building%20with%20the%20Claude%20API-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/61b6ce81c8b0e5a1a553312c63af60fc)
-
-[![Claude Academy: Tool use with the Messages API](https://img.shields.io/badge/Claude%20Academy-Tool%20use%20with%20the%20Messages%20API-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/23f96169c666046906b71b39eaa3a116)
-
-[![Claude Academy: Introduction to evals](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20evals-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/c3d05b405b2e9ed4d271609fc5c27ac0)
-
-[![Claude Academy: Claude with Amazon Bedrock](https://img.shields.io/badge/Claude%20Academy-Claude%20with%20Amazon%20Bedrock-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/719c17d63ab36369f9fedde1a62aa057)
-
-[![Claude Academy: Claude on Google Cloud](https://img.shields.io/badge/Claude%20Academy-Claude%20on%20Google%20Cloud-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/a194d7ffeed35fcb028974495824b1a7)
-
-<!-- 新しい修了証を追加するときは、上のいずれかのグループに 1 行足すこと。
-     [![講座名](https://img.shields.io/badge/発行元-講座名-色?style=for-the-badge)](検証ページのURL) -->
-
-</details>
-
----
-
 ## Areas
 
 | 領域 | 内容 |
@@ -424,7 +336,7 @@ Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 
 
 ## Verification
 
-このリポジトリは、push のたびに 2453 項目の検査を通します。依存パッケージはありません。
+このリポジトリは、push のたびに 2449 項目の検査を通します。依存パッケージはありません。
 
 <details>
 <summary>検査の内訳</summary>
@@ -432,7 +344,7 @@ Anthropic の Claude Academy の修了バッジです。学部二年次の 2026 
 ```
 node verification/check_text.js      # 誤変換とバッジ記法
 node verification/check_contrast.js  # 配色の読みやすさ 1329 項目
-node verification/check_site.js      # サイトの構造 1034 項目
+node verification/check_site.js      # サイトの構造 1030 項目
 node verification/check_trinity.js   # 作用素の数値 90 項目
 ```
 
