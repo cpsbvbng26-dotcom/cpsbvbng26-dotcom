@@ -8,7 +8,7 @@ Type: Project · Status: Running
 
 <sub>A record of studying computer science and artificial intelligence</sub>
 
-Trade name: ZOVRANA CONSULTING · Own domain: [zovrana.org](https://zovrana.org/) · No engagements are being accepted at present.
+Trade name: ZOVRANA CONSULTING · Own domain: [zovrana.org](https://zovrana.org/)
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1406--0547-24292F?style=for-the-badge)](https://orcid.org/0009-0000-1406-0547) [![Site](https://img.shields.io/badge/Site-cpsbvbng26--dotcom.vercel.app-24292F?style=for-the-badge)](https://cpsbvbng26-dotcom.vercel.app/index.en.html) [![researchmap](https://img.shields.io/badge/researchmap-takuyanemoto-24292F?style=for-the-badge)](https://researchmap.jp/takuyanemoto?lang=en) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-profile-24292F?style=for-the-badge)](https://scholar.google.com/citations?user=_HEl3dYAAAAJ&hl=ja) [![SSRN](https://img.shields.io/badge/SSRN-author%20page-24292F?style=for-the-badge)](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=8730280) [![PhilPeople](https://img.shields.io/badge/PhilPeople-profile-24292F?style=for-the-badge)](https://philpeople.org/profiles/takuyanemoto) [![Figshare](https://img.shields.io/badge/Figshare-author-24292F?style=for-the-badge)](https://figshare.com/authors/Takuya_Nemoto/25693617) [![OSF](https://img.shields.io/badge/OSF-profile-24292F?style=for-the-badge)](https://osf.io/phtr4/)
 
