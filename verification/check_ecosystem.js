@@ -6619,41 +6619,24 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
 }
 
 {
-  /* 六。README（日英）の修了証の節が名乗る件数（決めごと 5）。群ごとの見出しの数と合計を、その下に並ぶバッジの行から数える。
-   * 2026-12-12 に、Muse（Meta）が節の名を「✴︎Credentials✴︎」から見出し「## Credentials」に替えた。錨はその見出しの行にした。 */
-  const 問題 = (t, en) => {
-    const i = t.indexOf('\n## Credentials\n'), j = i < 0 ? -1 : t.indexOf('</details>', i);
-    if (i < 0 || j < 0) return ['修了証の節が無い'];
-    const sec = t.slice(i, j);
-    const 見出し = en ? /^\*\*([^*]+)\*\* \((\d+)\)$/gm : /^\*\*([^*]+)\*\*（(\d+) 件）$/gm;
-    const hs = [...sec.matchAll(見出し)];
-    if (hs.length < 2) return ['群の見出しが足りない'];
+  /* 六。README（日英）に MOOC の修了証の節が無いこと。
+   * それまでここは、修了証の節が名乗る群ごとの件数と合計を数えていた。2026-12-25 に、本人が求めて MOOC の修了証を外した。
+   * 数える相手が無くなったので、節とバッジが戻っていないことを見る。 */
+  const 問題 = (t) => {
     const bad = [];
-    let 全 = 0;
-    hs.forEach((h, k) => {
-      const body = sec.slice(h.index + h[0].length, k + 1 < hs.length ? hs[k + 1].index : undefined);
-      const n = (body.match(/^\[!\[/gm) || []).length;
-      全 += n;
-      if (n !== Number(h[2])) bad.push(h[1] + ' ' + h[2] + ' / 実際 ' + n);
-    });
-    const W = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
-    const m = en ? /<summary>(\w+) certificates and open badges/.exec(sec) : /<summary>修了証・オープンバッジ 計 (\d+) 件/.exec(sec);
-    const 名 = m ? (en && !/^\d+$/.test(m[1]) ? W.indexOf(m[1].toLowerCase()) : Number(m[1])) : -1;
-    if (名 !== 全) bad.push('合計 ' + (m ? m[1] : '無し') + ' / 実際 ' + 全);
+    if (t.indexOf('\n## Credentials\n') >= 0) bad.push('修了証の節がある');
+    const m = /courses\.edx\.org\/certificates|openbadge-global|academy\.claude\.com\/verify|img\.shields\.io\/badge\/(?:edX|Tohoku%20University%20MOOC|Claude%20Academy)-/.exec(t);
+    if (m) bad.push('MOOC のバッジ ' + m[0]);
     return bad;
   };
   const ja = read('cpsbvbng26-dotcom', 'README.md') || '', en = read('cpsbvbng26-dotcom', 'README.en.md') || '';
-  const now = 問題(ja, false).concat(問題(en, true).map((x) => 'en ' + x));
-  check('README（日英）の修了証の節が名乗る群ごとの件数と合計が、並ぶバッジの数と合う', now.length === 0, now.join(' / '));
+  const now = 問題(ja).concat(問題(en).map((x) => 'en ' + x));
+  check('README（日英）に MOOC の修了証の節もバッジも無い', now.length === 0 && ja.length > 0 && en.length > 0, now.join(' / '));
   const 壊し = [
-    問題(ja.replace('**edX**（5 件）', '**edX**（6 件）'), false),
-    問題(ja.replace('修了証・オープンバッジ 計 33 件', '修了証・オープンバッジ 計 34 件'), false),
-    問題(en.replace('<summary>33 certificates and open badges', '<summary>32 certificates and open badges'), true),
-    問題(en.replace('**edX** (5)', '**edX** (4)'), true),
-    問題(ja.replace(/\n\[!\[ER22\.1x[^\n]*\n/, '\n'), false),
-    問題(ja.replace('\n## Credentials\n', '\n## Credential\n'), false),
+    問題(ja + '\n## Credentials\n'),
+    問題(en + '\n[![x](https://img.shields.io/badge/edX-x-02262B)](https://courses.edx.org/certificates/0)\n'),
   ];
-  check('壊して確かめる：群の件数・合計・英語の群・バッジの行を動かすと落ちる（' + 壊し.filter((b) => b.length).length + ' / ' + 壊し.length + '）', 壊し.every((b) => b.length > 0), '');
+  check('壊して確かめる：修了証の節かバッジを戻すと落ちる（' + 壊し.filter((b) => b.length).length + ' / ' + 壊し.length + '）', 壊し.every((b) => b.length > 0), '');
 }
 {
   /* 七。README の「次に読むなら」が名乗る、読者が誤った版に辿り着く誤りの件数（決めごと 5）。trinity-infinity の正誤表の重大度の印から数える。 */
