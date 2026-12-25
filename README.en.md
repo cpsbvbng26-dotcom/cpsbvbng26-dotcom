@@ -71,8 +71,6 @@ The analysis of political position that Claude inferred from the published recor
 
 ## About me
 
-The edX certificates come first, as a guide to technical level. All but the linear algebra course are introductory courses. CS50x (HarvardX) is an introduction to computer science: every problem set in C, Python, SQL and web programming was submitted, and a final project was built. The guide: able to write a program from scratch and make it run. CS50AI (HarvardX) is an introduction to artificial intelligence with Python: search, logical inference, probability, optimization, machine learning, neural networks and language processing were implemented as projects. The guide: able to build the classical methods by hand. CC0201EN (IBM) is an introduction to containers, Kubernetes and OpenShift, with labs that build and run containers. ER22.1x (HarvardX) is the political-philosophy course Justice, not a technical certificate. Algebre3X (EPFLx) is the third part of the linear algebra course of EPFLx, the online courses of the École polytechnique fédérale de Lausanne. The course rules are stated here too. The two CS50 courses treat as academically dishonest any use of outside generative tools (ChatGPT, Claude, Copilot, Gemini and the like) that suggest or complete answers or code; only CS50’s own tool, the CS50 Duck, is allowed. The edX Honor Code requires completing all tests and assignments on one’s own unless collaboration is explicitly permitted. There is no way to prove that these rules were kept. Under the rules, however, the certificates above were issued on the basis that they were kept.
-
 I am currently enrolled at ZEN University, Faculty of Social Informatics — in its first autumn-entry cohort. The programme spans the humanities and the sciences. Since around October 2024, I have also worked as a sole proprietor. The provisional plan is to keep working as a sole proprietor after graduating, and then to enter the MBA programme of the University of Wales Trinity Saint David (UWTSD), run in Japan by Human Academy.
 
 My coursework is mainly **philosophy** and **business practice**. **Mathematics** is on offer as well. The courses I have credit for are listed in the [CV](https://cpsbvbng26-dotcom.vercel.app/cv.html) (in Japanese). What this place holds is my study of computer science and artificial intelligence.
@@ -93,7 +91,7 @@ One thing has been added beyond that. It is a continuation of first-year work (T
 
 The preprints up to this point were written as a hobby. None of them has been peer-reviewed. This is not modesty. It follows from what is set out above — the desk gate was passed, but no one has examined the arguments. The three mathematical papers are a special case of a known model, and the contribution to the field is zero. Hobby research ended in the first undergraduate year. What comes next will be written so that the word need not apply.
 
-The edX and Tohoku University MOOC certificates were also finished in the first half of the first undergraduate year. There are eight of them. And these four are the work of that first undergraduate year. Eight preprints, 15 Zenodo DOIs, ten repositories, eight certificates and open badges. The structural analysis of the “Wizard at Thirty” urban legend (published 2026-10-03) belongs to the second undergraduate year. It continues the celibacy essay, and it is not counted in these four. Sophaxis and deposit-check were begun in the second undergraduate year. Their first commits are dated 2026-10-30 and 2026-11-02, in UTC. New subjects go by routes such as JOSS, and both are being prepared as software for JOSS. The dates themselves have been checked against nothing. They are printed on the certificates, but neither edX nor the issuers can be reached from this working environment. The enrolment date is not printed here either. Printing it would mean printing a date that has not been verified.
+These three are the work of the first undergraduate year. Eight preprints, 15 Zenodo DOIs, ten repositories. The structural analysis of the “Wizard at Thirty” urban legend (published 2026-10-03) belongs to the second undergraduate year. It continues the celibacy essay, and it is not counted in these three. Sophaxis and deposit-check were begun in the second undergraduate year. Their first commits are dated 2026-10-30 and 2026-11-02, in UTC. New subjects go by routes such as JOSS, and both are being prepared as software for JOSS. The enrolment date is not printed here. Printing it would mean printing a date that has not been verified.
 
 Where it goes is decided too. Anything taken this far by self-study goes only to diamond open-access venues or to journals ranked Q1 in their field category — diamond open-access venues charge neither the reader nor the writer. Q1 means Q1 in the field category of Scimago (SJR), in the latest edition available in the year of submission. No money is paid to appear in a journal, under any name. Solicitations that advertise being free are declined as well — the moment money changes hands, what passed was payment, not selection. The rule has already been used once: a publisher wrote offering to turn the work into a book, and no reply was sent (solicitations received). That was not a judgment about them — their existence, record and review practice are all unverified here. What was decided was a rule on this side.
 
@@ -215,7 +213,7 @@ The three philosophical papers are not refutable in this shape, and they have no
 
 > **Nothing published here has been peer reviewed.** None of it has gone through a journal or a conference. Having a DOI does not mean a work was reviewed.
 
-The front page of the site shows this core and nothing else. The three philosophical papers and the source note have been moved — not deleted — to [Notes](https://cpsbvbng26-dotcom.vercel.app/notes/index.en.html), and the certificates and external profiles to [CV](https://cpsbvbng26-dotcom.vercel.app/cv.html) (in Japanese).
+The front page of the site shows this core and nothing else. The three philosophical papers and the source note have been moved — not deleted — to [Notes](https://cpsbvbng26-dotcom.vercel.app/notes/index.en.html), and the completed courses and external profiles to [CV](https://cpsbvbng26-dotcom.vercel.app/cv.html) (in Japanese).
 
 The front pages (`index.html` / `index.en.html`) and `cv.html` are generated by [researcher-profile](https://github.com/cpsbvbng26-dotcom/researcher-profile), my own tool. Do not edit them by hand — edit `site.json` / `site.en.json` / `cv.json` there and run `node build.js`.
 
@@ -295,89 +293,6 @@ Interactive figures drawn from the papers and repositories. The golden window is
 
 ---
 
-## Credentials
-
-<details>
-<summary>33 certificates and open badges (each links to the issuer's verification page)</summary>
-
-**edX** (5)
-
-[![Algebre3X: Algèbre Linéaire (Partie 3)](https://img.shields.io/badge/edX-Algebre3X%20Alg%C3%A8bre%20Lin%C3%A9aire%20%28Partie%203%29-02262B?style=for-the-badge)](https://courses.edx.org/certificates/1f599a00524f4474a6c8d490f3ee1fcb)
-
-[![CC0201EN: Introduction to Containers, Kubernetes and OpenShift](https://img.shields.io/badge/edX-CC0201EN%20Containers%2C%20Kubernetes%20%26%20OpenShift-02262B?style=for-the-badge)](https://courses.edx.org/certificates/09bd51313ed94fdd8b694164f6745316)
-
-[![CS50AI: Introduction to Artificial Intelligence with Python](https://img.shields.io/badge/edX-CS50AI%20Artificial%20Intelligence%20with%20Python-02262B?style=for-the-badge)](https://courses.edx.org/certificates/a746620b6d7d45b583cb41b125e5f807)
-
-[![CS50x: Introduction to Computer Science](https://img.shields.io/badge/edX-CS50x%20Introduction%20to%20Computer%20Science-02262B?style=for-the-badge)](https://courses.edx.org/certificates/eac0a01d3d424a32a00114c487288fbc)
-
-[![ER22.1x: Justice](https://img.shields.io/badge/edX-ER22.1x%20Justice-02262B?style=for-the-badge)](https://courses.edx.org/certificates/7584800e9d0048fd94d5d6b1720256b3)
-
-**Tohoku University MOOC / Open Badges** (3)
-
-[![Tohoku University MOOC: Radiation Safety](https://img.shields.io/badge/Tohoku%20University%20MOOC-Radiation%20Safety-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/N3dGdVhFTUFNaDd5Z1ZhT2VxYWVaZz09)
-
-[![Tohoku University MOOC: Disaster Science](https://img.shields.io/badge/Tohoku%20University%20MOOC-Disaster%20Science-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/NElCQ3c1Nng0L0JZYlNNSFZ2aVNPUT09)
-
-[![Tohoku University MOOC: Mystery of Aurora](https://img.shields.io/badge/Tohoku%20University%20MOOC-Mystery%20of%20Aurora-8B0000?style=for-the-badge)](https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/cDB4elE1ejd1UDBLZGx6d1NWV2Y5Zz09)
-
-**Claude Academy** (25)
-
-Completion badges from Anthropic's Claude Academy, earned in December 2026, in the second undergraduate year. For every one of them, a language model helped with the answers to the final quizzes.
-
-[![Claude Academy: Claude 101](https://img.shields.io/badge/Claude%20Academy-Claude%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/249194a7e64202ce619e86d26a02ba77)
-
-[![Claude Academy: AI Fluency: Framework and foundations](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%3A%20Framework%20and%20foundations-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/b5a2db1fc432d3e922a73df35decefa2)
-
-[![Claude Academy: AI capabilities and limitations](https://img.shields.io/badge/Claude%20Academy-AI%20capabilities%20and%20limitations-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/9fd2ff005939386d6ebf485ab55fae23)
-
-[![Claude Academy: Building effective human-agent teams (beta)](https://img.shields.io/badge/Claude%20Academy-Building%20effective%20human--agent%20teams%20%28beta%29-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/57ce5ddaca059eff1f0bc7cd7b258617)
-
-[![Claude Academy: Claude Code 101](https://img.shields.io/badge/Claude%20Academy-Claude%20Code%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/fc3732b5daeec7d23339b5f3cf6c6a3f)
-
-[![Claude Academy: Claude Platform 101](https://img.shields.io/badge/Claude%20Academy-Claude%20Platform%20101-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/5bb6cdf36def33155be9bda1cbf17b44)
-
-[![Claude Academy: Introduction to Claude Cowork](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20Claude%20Cowork-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/0665b5cdaff31e93196a6136f04b5bf8)
-
-[![Claude Academy: Introduction to Claude Tag](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20Claude%20Tag-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/bd8e89248a1c6724becef94d621d999f)
-
-[![Claude Academy: Claude Code in action](https://img.shields.io/badge/Claude%20Academy-Claude%20Code%20in%20action-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/6032303d681736b5670bbbf7922257c3)
-
-[![Claude Academy: Introduction to Model Context Protocol](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20Model%20Context%20Protocol-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/ae3d9f748943066fd5b60a1320636530)
-
-[![Claude Academy: Model Context Protocol: Advanced topics](https://img.shields.io/badge/Claude%20Academy-Model%20Context%20Protocol%3A%20Advanced%20topics-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/2d6f68b6ca38ab3e40160d443f31d195)
-
-[![Claude Academy: Deploying Claude Enterprise with confidence: The five decisions that shape your rollout](https://img.shields.io/badge/Claude%20Academy-Deploying%20Claude%20Enterprise%20with%20confidence%3A%20The%20five%20decisions%20that%20shape%20your%20rollout-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/7b730b5026d896aff5b425cfa05a6f0d)
-
-[![Claude Academy: AI Fluency for builders](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20builders-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/0d0513abcf2e4d46a44d909d73b72d80)
-
-[![Claude Academy: AI Fluency for creative work](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20creative%20work-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/d654b0bceb069255b7d841968dd89a11)
-
-[![Claude Academy: AI Fluency for educators](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20educators-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/8493e0016a5a2ed14c39dcc6041e5f8b)
-
-[![Claude Academy: AI Fluency for pK–12 educators](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20pK%E2%80%9312%20educators-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/839d73d5883dc779f4c41d9dcc3bd470)
-
-[![Claude Academy: Teaching AI Fluency](https://img.shields.io/badge/Claude%20Academy-Teaching%20AI%20Fluency-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/f68799a339114b67c465582915348ba8)
-
-[![Claude Academy: AI Fluency for nonprofits](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20nonprofits-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/1ef17c9e246434a8302639900ffe807b)
-
-[![Claude Academy: AI Fluency for small businesses](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20small%20businesses-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/e189633211edc0929694d48cce2f4cf5)
-
-[![Claude Academy: AI Fluency for students](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency%20for%20students-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/6a46c9ad8c10e2b668a83084b8213ea8)
-
-[![Claude Academy: Building with the Claude API](https://img.shields.io/badge/Claude%20Academy-Building%20with%20the%20Claude%20API-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/61b6ce81c8b0e5a1a553312c63af60fc)
-
-[![Claude Academy: Tool use with the Messages API](https://img.shields.io/badge/Claude%20Academy-Tool%20use%20with%20the%20Messages%20API-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/23f96169c666046906b71b39eaa3a116)
-
-[![Claude Academy: Introduction to evals](https://img.shields.io/badge/Claude%20Academy-Introduction%20to%20evals-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/c3d05b405b2e9ed4d271609fc5c27ac0)
-
-[![Claude Academy: Claude with Amazon Bedrock](https://img.shields.io/badge/Claude%20Academy-Claude%20with%20Amazon%20Bedrock-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/719c17d63ab36369f9fedde1a62aa057)
-
-[![Claude Academy: Claude on Google Cloud](https://img.shields.io/badge/Claude%20Academy-Claude%20on%20Google%20Cloud-5C4A3D?style=for-the-badge)](https://academy.claude.com/verify/a194d7ffeed35fcb028974495824b1a7)
-
-</details>
-
----
-
 ## Areas
 
 | Area | Content |
@@ -419,7 +334,7 @@ Completion badges from Anthropic's Claude Academy, earned in December 2026, in t
 
 ## Verification
 
-**Every push runs 2453 checks.** There are no dependencies to install.
+**Every push runs 2449 checks.** There are no dependencies to install.
 
 <details>
 <summary>What the checks cover</summary>
@@ -427,7 +342,7 @@ Completion badges from Anthropic's Claude Academy, earned in December 2026, in t
 ```
 node verification/check_text.js      # miscoversions and badge markup
 node verification/check_contrast.js  # colour contrast, 1329 checks
-node verification/check_site.js      # site structure, 1034 checks
+node verification/check_site.js      # site structure, 1030 checks
 node verification/check_trinity.js   # operator numerics, 90 checks
 ```
 
