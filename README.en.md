@@ -119,6 +119,7 @@ What is to remain after death (the gravestone and posthumous name, the degree, O
 
 | | | Credits earned |
 | --- | --- | --- |
+| Utsunomiya Municipal Wakamatsubara Junior High School | graduated |  |
 | Tochigi Prefectural Tochigi High School (120th cohort) | left partway through |  |
 | Sundai Preparatory School, Omiya, course for high-school graduates | attended |  |
 | ZEN University, Faculty of Social Informatics (1st cohort) | enrolled (autumn entry) | 21 courses, 42 credits — 16 required, 18 required elective, 8 elective (as of 23 December 2026) |
