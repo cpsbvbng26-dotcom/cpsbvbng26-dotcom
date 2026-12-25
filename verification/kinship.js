@@ -57,6 +57,11 @@ const 帰属 = new RegExp([
   /\bEltern\b[^.\n]*?\b(?:versteh|wiss|zustimm|einverstanden|unterstütz|billig|wünsch|hoff|plan)\w*/.source,
   /\bparents\b[^.\n]*?\b(?:compren|approuv|consent|souti|accept|souhait|espè|espér)\w*/.source,
   /\bgenitori\b[^.\n]*?\b(?:capisc|comprend|approv|consent|sosten|accett|desider|sper)\w*/.source,
+  /* 家族の勤め先・職・役職（2026-12-25）。本人が家族の了解を得た条件は、家族の個人情報を載せないことだった。
+   * 「父は」「母の」は越えの式が止めるが、「両親」に職を帰す文と、「〜課長の長男」のように子の側から親の職を書く文は通していた。 */
+  /両親(?:の|が|は|も|とも)[^。\n]*?(?:勤め|勤務|職業|仕事|役所|役場|県庁|公務員|会社員|教員|定年|退職|役職)/.source,
+  /(?:課長|部長|係長|局長|室長|社長|役員|職員|教員|公務員|役人|会社員)の(?:長男|次男|三男|長女|次女|三女|息子|娘|一人息子|一人娘)|(?:公務員|役人|教員|会社員)の家(?:に|で)/.source,
+  /\b(?:son|daughter) of (?:a|an|the) [^.\n]{0,40}?\b(?:official|officer|employee|manager|civil servant|teacher|director|chief)\b|\bparents?\b[^.\n]{0,40}?\b(?:works?|worked|employed|retire[sd]?|civil servants?)\b/.source,
   /* 家の伝統・宗旨・祭祀（2026-11-12、三度目の見落とし）。 */
   /家の(?:伝統|宗旨|宗教|宗派|祭祀|祖霊|しきたり|習わし|菩提寺)|(?:家|一族|実家)(?:の|が)?(?:宗旨|宗派|檀家|氏子)|神社で付けられた/.source,
   /\b(?:family|household)(?:['’]s)? (?:tradition|religion|faith|rite|rites|denomination|shrine|temple|ancestral spirits?)\b|\b(?:tradition|religion|faith|rites?) of (?:the|my|our) (?:family|household)\b|\b(?:given|assigned|chosen) at a (?:Shinto )?shrine\b/.source,
