@@ -1235,7 +1235,7 @@ console.log('\n7.16 マージコミットの開示');
   /* **公開済みの履歴を書き換えないこと。**過去を直したように読ませない。 */
   check('公開済みの履歴を書き換えないと書いてある',
     cl.indexOf('公開済みの枝の履歴は書き換えない') >= 0
-    && cl.indexOf('**この 63 件はそのまま残ります**') >= 0);
+    && m !== null && cl.indexOf('**この ' + m[1] + ' 件はそのまま残ります**') >= 0);
   check('決めごと 8 に触ると書いてある',
     cl.indexOf('いちばん目に入る行から落ちていた') >= 0
     && cl.indexOf('決めごと 8 に触る。') >= 0);
@@ -6487,7 +6487,7 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
 }
 {
   /* 二。マージの本文の二行。開示の無いマージを数える検査（5 の上）は Co-authored-by だけを見ていた。
-   * Claude-Session の行の欠けも数え、十では欠けたマージが同じ 63 件であること、十の外の三つでは、
+   * Claude-Session の行の欠けも数え、十では欠けたマージが名乗りの件数と同じであること、十の外の三つでは、
    * Claude の二行の無いマージが、ラベル record でワークフローが記したもの（作者が github-actions[bot]）だけであることを見る。
    * 2026-12-12 に、Muse（Meta）が README の意匠を整え、cps に 4 件のマージが入った。本文は Styled-by: Muse と Co-Authored-By: Muse の二行で
    * 開示している。Claude の作業ではないので Claude の二行は付かない。この二行の組を Muse の開示として数え、欠けには入れない。
@@ -6495,6 +6495,12 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
    * これまでどおり Claude の二行（外では record のワークフローの印）を求める。 */
   const MUSE_HASH = new Set(['ba20b93260467174b53b6f5d29a136a1f16734e8', 'cf6caf72206546c09e6d3606c3f697be21d60754',
     '4f86dfc4c24da51fc6a66d95efda3082fa18a980', '17c7049c270ce85f38e8576e07f55a4e58d8d83a']);
+  /* 2026-12-18 に、Muse（Meta）が利用者のアカウントで十の外へ 5 件をマージした。本文は地の文で Muse の作成を断るか、何も断らない。
+   * 二行の組も Claude の二行も無い。公開済みの履歴は書き換えないので、この 5 件の hash だけを、欠けたまま残るものとして名指す。
+   * 開示があったとは数えない。新しい欠けは、これまでどおり落ちる。2026-12-25 に Claude が決めた。 */
+  const 外の欠け_1218 = new Set(['c958fed694f977519b0c7fa9092b571d249ae241', '38b7daae26a4b91610ae5b9eb7ed7176234a4d1f',
+    '33dc5a399c02dc955e8112ad2711983ae89ecdf0', 'aa3138e104f7595cf90293edf7d2b118c1af9a42',
+    '7f144165454f1f0d880fcfb212596d55dda22fa4']);
   const BOT = 'github-actions[bot]';
   const Muse = (r) => MUSE_HASH.has(r.h) && /^Styled-by: Muse$/m.test(r.body) && /^Co-authored-by: Muse$/mi.test(r.body);
   const 欠け = (rows) => rows.filter((r) => !Muse(r) && (!/^Co-authored-by: Claude /mi.test(r.body) || !/^Claude-Session: https:\/\/claude\.ai\/code\/session_/m.test(r.body)));
@@ -6515,11 +6521,11 @@ console.log('\n13c. 2026-11-18 の点検：創作の系列の名・マージの�
     const k = 十.flatMap(([, x]) => 欠け(x)), n = 十.flatMap(([, x]) => 開示なし(x));
     if (k.length !== 名乗り) bad.push('十で二行の欠けたマージ ' + k.length + ' / 名乗り ' + 名乗り);
     if (k.map((r) => r.h).sort().join() !== n.map((r) => r.h).sort().join()) bad.push('十で、Co-authored-by の無いマージと二行の欠けたマージが違う');
-    for (const [r, x] of 外) for (const m of 欠け(x)) if (!(m.an === BOT && m.body.includes('Recorded at the operator\'s label `record`') && m.body.includes('Co-authored-by: ' + BOT))) bad.push(r + ' ' + m.h.slice(0, 7));
+    for (const [r, x] of 外) for (const m of 欠け(x)) if (!外の欠け_1218.has(m.h) && !(m.an === BOT && m.body.includes('Recorded at the operator\'s label `record`') && m.body.includes('Co-authored-by: ' + BOT))) bad.push(r + ' ' + m.h.slice(0, 7));
     return bad;
   };
   const now = 問題(十, 外);
-  check('マージの本文の二行：十では欠けたマージが名乗りの ' + 名乗り + ' 件と同じもので、十の外の ' + 外.length + ' つでは record のワークフローが記したものだけ', now.length === 0 && 外.length === 3, now.slice(0, 4).join(' / '));
+  check('マージの本文の二行：十では欠けたマージが名乗りの ' + 名乗り + ' 件と同じもので、十の外の ' + 外.length + ' つでは record のワークフローが記したものと、名指した 2026-12-18 の ' + 外の欠け_1218.size + ' 件だけ', now.length === 0 && 外.length === 3, now.slice(0, 4).join(' / '));
   const 足す = (list, repo, row) => list.map(([r, x]) => [r, r === repo ? x.concat([row]) : x]);
   const 壊し = [
     ['十に Session の行の無いマージを足す', 足す(十, 'cpsbvbng26-dotcom', { h: 'f'.repeat(40), an: 'Claude', body: 'Merge pull request #1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n' }), 外],
