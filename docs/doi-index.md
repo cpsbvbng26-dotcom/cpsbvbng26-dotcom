@@ -192,6 +192,7 @@ budo-first-person-notes、family-history-archive、social-data-experiments の�
 | 自己実験としての名乗り（英語版 Naming as Self-Experiment） | `10.5281/zenodo.22765695` | PhilArchive `NEMNAS` |
 | Trinity-Infinity Series II 改訂版 | `10.5281/zenodo.22058777` | SSRN `10.2139/ssrn.7446961` |
 | Resolution of the Golden-Window Conjecture and Related Results on β-Transformations with a Hole and on the Trinity-Infinity Series II Game（v2） | `10.5281/zenodo.25528468` | Hexagon `hexagon:2612.04870v2` |
+| Exact Rational Certificates for the Equilibrium Payoff Set of the Trinity-Infinity Series II Game G3: A Generator--Checker Pipeline | `10.5281/zenodo.25662581` | Hexagon `hexagon:2612.05764v1` |
 | A Naval Gazette Entry for Lieutenant Otani Tsune | `10.5281/zenodo.22055709` | SSRN `10.2139/ssrn.7449338`、Knowledge Commons `q36z2-98e12`、国立国会図書館 `info:ndljp/pid/15017939`、全国書誌（電子書籍編） [`R100000039-I15017939`](https://ndlsearch.ndl.go.jp/books/R100000039-I15017939) |
 
 PhilArchive の `NEMNAS` は、2026-12-07 に置きました。記号は利用者から受け取りました。
@@ -227,7 +228,6 @@ Zenodo に置いていないものです。いまの正本は下の所在です�
 | Celibacy, Attachment, and the Non-Reproducing Individual: A Psychiatric and Biological Re-examination of “The Nobility and Exemplarity of the Celibate Individual” | SSRN `10.2139/ssrn.7726682`、PhilArchive `NEMCAA-2` |
 | Legal Risk Management by Domain for Website Operation in the Age of AI: A Case Study of a Single Operator's Sites | SSRN `10.2139/ssrn.7744398` |
 | The Value of Public Boys' Schools: A Social-Scientific Perspective | SSRN `10.2139/ssrn.7744599`、PhilArchive `NEMTVO-3` |
-| Exact Rational Certificates for the Equilibrium Payoff Set of the Trinity-Infinity Series II Game G3: A Generator--Checker Pipeline | Hexagon `hexagon:2612.05764v1` |
 
 2026-10-13 の Figshare の稿は凍結しており、黄金比の窓の予想の (a) と (b) を予想のまま載せています。
 二つは、2026-11-18 に trinity-operator のノートの命題 8 と命題 9 で証明しました。(a) と (b) の式は既知の定理の特別な場合です。
@@ -424,7 +424,22 @@ PDF の開示の節は、Claude Code と Muse を使ったことを書いてい�
 証書と、生成器と、独立の検査器は、trinity-operator の `games/g3/` にあります（PR #102）。
 頁は、文の出どころを「主に言語モデルが書き、一部を人が確かめて理解した」と示し、使った道具として Claude Code と Muse を挙げています。
 要旨の中に、証書の Dataset の DOI を入れる場所が「[DOI to be inserted at publication]」のまま残っています。
-稿そのものに DOI は付いていません。
+Hexagon の記録には DOI が付いていません。
+
+Hexagon の v1 の PDF の写しが、2026-12-26 に Zenodo に置かれました。
+利用者のアカウントで、Muse が登録しました。番号は同じ日に利用者から受け取りました。
+
+| 稿 | 所在 |
+| --- | --- |
+| Hexagon の v1 の写し（Preprint） | Zenodo `10.5281/zenodo.25662581`（全版用 `10.5281/zenodo.25662580`） |
+
+同じ日に、Zenodo の公開の頁と DataCite の API で、公開されていることを確かめました。
+版の欄は「Hexagon 2612.05764v1 (identical copy)」、公開日は 2026-12-22、ライセンスは CC BY 4.0 です。
+題は Hexagon の記録と同じ綴りです。
+置いた PDF の md5 は `4e4e24852812930135574b2126164ba9` です。Hexagon の PDF とのバイトの照合はしていません。
+Hexagon の頁と alphaXiv の頁に同一（IsIdenticalTo）、証書の Dataset を説明する（Documents）、trinity-operator の `games/g3/` に補われる（IsSupplementedBy）と結んでいます。
+記録の説明の欄には、要旨のあとに、PDF の空欄が証書の Dataset の DOI を指すことと、言語モデルの開示を置いています。
+稿を引くときは、この DOI を使います。
 
 証書の Dataset が、Zenodo に出ました。
 利用者のアカウントで、Muse が登録しました。2026-12-23 に利用者が知らせました。
@@ -463,11 +478,30 @@ G3 の稿は Hexagon の v1 で、主の分類は math.OC、クロスリスト�
 要旨の欄は Hexagon の要旨に、Hexagon の版をそのまま置いたことと、文の出どころを足したものです。
 G3 の要旨では、空欄の「[DOI to be inserted at publication]」を Zenodo の DOI に替え、PDF には空欄が残っていると書きました。
 言語モデルの開示は、投稿の画面の欄に Claude Code と Muse を登録して示しています。
-DOI は付いていません。投稿のときに、DOI の登録を選んでいません。
 
-黄金比の窓の稿の頁では、要旨の数式が二か所欠けて表示されています。
-不等号を含む `1/\varphi<\delta<2/3` と `\dim<1` です。
-PDF の本文は欠けていません。
+同じ日に、二つとも alphaXiv の DOI を取りました。
+利用者のアカウントで、Muse が取りました。番号は同じ日に利用者から受け取りました。
+DOI は投稿の画面ではなく、公開したあとの稿の管理の画面から取るものでした。費用は掛かっていません。
+
+| 稿 | DOI |
+| --- | --- |
+| Resolution of the Golden-Window Conjecture and Related Results on β-Transformations with a Hole and on the Trinity-Infinity Series II Game | `10.83249/rkka-9r19` |
+| Exact Rational Certificates for the Equilibrium Payoff Set of the Trinity-Infinity Series II Game G3: A Generator--Checker Pipeline | `10.83249/cehv-8s81` |
+
+接頭辞 `10.83249` の登録機関は DataCite です。doi.org の登録機関の照会で確かめました。
+二つとも、同じ日に DataCite の API で findable と出ました。publisher は alphaXiv で、指す先は上の alphaXiv の頁です。
+Crossref の API では、alphaXiv の DOI は見つかりません。
+どちらの稿も、引くときは Zenodo の DOI を使います。alphaXiv の DOI は、写しの所在を示すときに使います。
+
+黄金比の窓の稿は、2026-12-26 に alphaXiv で新しい版を出しました。v1 の頁で、要旨の不等号を含む数式が二か所欠けて表示されたためです。
+新しい版の画面は、題と要旨を PDF から読み直しました。
+そのため、新しい版の頁では、不等号の二か所は正しく表示されていますが、別の崩れが出ています。
+題の「with a Hole」が「With a Hole」になり、DataCite の記録の題もこの綴りです。
+要旨の和の式の添字 `A_\delta` が `A` になり、`11.4760\ldots` の点が崩れています。
+要旨の末尾にあった、Hexagon の版をそのまま置いたことと文の出どころの二文が、要旨から消えています。
+文の出どころは、頁の AI Track の印と、投稿の画面に登録した道具の欄にも出ています。
+PDF の本文には、どの崩れもありません。
+alphaXiv には、公開した稿を消す機能がありません。取り下げだけができます。
 
 ## G3 の面の形式化の技術報告（Figshare）
 
