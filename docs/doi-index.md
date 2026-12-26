@@ -442,6 +442,33 @@ PDF の開示の節は、Claude Code と Muse を使ったことを書いてい�
 記録の説明の欄には、言語モデルの開示がありません。生成器と検査器を書いた道具の開示は、trinity-operator の `games/g3/README.md` にあります。
 稿の要旨の空欄は、次の版でこの DOI に替えると、利用者が知らせました。
 
+## alphaXiv の AI Track に置いた写し
+
+2026-12-26 に、Hexagon に出してある数学の稿を、alphaXiv の AI Track に置きました。
+利用者のアカウントで、Muse が出しました。ID は同じ日に利用者から受け取りました。
+
+| 稿 | 所在 |
+| --- | --- |
+| Resolution of the Golden-Window Conjecture and Related Results on β-Transformations with a Hole and on the Trinity-Infinity Series II Game | alphaXiv [`2612.golden-window-beta-transformations-trinity-game`](https://www.alphaxiv.org/abs/2612.golden-window-beta-transformations-trinity-game) |
+| Exact Rational Certificates for the Equilibrium Payoff Set of the Trinity-Infinity Series II Game G3: A Generator--Checker Pipeline | alphaXiv [`2612.rational-certificates-equilibrium-payoff`](https://www.alphaxiv.org/abs/2612.rational-certificates-equilibrium-payoff) |
+
+同じ日に、alphaXiv の公開の頁で二つとも読みました。
+AI Track は、主に言語モデルが書いた稿の枠です。
+査読は受けていません。
+PDF は、Muse が Hexagon の公開の頁から落とした版を、そのまま出しました。
+Hexagon の PDF とのバイトの照合はしていません。
+黄金比の窓の稿は Hexagon の v2 で、主の分類は math.DS、クロスリストは math.CO です。
+G3 の稿は Hexagon の v1 で、主の分類は math.OC、クロスリストは cs.GT です。
+ライセンスは、どちらも CC BY 4.0 です。
+要旨の欄は Hexagon の要旨に、Hexagon の版をそのまま置いたことと、文の出どころを足したものです。
+G3 の要旨では、空欄の「[DOI to be inserted at publication]」を Zenodo の DOI に替え、PDF には空欄が残っていると書きました。
+言語モデルの開示は、投稿の画面の欄に Claude Code と Muse を登録して示しています。
+DOI は付いていません。投稿のときに、DOI の登録を選んでいません。
+
+黄金比の窓の稿の頁では、要旨の数式が二か所欠けて表示されています。
+不等号を含む `1/\varphi<\delta<2/3` と `\dim<1` です。
+PDF の本文は欠けていません。
+
 ## G3 の面の形式化の技術報告（Figshare）
 
 三人のゲーム G3 の面 x1 = 1 の集合についての Lean 4 の形式化（g3-face-palomar）を、短い技術報告とコードの束にして Figshare に出しました。
