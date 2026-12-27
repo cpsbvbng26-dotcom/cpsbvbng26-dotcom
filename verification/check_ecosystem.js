@@ -8282,7 +8282,7 @@ console.log('\n13s. 2026-12-21：研究と道具のリポジトリの行動規�
 console.log('\n13t. 2026-12-27：arXiv は参照するだけで、自分の出し先として書かず、Sophaxis との両立の説明が規程の数と合う');
 {
   /* 2026-12-27 に利用者が求め、arXiv を参照するだけにした（docs/routes.md の「arXiv について」）。
-   * 一。README の空いている欄に arXiv の行が無く、日英の README が参照とボイコットを注記している。
+   * 一。README の空いている欄に arXiv の行が無く、日英の README が参照とボイコットを注記している。PhilSci-Archive も同じ理由でボイコットした。
    * 二。golden-window-resolution の ARXIV.md が、推薦を待っている状態ではなく、取りやめた記録になっている。
    * 三。routes.md が書く Sophaxis の推薦の数と日付（研究者二人、5 件以上、2026-12-07、2026-12-10）が、Sophaxis の投稿の規程にある。
    * 四。壊して確かめる：数を一つ変えると落ちる。 */
@@ -8291,12 +8291,15 @@ console.log('\n13t. 2026-12-27：arXiv は参照するだけで、自分の出�
     gw: read('golden-window-resolution', 'ARXIV.md') || '',
     soph: read('sophaxis', path.join('policies', 'submission.ja.md')) || '' };
   const 欄 = (t) => t.split('\n').filter((l) => /^\| arXiv \|/.test(l)).length;
-  check('README の空いている欄に arXiv の行が無く、日英が参照とボイコットを注記している',
+  check('README の空いている欄に arXiv の行が無く、日英が参照と arXiv・PhilSci-Archive のボイコットを注記している',
     欄(R.ja) === 0 && 欄(R.en) === 0
       && R.ja.indexOf('arXiv は、他人の稿を読み、引く先として参照するだけにしています。') >= 0
       && R.ja.indexOf('推薦制への抗議として、ボイコットしています。') >= 0
       && R.en.indexOf("I use arXiv only as a reference, to read and cite other people's papers.") >= 0
-      && R.en.indexOf('boycotting it, in protest against its endorsement system') >= 0,
+      && R.en.indexOf('boycotting it, in protest against its endorsement system') >= 0
+      && R.ja.indexOf('同じ理由で、PhilSci-Archive もボイコットしています。') >= 0
+      && R.en.indexOf('For the same reason, I am also boycotting PhilSci-Archive.') >= 0
+      && R.routes.indexOf('## PhilSci-Archive について') >= 0,
     'ja ' + 欄(R.ja) + ' 行 / en ' + 欄(R.en) + ' 行');
   check('golden-window-resolution の ARXIV.md が、取りやめた記録になっている',
     R.gw.indexOf('## 取りやめた（2026-12-27）') >= 0 && R.gw.indexOf('推薦が下りても、出しません。') >= 0
