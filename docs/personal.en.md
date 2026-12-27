@@ -6,7 +6,7 @@ On 2026-11-23, the tokushin course of Utsunomiya Junior College Attached High Sc
 On 2026-12-05, the "In one phrase" line and the sentence on the Wantedly scouting offers were moved here from the top of the README.
 On 2026-12-25, a sentence on table tennis in junior high was added, with a paragraph that links table tennis and aikido through classical mechanics.
 On 2026-12-26, the three years of table tennis and the name of the district (Uka) were added. On the same day, the stroke I mainly used, the regional cup, and the match that decided qualification for the prefectural tournament were added.
-On 2026-12-27, about a year of masters swimming at a swimming school, and my best 25 m times, were added.
+On 2026-12-27, about a year of masters swimming at a swimming school, and my best 25 m times, were added. On the same day, a paragraph on Shinshin Toitsu Aikido was added.
 
 Japanese: [来歴と暮らし](personal.md)
 
@@ -23,6 +23,8 @@ Without studying in junior high, I was admitted to the Eishin course of Sakushin
 In junior high I was on the table tennis team for three years, and I played as an attacker, mainly with the forehand topspin (in Japanese, the forehand drive). In the boys' singles I reached the last 32 at both the Uka district tournament (宇河地区) and a regional cup. The last 32 came from a narrow loss, after the match went to the final game, in the match that decided qualification for the prefectural tournament; it is my best result. In the team event, my team came second in the Uka district (I was a reserve). At the school's award ceremony, my name was called as one of the team. I am now preparing to take it up again. The results are as I report them. They are also written in my junior high school report card, which is not published. They have not been checked against the tournament records.
 
 For about a year I swam in a masters class at a swimming school. My best time is 19 seconds in both the 25 m freestyle (front crawl) and the 25 m breaststroke. The times are as I report them; they have not been checked against any record.
+
+I trained in Shinshin Toitsu Aikido (心身統一合氣道) for 7 years in all, in Tochigi. Shinshin Toitsu Aikido is a martial art founded in 1974 and based on the principle of ki. What I trained in was the principle of ki, the empty-hand techniques (体技), and the sword and staff of aikido (合氣剣・合氣杖). I also learned a little of the knife of aikido (合氣短刀). I also studied Shinshin Toitsu Dō (心身統一道). The number of years is as I report it. The art is described on [the official pages of the Shinshin Toitsu Aikido Kai](https://ki-society.com/about). My grades, my relationship with the teacher, and why I do not research the principle of ki from this position are set out in the [record of conflicts of interest](conflicts-of-interest.en.md).
 
 Each morning begins with a breakfast set and coffee at a café inside the station; each evening closes with a drink at home.
 Aiki taiso (合氣体操), the exercises of aikido, is also part of each day.
