@@ -27,11 +27,16 @@
 
 | 欄 | いま | 空いている理由 |
 | --- | --- | --- |
-| arXiv | 稿は無い | 投稿に要る推薦が下りていない。2026-09-24 に、出さないと決めた（[経路ごとの、出さない理由](docs/routes.md)） |
 | 査読を通った稿 | 無い | 出す先を、読む側からも書く側からも金を取らない誌と、分野の区分で Q1 の誌に限っている。費用の掛かる誌には出さない |
 | 武道の段位 | 無い | 稽古は通算 7 年で、段位には届いていない（[来歴と暮らし](docs/personal.md)） |
 | 企業の案件の実績 | 無い | スカウトと依頼は来ているが、受けていない（[来歴と暮らし](docs/personal.md)） |
 | 偏差値 | 今の数字は無い | 大学には入試の点数で入っていない。入試で測られた数字は、高校入試で止まっている |
+
+arXiv は、この表に入れていません。
+arXiv は、他人の稿を読み、引く先として参照するだけにしています。
+2026-12-27 から、推薦制への抗議として、ボイコットしています。
+同じ理由で、PhilSci-Archive もボイコットしています。
+理由と、Sophaxis が arXiv を受け入れることとの関係は、[経路ごとの、出さない理由](docs/routes.md#arxiv-について)にあります。
 
 空いていない欄もあります。
 どれも、確かめられる形で置いてあります。
@@ -117,7 +122,7 @@
 
 出す先も決めてあります。独学で進めたものは、ダイヤモンド・オープンアクセスの場か、分野の区分で Q1 の誌にしか出しません —— ダイヤモンド・オープンアクセスは、読む側からも書く側からも金を取らない場です。Q1 は、Scimago（SJR）の、その分野の区分で、出した年の最新の版で Q1 であることとします。誌に出すために払うお金は、名目を問わず払いません。そして、無償を謳う勧誘にも応じません —— 費用が掛かる時点で、通ったのは選別ではなく支払いです。この規則は、すでに一度使っています。出版社から書籍化の勧誘が届き、返信していません（受けた勧誘）。相手を評価したのではありません —— 実在も実績も査読の有無も確かめていません。決めたのは、自分の側の規則です。
 
-載ったものをどの枠で数えるかも決めてあります。researchmap と HAL の論文の枠に入れるのは、学位論文と、分野の区分で Q1 の誌、分野のダイヤモンド・オープンアクセスの査読誌に載ったものだけです。ほかは全部、ワーキングペーパー・プレプリント・MISC として扱います。その枠に入れる下限は、SSRN・PhilPapers・arXiv・Hexagon のどれかに載っていることです。Zenodo にしか無いものは、どちらの枠にも入れません。Zenodo は、それらのスクリーニングを通らなかったものを、研究の透明性のために置いておく場として扱います。引用に使う正の DOI が Zenodo であることは変わりません。SSRN に載ったものも、論文の枠の外にあります。いま論文の枠に入るものは一つもありません。出す先の決めは上の段のまま変えません。この段が決めるのは、載ったものの数え方だけです。
+載ったものをどの枠で数えるかも決めてあります。researchmap と HAL の論文の枠に入れるのは、学位論文と、分野の区分で Q1 の誌、分野のダイヤモンド・オープンアクセスの査読誌に載ったものだけです。ほかは全部、ワーキングペーパー・プレプリント・MISC として扱います。その枠に入れる下限は、SSRN・PhilPapers・Hexagon のどれかに載っていることです。Zenodo にしか無いものは、どちらの枠にも入れません。Zenodo は、それらのスクリーニングを通らなかったものを、研究の透明性のために置いておく場として扱います。引用に使う正の DOI が Zenodo であることは変わりません。SSRN に載ったものも、論文の枠の外にあります。いま論文の枠に入るものは一つもありません。出す先の決めは上の段のまま変えません。この段が決めるのは、載ったものの数え方だけです。
 
 「目標」の表とは別に、定期的な目標があります。Journal of Open Source Software（JOSS。ISSN 2475-9066）に通すことです。一度通れば終わりにはしません。しばらくは、これを繰り返す目標として置きます。掲載料も投稿料も取らない場です —— 決めごと 14 が許す側に当たります。通れば Crossref の DOI が付きます。接頭辞は 10.21105 で、10.21105/joss.03021 のような形になります。明文の条件は、場の言葉のまま次のとおりです。The software must be open source as per the OSI definition。there should be an actual license file present in the repository not just a reference to the license。The software must be hosted at a location where users can browse the source code files, open issues, and propose code changes without manual approval of (or payment for) accounts。The software must have an obvious research application。You must be a major contributor to the software you are submitting。feature-complete (i.e., no half-baked solutions)。査読の前には四つの門があり、一つでも欠ければ、査読に入らずに返されます（will receive a desk rejection）。一つ目、公開の期間。The repository must have been public for more than six months prior to submission, with active development spanning that period。二つ目、研究に使われている証拠。There must be evidence that the software is being used for research。そして Aspirational statements about future use are not sufficient —— これから使われるという言明では足りません。三つ目、開かれた開発の実践。単独の著者なら、公開された履歴・タグ付きの版または変更履歴・試験と CI・文書・CONTRIBUTING・支援の方針が、複数そろっていること。四つ目、反復した開発。The development history must show ongoing iteration, not a single burst of commits。届く日付は決まっています。この段の日付は、どれも協定世界時（UTC）の日付です。ここの十で最も早い最初のコミットは 2026-06-12 で、これはこの場所そのものです。道具の側は、いちばん早いもので 2026-09-05 です。六か月の条件から逆算すると、最短で 2026-12-13、道具の側は 2027-03-06 になります。出すもののうち、errata-check は、最初のコミットが 2026-09-07、最短が 2027-03-08 です。作業が数週間に集中している点は、待つだけでは埋まりません。使いながら手を入れ続けた跡が要ります。出すのはその先です。この場は言語モデルの使用の開示も求めています（AI usage disclosure）—— 道具と版、使った場所、そして人が検証したことを書かせます。決めごと 8 が、同じことを先に決めています。出すのは errata-check・Sophaxis・deposit-check の三本です。errata-check は、Sophaxis のコードと一緒に出します。出すのは 2027 年 5 月以降です。2026-11-01 に Sophaxis を、2026-11-02 に deposit-check を足しました。Sophaxis は、哲学と数学のためのオーバーレイ型のプレプリントサーバーで、ここの十の外にあります。最初のコミットは 2026-10-30、最短は 2027-05-01 です。プレプリントサーバーが JOSS の範囲に入るかどうかは、JOSS が決めます。deposit-check は、研究者の業績の DOI の登録情報を ORCID の記録と突き合わせて点検する道具で、これも十の外にあります。最初のコミットは 2026-11-02、最短は 2027-05-03 です。ほかのものは、論文・史料ノート・覚書か、JOSS の範囲に届かないと見ている道具です。どれがどの門に届いていないかは、十の状態に一つずつ並べてあります。明文は openjournals/joss の docs/ から写しました。リンクと強調の記法だけ外してあります。
 
