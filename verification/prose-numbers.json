@@ -9,6 +9,10 @@
     "node verification/prose_numbers.js が、区分の無い数と余りを挙げる。"
   ],
   "捕まる": {
+    "cpsbvbng26-dotcom/docs/routes.md": [
+      ["きの学術誌の論文・本の章・本を ", "件", "cpsbvbng26-dotcom: verification/check_ecosystem.js"],
+      ["録に、DOI 付きの論文などが ", "件", "cpsbvbng26-dotcom: verification/check_ecosystem.js"]
+    ],
     "autonomy-and-self-cultivation/.github/workflows/verify.yml": [
       [
         "紙面との照合 / 正誤表の監査 ",
