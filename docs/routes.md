@@ -111,13 +111,6 @@ arXiv の推薦と Sophaxis の推薦は、次のところで違います。
 Sophaxis が arXiv の稿を受けるときは、arXiv の推薦に頼らず、別の推薦と公開の記録で決めます。
 Sophaxis の決まりの原文は、[投稿の規程](https://github.com/cpsbvbng26-dotcom/sophaxis/blob/main/policies/submission.ja.md#高いハードル)にあります。
 
-## ハゲタカジャーナルについて
-
-ハゲタカジャーナル（審査を装って掲載料を取る誌）は、ボイコットの対象にも数えません。
-論外とします。
-費用を取る時点で、決めごと 14 がもう外しています。
-勧誘が届いても、返信しません。
-
 ## PhilSci-Archive について
 
 2026-12-27 から、PhilSci-Archive もボイコットしています。
@@ -131,6 +124,13 @@ PhilSci-Archive は、他人の稿を読み、引く先として参照するだ�
 Sophaxis との関係で、説明の要る食い違いはありません。
 Sophaxis は、PhilSci-Archive にだけある作品を受け付けていません。
 PhilSci-Archive が、作品に自身の DOI を与えないためです（[投稿の規程](https://github.com/cpsbvbng26-dotcom/sophaxis/blob/main/policies/submission.ja.md)）。
+
+## ハゲタカジャーナルについて
+
+ハゲタカジャーナル（審査を装って掲載料を取る誌）は、ボイコットの対象にも数えません。
+論外とします。
+費用を取る時点で、決めごと 14 がもう外しています。
+勧誘が届いても、返信しません。
 
 ## 種類の読み方
 
