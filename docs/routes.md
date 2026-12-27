@@ -22,6 +22,7 @@
 | 場 | 理由 | 種類 | 決めた日 |
 | --- | --- | --- | --- |
 | arXiv | 推薦が下りていない。出さないことにした。2026-12-27 から、推薦制への抗議としてボイコットしている。参照するだけにする（下の「arXiv について」） | 資格・抗議 | 2026-09-24、2026-12-27 |
+| PhilSci-Archive | 投稿に推薦が要る。2026-12-27 から、arXiv と同じく、推薦制への抗議としてボイコットしている。参照するだけにする（下の「PhilSci-Archive について」） | 抗議 | 2026-12-27 |
 | 掲載料・投稿料を取る場 | 費用が掛かる時点で、通ったのは選別ではなく支払いである（決めごと 14） | 費用 | 決めごと 14 に書いた日による（ここでは確かめていない） |
 | 無償を謳う勧誘（書籍化など） | 同じく決めごと 14。返信していない | 費用 | 決めごと 14 に書いた日による（ここでは確かめていない） |
 | JOSS（いま） | 公開の期間が六か月に届いていない。errata-check は Sophaxis のコードと一緒に、2027 年 5 月以降に出す | 時期 | 2026-11-11 |
@@ -109,6 +110,20 @@ arXiv の推薦と Sophaxis の推薦は、次のところで違います。
 ボイコットが拒むのは、自分の稿を出すために、arXiv の推薦を求めることです。
 Sophaxis が arXiv の稿を受けるときは、arXiv の推薦に頼らず、別の推薦と公開の記録で決めます。
 Sophaxis の決まりの原文は、[投稿の規程](https://github.com/cpsbvbng26-dotcom/sophaxis/blob/main/policies/submission.ja.md#高いハードル)にあります。
+
+## PhilSci-Archive について
+
+2026-12-27 から、PhilSci-Archive もボイコットしています。
+理由は arXiv と同じで、推薦制への抗議です。
+PhilSci-Archive は、投稿に推薦を求めます。
+2026-09-29 に Machine-Mediated Rediscovery を出そうとし、推薦が無いため出せませんでした（上の「断られた先」）。
+推薦が要ることは利用者の証言で、こちらでは PhilSci-Archive の頁を確かめていません。
+PhilSci-Archive は、他人の稿を読み、引く先として参照するだけにします。
+自分の稿は出さず、推薦も求めません。
+
+Sophaxis との関係で、説明の要る食い違いはありません。
+Sophaxis は、PhilSci-Archive にだけある作品を受け付けていません。
+PhilSci-Archive が、作品に自身の DOI を与えないためです（[投稿の規程](https://github.com/cpsbvbng26-dotcom/sophaxis/blob/main/policies/submission.ja.md)）。
 
 ## 種類の読み方
 

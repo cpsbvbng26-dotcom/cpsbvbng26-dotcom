@@ -35,6 +35,7 @@ Each is empty for a different reason.
 arXiv is not in this table.
 I use arXiv only as a reference, to read and cite other people's papers.
 Since 2026-12-27 I have been boycotting it, in protest against its endorsement system.
+For the same reason, I am also boycotting PhilSci-Archive.
 The reasons, and how this fits with Sophaxis accepting arXiv, are in [routes not taken, and why](docs/routes.md#arxiv-について) (in Japanese).
 
 Some seats are not empty.
