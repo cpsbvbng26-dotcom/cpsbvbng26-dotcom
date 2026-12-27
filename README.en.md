@@ -20,6 +20,28 @@ Trade name: ZOVRANA CONSULTING · Own domain: [zovrana.org](https://zovrana.org/
 
 ---
 
+## Empty seats
+
+Of the seats that people usually look at when they size someone up, the following are empty.
+Each is empty for a different reason.
+
+| Seat | Now | Why it is empty |
+| --- | --- | --- |
+| arXiv | No paper | The endorsement needed to submit has not been given. On 2026-09-24 I decided not to submit ([routes not taken, and why](docs/routes.md), in Japanese) |
+| Peer-reviewed papers | None | I submit only to journals that charge neither readers nor authors, and to journals in the Q1 of their field. I do not submit to journals that charge fees |
+| Martial-arts dan grade | None | I have trained for 7 years in all, and have not reached a dan grade ([Background and daily life](docs/personal.en.md)) |
+| Track record of company work | None | Scouting offers and requests come in, but I do not take them ([Background and daily life](docs/personal.en.md)) |
+| Deviation score (偏差値) | No current figure | I did not enter university on entrance-exam scores. The figures measured by entrance exams stop at the high school entrance exam |
+
+Some seats are not empty.
+Each is placed where it can be checked.
+
+- Papers in mathematics that passed moderation on Hexagon ([DOIs and locations](docs/doi-index.md), in Japanese)
+- A Lean 4 formalisation, [registered with Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000318&version=1)
+- Certificates that a third party can re-check with an independent checker ([the G3 dataset](https://doi.org/10.5281/zenodo.25547586))
+- Works with DOIs, and checks that run on every push
+- A [record of corrections](https://github.com/cpsbvbng26-dotcom/self-correction), where mistakes are not deleted
+
 The name 根本卓哉 (Nemoto Takuya) can also be read as a line of classical Chinese (kanbun). Read in the Japanese way, it becomes 根本卓なる哉 (konpon taku naru kana): “how excellent the root is!” The characters were chosen at Utsunomiya Futarasan Shrine (宇都宮二荒山神社), which is styled Ichinomiya of Shimotsuke Province.
 
 I was born on 18 January 2001. In the Gregorian calendar this is the first month of the first year of the 21st century, which began in 2001, not in 2000. In the old lunisolar calendar, the new year of 2001 fell on 24 January, so 18 January was still the 24th day of the twelfth month of the year 庚辰 (kanoe-tatsu). By the one calendar it is the first month of the 21st century; by the other, the last month of the 20th. Counted from Risshun, the beginning of spring (4 February 2001), as the Four Pillars count the year, the year is still 庚辰, not 辛巳 (kanoto-mi). The sexagenary sign of the day itself, however, is 辛巳. The word 根本 means the root, the origin of things.
