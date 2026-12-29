@@ -27,7 +27,7 @@ Each is empty for a different reason.
 
 | Seat | Now | Why it is empty |
 | --- | --- | --- |
-| Peer-reviewed papers | None | I submit only to journals that charge neither readers nor authors, and to journals in the Q1 of their field. I do not submit to journals that charge fees |
+| Peer-reviewed papers | None | I do not submit work made with language models to peer review. The exceptions are JOSS and venues that check proofs by machine (Palomar, Lean Pool and the like). Work made without language models goes only to journals that charge neither readers nor authors, and to journals in the Q1 of their field ([routes not taken, and why](docs/routes.md#言語モデルを使った稿と査読), in Japanese) |
 | Martial-arts dan grade | None | I have trained for 7 years in all, and have not reached a dan grade ([Background and daily life](docs/personal.en.md)) |
 | Track record of company work | None | Scouting offers and requests come in, but I do not take them ([Background and daily life](docs/personal.en.md)) |
 | Deviation score (偏差値) | No current figure | I did not enter university on entrance-exam scores. The figures measured by entrance exams stop at the high school entrance exam |
