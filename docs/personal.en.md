@@ -8,7 +8,7 @@ On 2026-12-25, a sentence on table tennis in junior high was added, with a parag
 On 2026-12-26, the three years of table tennis and the name of the district (Uka) were added. On the same day, the stroke I mainly used, the regional cup, and the match that decided qualification for the prefectural tournament were added.
 On 2026-12-27, about a year of masters swimming at a swimming school, and my best 25 m times, were added. On the same day, a paragraph on Shinshin Toitsu Aikido was added.
 On 2026-12-28, how the last 32 at the regional cup came about, that I was kept as a reserve in the team, and that the second place is written in the report card were added.
-On 2026-12-29, the five years of elementary school at a JSS swimming school, and the grade I reached there, were added. The names of the school and of the grade are written because the user asked for them; this is an exception to rule 19. On the same day, being chosen for a relay in junior high, once as a runner and once as a reserve, was added.
+On 2026-12-29, the five years of elementary school at a JSS swimming school, and the grade I reached there, were added. The names of the school and of the grade are written because the user asked for them; this is an exception to rule 19. On the same day, being chosen for a relay in junior high, once as a runner and once as a reserve, was added. On the same day, a record from the arena quests of a video game in my second year of junior high was added. The title of the game is written because the user asked for it.
 
 Japanese: [来歴と暮らし](personal.md)
 
@@ -25,6 +25,8 @@ Without studying in junior high, I was admitted to the Eishin course of Sakushin
 In junior high I was on the table tennis team for three years, and I played as an attacker, mainly with the forehand topspin (in Japanese, the forehand drive). In the boys' singles I reached the last 32 at both the Uka district tournament (宇河地区) and a regional cup; this is my best result. At the Uka district tournament, the last 32 came from a narrow loss, after the match went to the final game, in the match that decided qualification for the prefectural tournament. At the regional cup, the last 32 came from a one-sided loss to a player who had reached the last 32 at the prefectural tournament. In the team event, my team came second in the Uka district. I think my level was that of a regular, but I stayed in the position of a reserve. At the school's award ceremony, my name was called as one of the team. I am now preparing to take it up again. The results are as I report them. They, including the team's second place, are also written in my junior high school report card, which is not published. They have not been checked against the tournament records.
 
 In junior high I was chosen once as a runner in a relay, and once as a reserve for a relay. This too is as I report it.
+
+In my second year of junior high, I cleared every arena quest (闘技大会) in the video game Monster Hunter 4 with an S rank. This too is as I report it.
 
 For five years of elementary school I went to a JSS swimming school, and reached Super Marlin Silver Grade 2 (スーパーマーリンシルバー2級). The grade is as I report it; it has not been checked against any record.
 
