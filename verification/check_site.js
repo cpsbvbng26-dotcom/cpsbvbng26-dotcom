@@ -1790,14 +1790,15 @@ section('10.59 自己紹介が名乗っていること');
    * 経営学修士の行は、同じ日にいったん外して戻した。表の行を数え、二行を一字一句で照らす。博士号の目標が一つの面にでも戻れば落ちる。
    * 死後の頁も、目標の博士号を指さず、外したと書く。学位を「博士（学術）」と呼ばない。
    * 2026-12-16 に、利用者が、経営学修士のあとに時間をかけて取る経営学博士（DBA）を目標に足した。表は三行になる。
+   * 2026-12-29 に、利用者が、卒業後 4 年のうちに行政書士と司法書士の資格を取ることを目標に足した。表は四行になる。
    * DBA の行も一字一句で照らす。同じ日に、DBA を Heriot-Watt University の Edinburgh Business School のオンラインの DBA に定めた（大学の頁で入学の条件を確かめた）。外した博士課程（University at Buffalo の応用オントロジー）が戻れば、行の数か名で落ちる。 */
   {
     const 行 = {
-      ja: [['経営学修士（MBA）を取得すること', '修士号が授与された時'], ['Heriot-Watt University（Edinburgh Business School）のオンラインの経営学博士（DBA）を、MBA のあと、時間をかけて取得すること', '博士号が授与された時'], ['個人事業主として、質を重視した案件のみを受注して生計を立てること', 'その仕事だけで生計が立った時']],
-      en: [['To earn a Master of Business Administration (MBA)', 'When the master’s degree is awarded'], ['To earn the online Doctor of Business Administration (DBA) of Heriot-Watt University’s Edinburgh Business School after the MBA, taking time over it', 'When the doctorate is conferred'], ['To earn a living as a sole proprietor, taking on only work chosen for its quality', 'When that work alone pays a living']],
-      de: [['Einen Master of Business Administration (MBA) erwerben', 'Wenn der Masterabschluss verliehen ist'], ['Nach dem MBA, ohne Eile, den Online-Doctor of Business Administration (DBA) der Edinburgh Business School der Heriot-Watt University erwerben', 'Wenn der Doktorgrad verliehen ist'], ['Als Einzelunternehmer nur nach ihrer Qualität ausgewählte Aufträge annehmen und davon leben', 'Wenn allein diese Arbeit den Lebensunterhalt trägt']],
-      fr: [['Obtenir un MBA (master en administration des affaires)', 'Quand le master est délivré'], ['Obtenir, après le MBA et en prenant le temps, le doctorat en administration des affaires (DBA) en ligne de l’Edinburgh Business School de la Heriot-Watt University', 'Quand le doctorat est délivré'], ['Vivre comme entrepreneur individuel en n’acceptant que des missions choisies pour leur qualité', 'Quand ce travail seul fait vivre']],
-      it: [['Conseguire un MBA (master in amministrazione aziendale)', 'Quando il master è conferito'], ['Conseguire, dopo l’MBA e senza fretta, il dottorato in amministrazione aziendale (DBA) online della Edinburgh Business School della Heriot-Watt University', 'Quando il dottorato è conferito'], ['Vivere come imprenditore individuale accettando solo incarichi scelti per la loro qualità', 'Quando quel lavoro da solo basta a vivere']],
+      ja: [['行政書士と司法書士の二つの資格を、大学を卒業してから 4 年のうちに取ること', '二つの資格に合格し、登録できる状態になった時'], ['経営学修士（MBA）を取得すること', '修士号が授与された時'], ['Heriot-Watt University（Edinburgh Business School）のオンラインの経営学博士（DBA）を、MBA のあと、時間をかけて取得すること', '博士号が授与された時'], ['個人事業主として、質を重視した案件のみを受注して生計を立てること', 'その仕事だけで生計が立った時']],
+      en: [['To pass the qualifications for both gyoseishoshi (administrative scrivener) and shihoshoshi (judicial scrivener) within four years of graduating', 'When both examinations are passed and registration is possible'], ['To earn a Master of Business Administration (MBA)', 'When the master’s degree is awarded'], ['To earn the online Doctor of Business Administration (DBA) of Heriot-Watt University’s Edinburgh Business School after the MBA, taking time over it', 'When the doctorate is conferred'], ['To earn a living as a sole proprietor, taking on only work chosen for its quality', 'When that work alone pays a living']],
+      de: [['Innerhalb von vier Jahren nach dem Studienabschluss die Qualifikationen als Gyōseishoshi und als Shihōshoshi erwerben', 'Wenn beide Prüfungen bestanden sind und die Eintragung möglich ist'], ['Einen Master of Business Administration (MBA) erwerben', 'Wenn der Masterabschluss verliehen ist'], ['Nach dem MBA, ohne Eile, den Online-Doctor of Business Administration (DBA) der Edinburgh Business School der Heriot-Watt University erwerben', 'Wenn der Doktorgrad verliehen ist'], ['Als Einzelunternehmer nur nach ihrer Qualität ausgewählte Aufträge annehmen und davon leben', 'Wenn allein diese Arbeit den Lebensunterhalt trägt']],
+      fr: [['Obtenir, dans les quatre ans qui suivent la licence, les deux qualifications de gyōseishoshi et de shihōshoshi', 'Quand les deux examens sont réussis et l’inscription possible'], ['Obtenir un MBA (master en administration des affaires)', 'Quand le master est délivré'], ['Obtenir, après le MBA et en prenant le temps, le doctorat en administration des affaires (DBA) en ligne de l’Edinburgh Business School de la Heriot-Watt University', 'Quand le doctorat est délivré'], ['Vivre comme entrepreneur individuel en n’acceptant que des missions choisies pour leur qualité', 'Quand ce travail seul fait vivre']],
+      it: [['Ottenere, entro quattro anni dalla laurea, le due qualifiche di gyōseishoshi e di shihōshoshi', 'Quando entrambi gli esami sono superati e l’iscrizione è possibile'], ['Conseguire un MBA (master in amministrazione aziendale)', 'Quando il master è conferito'], ['Conseguire, dopo l’MBA e senza fretta, il dottorato in amministrazione aziendale (DBA) online della Edinburgh Business School della Heriot-Watt University', 'Quando il dottorato è conferito'], ['Vivere come imprenditore individuale accettando solo incarichi scelti per la loro qualità', 'Quando quel lavoro da solo basta a vivere']],
     };
     const 面 = [['index.html', 'ja', 'td'], ['index.en.html', 'en', 'td'], ['index.de.html', 'de', 'td'],
                 ['index.fr.html', 'fr', 'td'], ['index.it.html', 'it', 'td'], ['README.md', 'ja', 'md'], ['README.en.md', 'en', 'md']];
@@ -1816,7 +1817,7 @@ section('10.59 自己紹介が名乗っていること');
         if (i >= 0) { const ls = h.slice(i).split('\n'); 数 = 0; for (let k2 = 2; k2 < ls.length && ls[k2].startsWith('|'); k2++) 数++; }
         行[l].forEach(([文, 時]) => { if (h.indexOf('| ' + 文 + ' | ' + 時 + ' |') < 0) 落ち.push(f + ' に目標の行「' + 文.slice(0, 12) + '」'); });
       }
-      if (数 !== 3) 落ち.push(f + ' の目標の行が ' + 数);
+      if (数 !== 4) 落ち.push(f + ' の目標の行が ' + 数);
       if (戻り.test(h)) 落ち.push(f + ' に博士号の目標');
     });
     const 死後 = [['notes/afterlife.html', '2026-12-14 に、博士号の目標を外した。'],
@@ -1827,7 +1828,7 @@ section('10.59 自己紹介が名乗っていること');
       if (/University at Buffalo|応用オントロジー|Applied Ontology/.test(h)) 落ち.push(f + ' に目標の博士号');
       if (h.indexOf('博士（学術）') >= 0) 落ち.push(f + ' に「博士（学術）」');
     });
-    ok('目標の表が経営学修士・経営学博士（DBA）・個人事業主の三行で七つの面にあり、外した博士課程の目標が無く、死後の頁も外したと書く',
+    ok('目標の表が二つの資格・経営学修士・経営学博士（DBA）・個人事業主の四行で七つの面にあり、外した博士課程の目標が無く、死後の頁も外したと書く',
        落ち.length === 0, 落ち.length ? 落ち.join(' / ') : (面.length + ' 面 × 三行、死後の頁 ' + 死後.length + ' 言語'));
   }
 
