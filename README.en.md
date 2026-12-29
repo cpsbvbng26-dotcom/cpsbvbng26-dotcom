@@ -96,7 +96,7 @@ The analysis of political position that Claude inferred from the published recor
 
 ## About me
 
-I am currently enrolled at ZEN University, Faculty of Social Informatics — in its first autumn-entry cohort. The programme spans the humanities and the sciences. Since around October 2024, I have also worked as a sole proprietor. The provisional plan is to keep working as a sole proprietor after graduating, and then to enter the MBA programme of the University of Wales Trinity Saint David (UWTSD), run in Japan by Human Academy.
+I am currently enrolled at ZEN University, Faculty of Social Informatics — in its first autumn-entry cohort. The programme spans the humanities and the sciences. Since around October 2024, I have also worked as a sole proprietor. The provisional plan is to keep working as a sole proprietor after graduating, and then to enter the MBA programme of the University of Wales Trinity Saint David (UWTSD), run in Japan by Human Academy. Within four years of graduating, I aim to pass the qualifications for both gyoseishoshi (administrative scrivener) and shihoshoshi (judicial scrivener). Over the same four years, I will gain practical experience in my main work as a sole proprietor. I have confirmed with the graduate school I will apply to, and with Human Academy, which runs the programme, that these four years count as practical experience for the MBA application. After the MBA, if possible, I will gain experience at the managerial level as a Chief Philosophy Officer (CPO), and then aim for the DBA.
 
 My coursework is mainly **philosophy** and **business practice**. **Mathematics** is on offer as well. The courses I have credit for are listed in the [CV](https://cpsbvbng26-dotcom.vercel.app/cv.html) (in Japanese). What this place holds is my study of computer science and artificial intelligence.
 
@@ -136,6 +136,7 @@ What is to remain after death (the gravestone and posthumous name, the degree, O
 
 | Aim | Achieved when | Status |
 | --- | --- | --- |
+| To pass the qualifications for both gyoseishoshi (administrative scrivener) and shihoshoshi (judicial scrivener) within four years of graduating | When both examinations are passed and registration is possible | Not achieved |
 | To earn a Master of Business Administration (MBA) | When the master’s degree is awarded | Not achieved |
 | To earn the online Doctor of Business Administration (DBA) of Heriot-Watt University’s Edinburgh Business School after the MBA, taking time over it | When the doctorate is conferred | Not achieved |
 | To earn a living as a sole proprietor, taking on only work chosen for its quality | When that work alone pays a living | Not achieved |
