@@ -10,6 +10,7 @@ On 2026-12-27, about a year of masters swimming at a swimming school, and my bes
 On 2026-12-28, how the last 32 at the regional cup came about, that I was kept as a reserve in the team, and that the second place is written in the report card were added.
 On 2026-12-29, the five years of elementary school at a JSS swimming school, and the grade I reached there, were added. The names of the school and of the grade are written because the user asked for them; this is an exception to rule 19. On the same day, being chosen for a relay in junior high, once as a runner and once as a reserve, was added. On the same day, a record from the arena quests of a video game in my second year of junior high was added. The title of the game is written because the user asked for it.
 On the same day, the name of the swimming school for masters swimming and the name of the junior high school of the table tennis team were added. They are written because the user asked for them, since people ask where; this is an exception to rule 19.
+On 2026-12-31, being a great-grandson of Lieutenant Commander Otani Tsune was added to the "In one phrase" line.
 
 Japanese: [来歴と暮らし](personal.md)
 
@@ -46,7 +47,7 @@ Motto: “Brand precedes form.”
 
 ## In one phrase
 
-Admitted to Tochigi High School (single for life)
+Admitted to Tochigi High School; great-grandson of Lieutenant Commander Otani Tsune, Imperial Japanese Navy (single for life)
 
 ## Job offers
 
