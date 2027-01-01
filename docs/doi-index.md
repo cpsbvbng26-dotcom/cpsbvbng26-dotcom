@@ -578,8 +578,11 @@ Machine-mediated Rediscovery の正本は SSRN にあるので、JDMDH に出す
 ファイルは SSRN の PDF そのままです。
 記録の MD5 は、Sophaxis の `data/pdf/2026.0002v1.pdf` と合いました。
 SHA-256 が合うことは、利用者の知らせによります。
-同一（Is identical to）として結んだ先は、SSRN、JDMDH の投稿の頁、Sophaxis の頁、PhilArchive、aiXiv.science の五つです。
-JDMDH の投稿の頁は、種類を記事として結んであります。投稿は審査の前で、まだ記事ではありません。
+同一（Is identical to）として結んだ先は、SSRN、JDMDH の投稿の頁、Sophaxis の頁、PhilArchive、aiXiv.science の五つでした。
+JDMDH の投稿の頁は、種類を記事として結んでありました。投稿は審査の前で、まだ記事ではありません。
+2027-01-02 に、利用者の許可のもとで Muse がその行を外しました。
+残りの四つは変わらず、版は v1、DOI も同じです。
+Claude が記録の頁で確かめました。
 写しは新しい成果物ではないので、篇の数にも「著者自身の Zenodo DOI」の件数にも入れません。
 
 ## 研究の系列の外の記録（Zenodo）
