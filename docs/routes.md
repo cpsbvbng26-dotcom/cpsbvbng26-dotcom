@@ -250,6 +250,14 @@ JDMDH の投稿 ID は 20673 で、状態は Submitted、版は 1 です。
 送り状は、Claude が書いた英文をそのまま添えました。
 英文は [`submission-disclosure.md`](submission-disclosure.md) の「JDMDH への送り状」に写してあります。
 
+2027-01-02 に、投稿したものの中に食い違いが二つあると分かりました。
+一つは送り状です。送り状は「The author has no institutional affiliation」と書きました。
+添えた SSRN の PDF の表題の頁は、著者が大学の学部生だと書いています。
+編集者から見ると、二つは食い違います。
+もう一つは Zenodo の写しの記録です。記録は、JDMDH の投稿の頁を、種類を記事とした「Is identical to」で結んでいます。
+投稿は審査の前で、まだ記事ではありません。
+どちらも、直すのは利用者のアカウントでしかできません。Claude は Episciences にも Zenodo にも触れられません。
+
 範囲の外として戻されたときも、通らなかったと数えます。
 2027-01-02 に、Claude が決めました。
 試しの条件は、この一回の投稿が通るかどうかです。
