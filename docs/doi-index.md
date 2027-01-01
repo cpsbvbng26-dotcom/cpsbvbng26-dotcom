@@ -218,7 +218,9 @@ PhilArchive の `NEMCAA-2`（Celibacy, Attachment, and the Non-Reproducing Indiv
 
 ### Zenodo に無い本文
 
-Zenodo に置いていないものです。いまの正本は下の所在です。Zenodo に置いたら、上の表へ移します。
+正本が Zenodo に無いものです。いまの正本は下の所在です。正本を Zenodo に置いたら、上の表へ移します。
+Machine-mediated Rediscovery は、投稿のための写しを Zenodo に置きました。
+正本は SSRN のままです。写しの番号は、「オーバーレイジャーナルに出すために置いた写し（Zenodo）」の節にあります。
 
 | 論文 | 所在 |
 | --- | --- |
@@ -550,6 +552,25 @@ errata-check と deposit-check を、Harvard Dataverse に登録していまし�
 Dataverse の側で削除されたことは、作業環境から Dataverse に届かないので確かめていません。
 二つの番号は、解決しない番号として残します。
 引用には使わず、各リポジトリの README と CITATION.cff にも書きません。
+
+## オーバーレイジャーナルに出すために置いた写し（Zenodo）
+
+Episciences の誌は、Zenodo・HAL・arXiv に置いた稿だけを審査します。
+Machine-mediated Rediscovery の正本は SSRN にあるので、JDMDH に出すために写しを Zenodo に置きました。
+置いたのは利用者で、番号は利用者から受け取りました。
+
+| DOI | 何か | 状態 |
+| --- | --- | --- |
+| `10.5281/zenodo.25870278` | Machine-Mediated Rediscovery（Zenodo の写し） | 版の DOI。版は v1。種類は Preprint |
+| `10.5281/zenodo.25870277` | 同じ写しのすべての版 | 全バージョン用の DOI |
+
+ファイルは SSRN の PDF そのままで、Sophaxis の `data/pdf/2026.0002v1.pdf` と同じものです。
+2027-01-02 に、Zenodo の記録の MD5 がこのファイルと合うことを確かめました。
+記録は、SSRN の `10.2139/ssrn.7537983` と同一（Is identical to）として結んであります。
+記録の公開日は、Zenodo の表示で 2027-01-01 です。
+所属の欄は空です。
+写しは新しい成果物ではないので、篇の数にも「著者自身の Zenodo DOI」の件数にも入れません。
+ライセンスが CC BY 4.0 であることと、全バージョン用の番号は、利用者の知らせによります。こちらでは確かめていません。
 
 ## 研究の系列の外の記録（Zenodo）
 
