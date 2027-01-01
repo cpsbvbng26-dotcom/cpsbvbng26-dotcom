@@ -11,6 +11,7 @@ On 2026-12-28, how the last 32 at the regional cup came about, that I was kept a
 On 2026-12-29, the five years of elementary school at a JSS swimming school, and the grade I reached there, were added. The names of the school and of the grade are written because the user asked for them; this is an exception to rule 19. On the same day, being chosen for a relay in junior high, once as a runner and once as a reserve, was added. On the same day, a record from the arena quests of a video game in my second year of junior high was added. The title of the game is written because the user asked for it.
 On the same day, the name of the swimming school for masters swimming and the name of the junior high school of the table tennis team were added. They are written because the user asked for them, since people ask where; this is an exception to rule 19.
 On 2026-12-31, being a great-grandson of Lieutenant Commander Otani Tsune was added to the "In one phrase" line.
+On 2027-01-01, that I treat Monster Hunter 4 as an esport, my experience as a "pro hunter" and in TA, and my total play time were added.
 
 Japanese: [来歴と暮らし](personal.md)
 
@@ -29,6 +30,8 @@ In junior high I was on the table tennis team of Wakamatsubara Junior High Schoo
 In junior high I was chosen once as a runner in a relay, and once as a reserve for a relay. This too is as I report it.
 
 In my second year of junior high, I cleared every arena quest (闘技大会) in the video game Monster Hunter 4 with an S rank. This too is as I report it.
+
+I treat Monster Hunter 4 as an esport. I have played as a "pro hunter" (a players' term for a highly skilled player) and done TA (time attack: clearing a quest as fast as possible). My total play time is 1,000 hours. This too is as I report it.
 
 For five years of elementary school I went to a JSS swimming school, and reached Super Marlin Silver Grade 2 (スーパーマーリンシルバー2級). The grade is as I report it; it has not been checked against any record.
 
