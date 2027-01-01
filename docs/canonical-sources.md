@@ -269,10 +269,12 @@ arXiv は 2026-12-27 に外しました。参照するだけにしたためで�
 | Sophaxis | 登録簿に載った自作運営サイト | ROAR `27422`（FAIRsharing `9430` は記録が公開、キュレーターの審査待ち） |
 | 黄金比の窓の予想 定理 3.2(3) の条件付き Lean 4 形式化 | Palomar | `PALOMAR-2026-12-19-000318` |
 | Trinity-Infinity 第 4 論文 面 x1 = 1 上の純粋戦略の集合の Lean 4 形式化 | Palomar | `PALOMAR-2026-12-23-000098` |
-| 符号付きグラフの構造的均衡 | Lean Pool | `LeanPool/SignedGraphBalance` |
+| 符号付きグラフの構造的均衡 | Lean Pool | [`LeanPool/SignedGraphBalance`](https://leanpool.github.io/lean-pool/LeanPool/SignedGraphBalance.html) |
 | Machine-mediated Rediscovery | aiXiv.science | `aixiv.261024.000001` |
 
 Machine-mediated Rediscovery は、SSRN と PhilArchive にも載っているので、論文以外の枠にも数えています。
+
+Lean Pool の文書の頁は、それまでの巡回では開きませんでした。2027-01-01 に開くことを、Claude が検索の道具で確かめました。頁には Status: verified と出ています。
 
 **researchmap の公開範囲は、研究者のみを基本にしています**。
 一般に公開するのは、数学の項目と平和活動の項目だけです。
