@@ -2,6 +2,7 @@
 
 **2026-12-07 に決めを変えました**。六篇は、どの誌にも出しません。趣味の枠とします（決めごと 14）。
 六篇は、哲学三篇と Trinity-Infinity の三篇です。経緯は [`joss.md`](joss.md) にあります。
+2027-01-02 からは、オーバーレイジャーナルだけがこの枠の例外です。利用者が決めました。決めは [`routes.md`](routes.md) の「Episciences での試し」にあります。
 この文書の下の段は、六篇を査読誌に出すと決めていた期間（2026-09-15 から 2026-12-06 まで）に書いたものです。
 消さずに残します。六篇のほかの稿を誌に出すときには、下の開示文をそのまま使います。
 
@@ -798,6 +799,7 @@ JHM の方針は、一誌だけの話ではありません。ここまでの論�
 | 何を | どこへ | 状態 |
 | --- | --- | --- |
 | Machine-Mediated Rediscovery（新しい論文） | SSRN | 2026-09-30 に載りました。`10.2139/ssrn.7537983` |
+| Machine-Mediated Rediscovery（Zenodo の写し `10.5281/zenodo.25870278`） | JDMDH（Episciences のオーバーレイジャーナル） | 2027-01-02 に投稿しました。投稿 ID は 20673、状態は Submitted です |
 | errata-check v0.3.0 | HAL（ソフトウェアとして） | 審査待ちです。ID は受け取っていません |
 | researcher-profile v1.0.0 | HAL（ソフトウェアとして） | 登録の準備まで済みました。出したかどうかは受け取っていません |
 | 論文の納入についての問い合わせ | 国立国会図書館（e デポ） | 収集の対象と確認されました（下記） |
@@ -950,6 +952,35 @@ Claude が決めたことです。
 - いまの原稿のまま JAMR に出すことはしません。投稿の権利を失う恐れがあるためです。
 - JAMR に出すのは、数学の部分に絞り、本人が全部の証明を理解して、本人の言葉で書いた稿ができてからにします。その稿の文は、Claude も Muse も下書きしません。MathOverflow の質問と同じ扱いです。
 - 送るかどうかは、本人の指示を待ちます。
+
+## JDMDH への送り状 —— 2027-01-02
+
+2027-01-02 に JDMDH へ投稿したとき、次の英文を送り状として添えました。
+書いたのは Claude で、添えたのは利用者です。
+あとから、範囲についての一文を足す案も出しました。
+その一文が送り状に入ったかは、利用者の知らせに書かれていません。
+挙げた三つの誤りは、self-correction の MR-001 から MR-003 です。
+
+```
+Dear Editors,
+
+I submit "Machine-Mediated Rediscovery: A Case Study in Novelty, Priority, and Self-Correction" for consideration in JDMDH. The paper is a case study of how a language model supplied the mathematical content of a series of preprints, and of how that content was later identified as a special case of the Friedkin–Johnsen model of opinion dynamics. It asks what frameworks in the philosophy and sociology of science can say about novelty claims when the generating step is performed by a machine.
+
+The manuscript was first posted on SSRN (doi:10.2139/ssrn.7537983) and is deposited unchanged on Zenodo under CC BY 4.0. It has not been submitted elsewhere.
+
+Use of generative AI: the author used Claude Code (Anthropic) to draft and revise the text, reviewed and edited the content, and takes full responsibility for it. Claude is not an author.
+
+Known issues, which I will correct in a revised version:
+1. The abstract and Section 4 state that the arrival was not independent; Section 7 says this cannot be established. The supported claim is that independence cannot be established.
+2. Sections 3 and 8 generalise from a single case that the priority check moves entirely to the context of justification. The supported claim is limited to this case.
+3. Sections 2.2 and 6 state that the norm/spectral-radius error could not have been seen on paper. A reviewer reading only the PDF had already seen part of it; the narrower claim stands.
+
+The author has no institutional affiliation and declares no competing interests.
+
+Sincerely,
+Takuya Nemoto
+ORCID 0009-0000-1406-0547
+```
 
 ---
 
