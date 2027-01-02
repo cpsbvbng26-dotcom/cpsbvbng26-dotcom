@@ -85,6 +85,8 @@ Errors in what I have published are kept, not deleted, in the errata and the [re
 
 Apart from research, the pages of a martial art I created are at [tenki-kenri-ryu.vercel.app](https://tenki-kenri-ryu.vercel.app/). It does not encourage violence, and it is not affiliated with any school or organisation.
 
+A record of reading the works of Ernst Jünger is at [ernst-junger-quotes](https://github.com/cpsbvbng26-dotcom/ernst-junger-quotes). It is not research but a personal reading record. It is not a collection of quotations: my own commentary is the main part, and the quotations stay short.
+
 My family line, the course of my schooling, my daily routine, how I live, my motto and my provisional IQ are now on the page [Background and daily life](docs/personal.en.md).
 
 The analysis of political position that Claude inferred from the published records is now on the page [An analysis of political position](docs/political-position.en.md).
