@@ -85,6 +85,8 @@ arXiv は、他人の稿を読み、引く先として参照するだけにし�
 
 研究とは別に、自分で創った創作武術の頁を [tenki-kenri-ryu.vercel.app](https://tenki-kenri-ryu.vercel.app/) に置いています。暴力を推奨するものではなく、どの流派とも団体とも関係がありません。
 
+エルンスト・ユンガーの著作を読んだことの記録を、[ernst-junger-quotes](https://github.com/cpsbvbng26-dotcom/ernst-junger-quotes) に置いています。研究ではなく、個人の読書の記録です。名言集ではなく、自分の考察を主にし、引用は短く留めます。
+
 家系、学歴の経緯、日課、暮らし向き、モットー、暫定の IQ は、[来歴と暮らし](docs/personal.md)の頁に移しました。
 
 公開している記録から Claude が推し量った政治的な立場の分析は、[政治的な立場の分析](docs/political-position.md)の頁に移しました。
