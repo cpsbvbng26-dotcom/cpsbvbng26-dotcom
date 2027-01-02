@@ -31,9 +31,10 @@ Each is empty for a different reason.
 | Deviation score (偏差値) | No current figure | I did not enter university on entrance-exam scores. The figures measured by entrance exams stop at the high school entrance exam |
 
 arXiv is not in this table.
-I use arXiv only as a reference, to read and cite other people's papers.
-Since 2026-12-27 I have been boycotting it, in protest against its endorsement system.
-For the same reason, I am also boycotting PhilSci-Archive.
+No paper of mine is on arXiv yet.
+From 2027-01-02 I submit mathematical papers, and only those, to arXiv.
+On 2026-12-27 I began boycotting arXiv in protest against its endorsement system; for mathematical papers I have lifted that boycott.
+I am still boycotting PhilSci-Archive, which I began boycotting for the same reason.
 The reasons, and how this fits with Sophaxis accepting arXiv, are in [routes not taken, and why](docs/routes.md#arxiv-について) (in Japanese).
 
 Some seats are not empty.
