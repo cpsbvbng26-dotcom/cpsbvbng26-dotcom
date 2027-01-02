@@ -306,6 +306,26 @@
           "repo": "cpsbvbng26-dotcom",
           "file": "docs/github-about.md",
           "regex": "核の記録。(\\d+) 件、消せない"
+        },
+        {
+          "repo": "cpsbvbng26-dotcom",
+          "file": "docs/objections.md",
+          "regex": "(\\d+) 件はすべて、起きたあとに書いたものです"
+        },
+        {
+          "repo": "cpsbvbng26-dotcom",
+          "file": "index.de.html",
+          "regex": "derzeit <b>(\\d+) Einträge</b>"
+        },
+        {
+          "repo": "cpsbvbng26-dotcom",
+          "file": "index.fr.html",
+          "regex": "<b>(\\d+) entrées</b> à ce jour"
+        },
+        {
+          "repo": "cpsbvbng26-dotcom",
+          "file": "index.it.html",
+          "regex": "allo stato <b>(\\d+) voci</b>"
         }
       ]
     },
@@ -336,6 +356,11 @@
           "repo": "cpsbvbng26-dotcom",
           "file": "index.en.html",
           "regex": "<strong>(\\d+) of them reconstructed after the fact</strong>"
+        },
+        {
+          "repo": "cpsbvbng26-dotcom",
+          "file": "docs/objections.md",
+          "regex": "起きたあとに書いたものです。(\\d+) 件は再構成で"
         }
       ]
     },
@@ -356,6 +381,11 @@
           "repo": "self-correction",
           "file": "README.md",
           "regex": "同時に記録したものは (\\d+) 件"
+        },
+        {
+          "repo": "cpsbvbng26-dotcom",
+          "file": "docs/objections.md",
+          "regex": "同時に記録したのは (\\d+) 件。"
         }
       ]
     },
