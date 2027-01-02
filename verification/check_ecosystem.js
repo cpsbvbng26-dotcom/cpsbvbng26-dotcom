@@ -8045,13 +8045,15 @@ console.log('\n13o. 2026-12-03：Sophaxis の代表（Founder and Representative
     a.length === 0 && 並び.includes('cpsbvbng26-dotcom'), a.slice(0, 5).join(' / '));
   const 自 = read('cpsbvbng26-dotcom', 'CLAUDE.md');
   const 文 = '役職名「Sophaxis の代表（Founder and Representative）」は、sophaxis の中でだけ使う。';
-  const 例外 = (t) => { const x = t || ''; const i = x.indexOf(文); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->') && x.indexOf('決めごと 6（自称の肩書きを書かない）の例外は四つある。') >= 0; };
+  const 例外 = (t) => { const x = t || ''; const i = x.indexOf(文); return i >= 0 && x.indexOf('<!-- 共通ここまで -->') >= 0 && i > x.indexOf('<!-- 共通ここまで -->') && x.indexOf('決めごと 6（自称の肩書きを書かない）の例外は五つある。') >= 0 && x.indexOf('五つ目。`check_text.js` の `FORBIDDEN` の先頭にある自称（英語はその次の行）は、HAL の寄託の所属の欄でだけ使う。') >= 0; };
   const 壊 = [
     外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['index.html']) })).length > 0,
     外(Object.assign({}, 出, { 'researcher-profile': (出['researcher-profile'] || []).concat(['cv.json']) })).length > 0,
     外(Object.assign({}, 出, { 'cpsbvbng26-dotcom': (出['cpsbvbng26-dotcom'] || []).concat(['verification/check_text.js']) })).length > 0,
     !例外((自 || '').replace(文, '役職名は使う。')),
-    !例外((自 || '').replace('例外は四つある。', '例外は一つだけある。')),
+    !例外((自 || '').replace('例外は五つある。', '例外は一つだけある。')),
+    !例外((自 || '').replace('例外は五つある。', '例外は四つある。')),
+    !例外((自 || '').replace('HAL の寄託の所属の欄でだけ使う。', 'どこでも使う。')),
     !例外((自 || '').replace('<!-- 共通ここまで -->', '')),
   ];
   check('決めごと 6 の二つ目の例外が CLAUDE.md の共通の区間の後にあり、壊して確かめる：プロフィールの頁・経歴・ほかの検査に書く・例外の文を崩す・例外の数を戻す・共通の区間を外すのどれでも落ちる（' + 壊.length + ' 通り）',
@@ -8279,11 +8281,13 @@ console.log('\n13s. 2026-12-21：研究と道具のリポジトリの行動規�
     + (壊し.length - 通った.length) + ' / ' + 壊し.length + '）', 通った.length === 0, 通った.join(', '));
 }
 
-console.log('\n13t. 2026-12-27：arXiv は参照するだけで、自分の出し先として書かず、Sophaxis との両立の説明が規程の数と合う');
+console.log('\n13t. 2027-01-02：arXiv には数学の稿に限って出し、PhilSci-Archive のボイコットは続け、Sophaxis との説明が規程の数と合う');
 {
-  /* 2026-12-27 に利用者が求め、arXiv を参照するだけにした（docs/routes.md の「arXiv について」）。
-   * 一。README の空いている欄に arXiv の行が無く、日英の README が参照とボイコットを注記している。PhilSci-Archive も同じ理由でボイコットした。
-   * 二。golden-window-resolution の ARXIV.md が、推薦を待っている状態ではなく、取りやめた記録になっている。
+  /* 2026-12-27 に利用者が求め、arXiv を参照するだけにした。2027-01-02 に利用者が、数学の稿に限って arXiv に出すと決めた
+   * （docs/routes.md の「arXiv について」）。PhilSci-Archive のボイコットは続ける。
+   * 一。README の空いている欄に arXiv の行が無い（載った稿が無い）。日英の README が、数学の稿に限って出すことと、
+   *     PhilSci-Archive のボイコットを続けることを書き、2026-12-27 の「参照するだけ」の現在形の文を持たない。
+   * 二。golden-window-resolution の ARXIV.md が、2027-01-02 の再開の節を頭に持ち、2026-12-27 の取りやめの節を履歴として残す。
    * 三。routes.md が書く Sophaxis の推薦の数と日付（研究者二人、5 件以上、2026-12-07、2026-12-10）が、Sophaxis の投稿の規程にある。
    * 四。壊して確かめる：数を一つ変えると落ちる。 */
   const R = { ja: read('cpsbvbng26-dotcom', 'README.md') || '', en: read('cpsbvbng26-dotcom', 'README.en.md') || '',
@@ -8291,18 +8295,28 @@ console.log('\n13t. 2026-12-27：arXiv は参照するだけで、自分の出�
     gw: read('golden-window-resolution', 'ARXIV.md') || '',
     soph: read('sophaxis', path.join('policies', 'submission.ja.md')) || '' };
   const 欄 = (t) => t.split('\n').filter((l) => /^\| arXiv \|/.test(l)).length;
-  check('README の空いている欄に arXiv の行が無く、日英が参照と arXiv・PhilSci-Archive のボイコットを注記している',
-    欄(R.ja) === 0 && 欄(R.en) === 0
-      && R.ja.indexOf('arXiv は、他人の稿を読み、引く先として参照するだけにしています。') >= 0
-      && R.ja.indexOf('推薦制への抗議として、ボイコットしています。') >= 0
-      && R.en.indexOf("I use arXiv only as a reference, to read and cite other people's papers.") >= 0
-      && R.en.indexOf('boycotting it, in protest against its endorsement system') >= 0
-      && R.ja.indexOf('同じ理由で、PhilSci-Archive もボイコットしています。') >= 0
-      && R.en.indexOf('For the same reason, I am also boycotting PhilSci-Archive.') >= 0
-      && R.routes.indexOf('## PhilSci-Archive について') >= 0,
-    'ja ' + 欄(R.ja) + ' 行 / en ' + 欄(R.en) + ' 行');
-  check('golden-window-resolution の ARXIV.md が、取りやめた記録になっている',
-    R.gw.indexOf('## 取りやめた（2026-12-27）') >= 0 && R.gw.indexOf('推薦が下りても、出しません。') >= 0
+  const 宣言 = (ja, en, routes) => 欄(ja) === 0 && 欄(en) === 0
+      && ja.indexOf('2027-01-02 から、数学の稿に限って arXiv に出します。') >= 0
+      && ja.indexOf('同じ理由で始めた PhilSci-Archive のボイコットは続けています。') >= 0
+      && en.indexOf('From 2027-01-02 I submit mathematical papers, and only those, to arXiv.') >= 0
+      && en.indexOf('I am still boycotting PhilSci-Archive, which I began boycotting for the same reason.') >= 0
+      && ja.indexOf('引く先として参照するだけにしています。') < 0
+      && en.indexOf('I use arXiv only as a reference') < 0
+      && routes.indexOf('2027-01-02 に、利用者が、数学の稿に限って arXiv に出すと決めました。') >= 0
+      && routes.indexOf('PhilSci-Archive のボイコットは続けます。') >= 0
+      && routes.indexOf('## PhilSci-Archive について') >= 0
+      && !/^\| arXiv \|/m.test(routes);
+  check('README の空いている欄に arXiv の行が無く、日英と記録が、数学の稿に限って arXiv に出し PhilSci-Archive のボイコットを続けると書く',
+    宣言(R.ja, R.en, R.routes), 'ja ' + 欄(R.ja) + ' 行 / en ' + 欄(R.en) + ' 行');
+  const 旧 = 'arXiv は、他人の稿を読み、引く先として参照するだけにしています。';
+  check('壊して確かめる：README に 2026-12-27 の「参照するだけ」の文を戻すと落ちる',
+    !宣言(R.ja + '\n' + 旧, R.en, R.routes) && !宣言(R.ja.replace('数学の稿に限って', 'すべての稿を'), R.en, R.routes),
+    '戻した文と、範囲を広げた文');
+  check('golden-window-resolution の ARXIV.md が、2027-01-02 の再開の節を頭に持ち、2026-12-27 の取りやめの節を履歴として残す',
+    R.gw.indexOf('## 再び出すことにした（2027-01-02）') >= 0
+      && R.gw.indexOf('## 再び出すことにした（2027-01-02）') < R.gw.indexOf('## 取りやめた（2026-12-27）')
+      && R.gw.indexOf('推薦が下りても、出しません。') >= 0
+      && R.gw.indexOf('予想が述べる利得の集合 Tδ は、Lean では定義していません。') >= 0
       && !/^この稿を arXiv の `math\.DS` に出すため、推薦（endorsement）を待っています。$/m.test(R.gw));
   const 対 = [
     ['- 研究者二人の推薦が要ります。', '研究者二人の紹介を得る'],
